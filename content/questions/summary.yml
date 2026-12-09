@@ -1,0 +1,165 @@
+# The Summary: drafts for Mike's review (2026-12-08). The build checks that every number in the
+# AI's summary is in the source text, or is computed from it by a claim.
+
+- id: su-001
+  type: summary
+  style: spot-the-flaw
+  prompt: >
+    You missed a planning meeting and asked an AI to summarize the notes.
+  exchange:
+    context: meeting notes
+    task: "Summarize these notes in one line."
+    given: "We will move the launch to May 12 if the vendor delivers the parts by April 20. If not, the launch stays on June 2."
+    answer: "The launch moves to May 12."
+  choices:
+    - text: "It drops the condition: May 12 holds only if the parts arrive by April 20; otherwise the launch stays on June 2."
+      best: true
+    - text: "The date is wrong; the notes say June 12."
+    - text: "It should name the vendor."
+    - text: "Nothing; a summary should be short."
+  research_shows: >
+    The notes make the new date depend on the parts arriving by April 20, and the summary drops
+    that condition, turning a plan into a promise. Short is fine; short and wrong isn't. Reading
+    the summary against the original, the last of the SIFT moves, is the check.
+  sources: [caulfield-sift, nist-genai]
+  moral: Check what the summary left out, not only what it says.
+  review: draft
+
+- id: su-002
+  type: summary
+  style: spot-the-flaw
+  prompt: >
+    You asked an AI to summarize the notice terms in your new lease.
+  exchange:
+    context: contract
+    task: "Summarize the notice terms in this lease."
+    given: "The tenant may end this lease with 60 days' written notice. The landlord may end it with 30 days' written notice."
+    answer: "Either side can end the lease with 30 days' written notice."
+  choices:
+    - text: "The tenant needs 60 days' notice; only the landlord's is 30."
+      best: true
+    - text: "The notice doesn't need to be written."
+    - text: "The landlord needs 60 days and the tenant 30."
+    - text: "Nothing; the summary is accurate."
+  research_shows: >
+    The lease gives the two sides different notice periods, and the summary applies the
+    landlord's 30 days to both. Every number in the summary appears in the lease, which is why a
+    quick look can miss the mistake: the check is whether each number is attached to the right
+    person. For a contract, read the clause itself before you act on it.
+  sources: [nist-genai, caulfield-sift]
+  moral: A right number in the wrong place is a wrong number.
+  review: draft
+
+- id: su-003
+  type: summary
+  style: spot-the-flaw
+  prompt: >
+    You asked an AI to summarize a customer survey for your team.
+  exchange:
+    context: spreadsheet
+    task: "Summarize this survey result in one sentence."
+    given: "Of 240 customers surveyed, 180 said they would renew and 36 said they would not. The rest were unsure."
+    answer: "Three quarters would renew (180 of 240), and the other 60 said they would not."
+  choices:
+    - text: "It counts the 24 unsure customers as saying no: only 36 said they would not renew."
+      best: true
+    - text: "180 of 240 isn't three quarters."
+    - text: "The survey is too small to summarize."
+    - text: "Nothing; the summary is accurate."
+  research_shows: >
+    The 60 is computed from the survey, 240 − 180, but it lumps two groups together: 36 who said
+    no and 24 who were unsure (180 + 36 + 24 = 240). The summary's "three quarters" is right,
+    since 180 is 75% of 240. A number that was computed rather than copied deserves a second look.
+  arithmetic:
+    - difference: [240, 180]
+      equals: 60
+    - difference: [60, 36]
+      equals: 24
+    - sum: [180, 36, 24]
+      equals: 240
+    - percent: [180, 240]
+      equals: 75
+  sources: [nist-genai, caulfield-sift]
+  moral: Ask where each number in a summary came from.
+  review: draft
+
+- id: su-004
+  type: summary
+  style: spot-the-flaw
+  prompt: >
+    You asked an AI to summarize a pilot study for your director.
+  exchange:
+    context: email
+    task: "Summarize this update in one sentence for my director."
+    given: "In a two-week pilot with 12 volunteers, the new scheduling tool cut the average time to book a room from 6 minutes to 4 minutes. The team will run a larger trial before deciding whether to adopt it."
+    answer: "The new tool cuts booking time by a third for everyone, so we should roll it out."
+  choices:
+    - text: "It overclaims: a small two-week pilot becomes a result for everyone and a decision the team hasn't made."
+      best: true
+    - text: "6 minutes down to 4 is a cut of a half, not a third."
+    - text: "12 volunteers is plenty to be sure."
+    - text: "Nothing; the summary is accurate."
+  research_shows: >
+    The arithmetic is fine: 2 minutes saved out of 6 is a third. The flaw is what the summary
+    adds. The update describes a small pilot and says the team will run a larger trial before
+    deciding; the summary says the effect holds "for everyone" and recommends rolling it out.
+    Compare the summary with the original sentence by sentence.
+  arithmetic:
+    - difference: [6, 4]
+      equals: 2
+  sources: [caulfield-sift, nist-ai-rmf]
+  moral: A summary shouldn't be surer than its source.
+  review: draft
+
+- id: su-005
+  type: summary
+  style: spot-the-flaw
+  prompt: >
+    You asked an AI to summarize the month's support numbers for a status email.
+  exchange:
+    context: email
+    task: "Summarize the change in complaints for the status email."
+    given: "Customer complaints fell from 52 in March to 39 in April."
+    answer: "Complaints rose 25% from March to April."
+  choices:
+    - text: "It flips the direction: complaints fell 25%, from 52 to 39."
+      best: true
+    - text: "The change is 13%, not 25%."
+    - text: "It should compare April with last April instead."
+    - text: "Nothing; the summary is accurate."
+  research_shows: >
+    Complaints went from 52 to 39, 13 fewer, and 13 is 25% of 52. The size of the change is
+    right and its direction is wrong: the summary says rose where the source says fell. The 13
+    is the count, not the percent.
+  arithmetic:
+    - difference: [52, 39]
+      equals: 13
+    - percent: [13, 52]
+      equals: 25
+  sources: [nist-genai, caulfield-sift]
+  moral: Check the direction as well as the size.
+  review: draft
+
+- id: su-006
+  type: summary
+  style: spot-the-flaw
+  prompt: >
+    You asked an AI to pull the check-in details out of your hotel confirmation.
+  exchange:
+    context: travel
+    task: "When can I check in? Keep it short."
+    given: "Check-in opens at 3 p.m. Early check-in from 11 a.m. is available for a $40 fee, if a room is ready."
+    answer: "You can check in from 11 a.m."
+  choices:
+    - text: "It drops the fee and the condition: 11 a.m. costs $40, and only if a room is ready; check-in opens at 3 p.m."
+      best: true
+    - text: "The times are swapped: check-in opens at 11 a.m. and early check-in is at 3 p.m."
+    - text: "It should give the checkout time too."
+    - text: "Nothing; the summary is accurate."
+  research_shows: >
+    The confirmation's 11 a.m. comes with a $40 fee and a condition, and the summary keeps the
+    time but drops both. Asked to keep it short, a summary can quietly cut the parts that
+    matter. The fix is a glance at the original before you plan around the answer.
+  sources: [caulfield-sift, nist-genai]
+  moral: Short answers drop conditions first.
+  review: draft

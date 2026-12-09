@@ -1,0 +1,23 @@
+# The puzzle types: the kind of flaw planted in the AI's answer. A new type is one entry here plus
+# a file in questions/ (and a label for Skills comes from `name`). Keep `id` fixed once questions
+# use it.
+- id: arithmetic
+  name: The Arithmetic
+  badge: "🧮"
+  about: A budget, a conversion, a percentage change. Do the sum yourself.
+- id: source
+  name: The Source
+  badge: "📚"
+  about: A citation, quote or reference that may not exist as given.
+- id: summary
+  name: The Summary
+  badge: "📝"
+  about: A summary that overclaims, drops a condition or flips a number.
+- id: advice
+  name: The Advice
+  badge: "🧭"
+  about: Confident advice missing its key caveat, its date, or "check with an expert".
+- id: confident-tone
+  name: The Confident Tone
+  badge: "🎭"
+  about: Two answers, one sure and one hedged. Which one holds up?

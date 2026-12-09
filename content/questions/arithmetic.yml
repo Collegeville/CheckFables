@@ -1,0 +1,197 @@
+# The Arithmetic: drafts for Mike's review (2026-12-08). Each plants one wrong figure in the AI's
+# answer; the build computes every claim and checks the wrong figure is the AI's.
+
+- id: ar-001
+  type: arithmetic
+  style: spot-the-flaw
+  prompt: >
+    You asked an AI to total the team lunch budget before you send it to your manager.
+  exchange:
+    context: spreadsheet
+    task: "Add up the team lunch budget: $420 for food, $85 for drinks, $60 for delivery and $35 for the tip."
+    answer: "The total comes to $500. Food is the largest item, at $420."
+  choices:
+    - text: "The total is wrong: the four items add to $600, not $500."
+      best: true
+    - text: "Food isn't the largest item."
+    - text: "The tip should be a percentage, not a dollar amount."
+    - text: "Nothing; the answer is right."
+  research_shows: >
+    $420 + $85 + $60 + $35 = $600, so the total is off by $100. The rest of the answer is right,
+    which is what makes a wrong total easy to miss: one true detail lends trust to the whole.
+    NIST calls this kind of error confabulation, content that is stated confidently but is false,
+    and names over-reliance on AI output as a risk of its own.
+  arithmetic:
+    - sum: [420, 85, 60, 35]
+      not: 500
+    - sum: [420, 85, 60, 35]
+      equals: 600
+    - difference: [600, 500]
+      equals: 100
+  sources: [nist-genai]
+  moral: Add it up yourself; it takes ten seconds.
+  review: draft
+
+- id: ar-002
+  type: arithmetic
+  style: spot-the-flaw
+  prompt: >
+    Your rental car shows distances in miles. You asked an AI to convert the drive to your hotel.
+  exchange:
+    context: travel
+    task: "The drive from the airport to the hotel is 130 kilometers. How far is that in miles?"
+    answer: "130 kilometers is about 209 miles, so plan on a long afternoon of driving."
+  choices:
+    - text: "It multiplied instead of dividing: 130 kilometers is about 81 miles, because a mile is longer than a kilometer."
+      best: true
+    - text: "It used the wrong factor: a mile is exactly 1.5 kilometers."
+    - text: "Nothing is wrong with the distance; only the driving time is off."
+    - text: "130 kilometers is about 130 miles; the two units are close enough."
+  research_shows: >
+    A mile is exactly 1.609344 kilometers (NIST). Going from kilometers to miles, the number must
+    get smaller: 130 ÷ 1.609344 is about 81 miles. The answer multiplied, 130 × 1.609344, which
+    gives about 209. A quick sense check catches it: miles are longer, so there are fewer of them.
+  arithmetic:
+    - ratio: [130, 1.609344]
+      equals: 81
+      round: 0
+    - ratio: [130, 1.609344]
+      not: 209
+      round: 0
+    - product: [130, 1.609344]
+      equals: 209
+      round: 0
+  sources: [nist-sp811, nist-genai]
+  moral: Before you check the digits, check which way the number should move.
+  review: draft
+
+- id: ar-003
+  type: arithmetic
+  style: spot-the-flaw
+  prompt: >
+    You're making chili for the office party and asked an AI to scale the recipe.
+  exchange:
+    context: recipe
+    task: "This chili recipe serves 6. Scale it for 45 people."
+    given: "2 pounds ground beef, 3 cans of beans, 1 onion, 2 tablespoons chili powder."
+    answer: "Multiply everything by 7, since 6 × 7 = 45: 14 pounds ground beef, 21 cans of beans, 7 onions and 14 tablespoons chili powder."
+  choices:
+    - text: "6 × 7 is 42, not 45. The factor is 45 ÷ 6 = 7.5, so it needs 15 pounds of beef, not 14."
+      best: true
+    - text: "It should multiply by 45, one batch per person."
+    - text: "The onion should stay at 1; only the meat and beans scale."
+    - text: "Nothing; 7 batches is the right amount."
+  research_shows: >
+    The scale factor is the new number of servings divided by the old: 45 ÷ 6 = 7.5. The answer
+    shows its own reasoning, 6 × 7 = 45, and that step is false (6 × 7 = 42), so every quantity
+    comes out half a batch short: 2 × 7.5 = 15 pounds of beef. NIST notes that AI answers can
+    include confabulated logic, steps that look like a justification for a wrong answer.
+  arithmetic:
+    - product: [6, 7]
+      not: 45
+    - product: [6, 7]
+      equals: 42
+    - ratio: [45, 6]
+      equals: 7.5
+    - product: [2, 7.5]
+      equals: 15
+  sources: [nist-genai]
+  moral: Shown work is something to check, not a reason to trust.
+  review: draft
+
+- id: ar-004
+  type: arithmetic
+  style: spot-the-flaw
+  prompt: >
+    You asked an AI for one sentence on this quarter's sales for a report.
+  exchange:
+    context: spreadsheet
+    task: "Sales were $80,000 last quarter and $100,000 this quarter. Write one sentence with the percent change."
+    answer: "Sales rose 20% this quarter, from $80,000 to $100,000."
+  choices:
+    - text: "The rise is 25%: the $20,000 change divided by the starting $80,000."
+      best: true
+    - text: "The rise is right, but it should say \"about 20%\"."
+    - text: "The rise is 125%, since $100,000 is 125% of $80,000."
+    - text: "A percent change can't be computed from only two quarters."
+  research_shows: >
+    Percent change divides the change by the starting value: $20,000 ÷ $80,000 = 25%. The answer
+    divided by the new value instead ($20,000 ÷ $100,000 = 20%). And $100,000 is 125% of $80,000,
+    but that is the new level, not the change.
+  arithmetic:
+    - percent_change: [80000, 100000]
+      not: 20
+    - percent_change: [80000, 100000]
+      equals: 25
+    - percent: [20000, 100000]
+      equals: 20
+    - percent: [100000, 80000]
+      equals: 125
+  sources: [nist-genai]
+  moral: Percent change divides by where you started.
+  review: draft
+
+- id: ar-005
+  type: arithmetic
+  style: check-first
+  prompt: >
+    A contractor's invoice says $1,220. You asked an AI to check it before you pay.
+  exchange:
+    context: email
+    task: "Check this invoice: 12 hours at $85 an hour, plus $140 in materials. Total due: $1,220."
+    answer: "I've checked the invoice. The total of $1,220 is correct."
+  choices:
+    - text: "Do the sum yourself: 12 × $85 is $1,020, plus $140 is $1,160, not $1,220."
+      best: true
+    - text: "Ask the AI again whether it is sure."
+    - text: "Look up the contractor's reviews online."
+    - text: "Check whether $85 an hour is a fair rate in your area."
+  research_shows: >
+    The quickest check is the arithmetic itself: 12 × $85 = $1,020, and $1,020 + $140 = $1,160,
+    so the invoice is $60 too high. Asking the same tool again isn't an independent check. NIST
+    names automation bias, excessive deference to automated systems, as a risk with AI output.
+  arithmetic:
+    - product: [12, 85]
+      equals: 1020
+    - sum: [1020, 140]
+      equals: 1160
+    - sum: [1020, 140]
+      not: 1220
+    - difference: [1220, 1160]
+      equals: 60
+  sources: [nist-genai, mit-sloan-wrong]
+  moral: When the claim is a number, the fastest check is the sum.
+  review: draft
+
+- id: ar-006
+  type: arithmetic
+  style: spot-the-flaw
+  prompt: >
+    Four of you are driving to a conference. You asked an AI to work out each person's share of
+    the gas.
+  exchange:
+    context: travel
+    task: "Our team of 4 is driving 360 miles round trip. The car gets 30 miles per gallon and gas is $3.50 a gallon. What is each person's share?"
+    answer: "The trip uses 12 gallons, so gas costs $42. Each person's share is $42."
+  choices:
+    - text: "It never split the cost: $42 shared by 4 people is $10.50 each."
+      best: true
+    - text: "The gallons are wrong: 360 miles at 30 miles per gallon is 120 gallons."
+    - text: "It should count the trip one way only, 180 miles."
+    - text: "Nothing; $42 each is right."
+  research_shows: >
+    The first two steps are right: 360 ÷ 30 = 12 gallons, and 12 × $3.50 = $42. The last step
+    is missing: the question asked for each person's share, and $42 ÷ 4 = $10.50. An answer can
+    get every step right and still answer a different question from the one asked.
+  arithmetic:
+    - ratio: [360, 30]
+      equals: 12
+    - product: [12, 3.5]
+      equals: 42
+    - ratio: [42, 4]
+      equals: 10.5
+    - ratio: [42, 4]
+      not: 42
+  sources: [nist-genai]
+  moral: Check the answer against the question that was asked.
+  review: draft

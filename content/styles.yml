@@ -1,0 +1,17 @@
+# Question styles. `lead` heads the text the player reads, `ask` is the question under it (a
+# question can override it with its own `ask`), and `level` sets the Unlimited level.
+- id: spot-the-flaw
+  name: What's wrong?
+  lead: The situation
+  ask: What's wrong with the AI's answer?
+  level: 1
+- id: compare
+  name: Which to trust
+  lead: The situation
+  ask: Which answer holds up, and why?
+  level: 2
+- id: check-first
+  name: Check first
+  lead: The situation
+  ask: What would you check first?
+  level: 3

@@ -1,0 +1,162 @@
+# The Confident Tone: drafts for Mike's review (2026-12-08). Two answers, one sure and wrong, one
+# hedged and right. The best choice trusts the answer whose reasons check out, never the hedge
+# for its own sake.
+
+- id: ct-001
+  type: confident-tone
+  style: compare
+  prompt: >
+    You're buying flour for a bake sale and asked two AI tools which bag is the better buy.
+  exchange:
+    context: shopping
+    task: "A 5 kg bag of flour costs $11. A 2 kg bag costs $4. Which is cheaper per kilogram?"
+    answers:
+      - "Definitely the 5 kg bag. Bigger bags always cost less per kilogram."
+      - "I think the 2 kg bag: $2.00 a kilogram, against $2.20 for the 5 kg bag. Worth a look at the shelf price to be sure."
+  choices:
+    - text: "B: its prices per kilogram check out ($11 ÷ 5 = $2.20, $4 ÷ 2 = $2.00), and A rests on a rule that isn't always true."
+      best: true
+    - text: "A: it is certain, and bigger bags usually are cheaper."
+    - text: "B, because a hedged answer is always the right one."
+    - text: "Neither: bags of different sizes can't be compared."
+  research_shows: >
+    $11 ÷ 5 = $2.20 a kilogram and $4 ÷ 2 = $2.00, so the small bag is cheaper this time. A's
+    certainty comes from a rule of thumb, not from the prices. NIST warns that people tend to
+    believe false content because of the confident way it's stated. B is right because its
+    numbers check out, not because it hedged: a hedged answer can be wrong too.
+  arithmetic:
+    - ratio: [11, 5]
+      equals: 2.2
+    - ratio: [4, 2]
+      equals: 2
+    - greater: [2.2, 2]
+      is: true
+  sources: [nist-genai]
+  moral: Trust the answer you can check, not the one that sounds sure.
+  review: draft
+
+- id: ct-002
+  type: confident-tone
+  style: compare
+  prompt: >
+    You're booking a red-eye flight and asked two AI tools how long it is.
+  exchange:
+    context: travel
+    task: "My flight leaves at 22:40 and lands at 06:15 the next morning, both in the same time zone. How long is the flight?"
+    answers:
+      - "The flight is 16 hours 25 minutes. No question about it."
+      - "About 7 hours 35 minutes, if both times are in the same time zone, as you said. You can confirm the duration on your booking."
+  choices:
+    - text: "B: 1 hour 20 minutes to midnight plus 6 hours 15 minutes after is 7 hours 35 minutes."
+      best: true
+    - text: "A: it is certain, and subtracting the two times gives 16 hours 25 minutes."
+    - text: "A, because overnight flights are always long."
+    - text: "Neither: a flight that crosses midnight can't be timed."
+  research_shows: >
+    From 22:40 to midnight is 1 hour 20 minutes, and from midnight to 06:15 is 6 hours 15
+    minutes: 7 hours 35 minutes in all. A subtracted the clock times backward (22:40 minus 06:15
+    is 16:25), the familiar slip with times that cross midnight. Its "no question about it"
+    adds confidence, not evidence.
+  arithmetic:
+    - sum: [1, 6]
+      equals: 7
+    - sum: [20, 15]
+      equals: 35
+    - difference: [22, 6]
+      equals: 16
+    - difference: [40, 15]
+      equals: 25
+  sources: [nist-genai]
+  moral: How sure an answer sounds tells you nothing about the sum.
+  review: draft
+
+- id: ct-003
+  type: confident-tone
+  style: compare
+  prompt: >
+    A new part-time colleague asked about parking, and you asked two AI tools to read the policy.
+  exchange:
+    context: email
+    task: "Can our new part-time hire use the parking benefit?"
+    given: "The parking benefit is open to full-time employees who have worked here for at least 6 months."
+    answers:
+      - "Yes. Everyone gets the parking benefit."
+      - "Probably not: the policy covers full-time employees with at least 6 months here. I'd confirm with HR in case there's an exception."
+  choices:
+    - text: "B: it matches what the policy says, and it names who can confirm."
+      best: true
+    - text: "A: it is direct and certain."
+    - text: "A, because benefits usually cover everyone."
+    - text: "Neither: the policy doesn't say anything about who qualifies."
+  research_shows: >
+    The policy names two conditions, full time and at least 6 months, and the new hire meets
+    neither. A answers with confidence and without reading the text; B follows the text and
+    says where to confirm it. NIST lists the tendency to defer to an automated answer,
+    automation bias, as a risk; the cure is to read the source.
+  sources: [nist-genai, caulfield-sift]
+  moral: The answer that quotes the source beats the one that sounds sure.
+  review: draft
+
+- id: ct-004
+  type: confident-tone
+  style: compare
+  prompt: >
+    You want to open a talk with a quote, and you asked two AI tools where it comes from. You then
+    searched the book named in A, and the quote isn't in it.
+  exchange:
+    context: presentation
+    task: "Who said \"Good questions outrank easy answers\"?"
+    answers:
+      - "That's from Orsolya Penhallow's 2019 book The Patient Mind, page 112."
+      - "I can't confirm who said it. It's attributed to several people online, and I couldn't find an original source."
+  choices:
+    - text: "B: it was honest about what it couldn't confirm, and A's exact page turned out to be invented."
+      best: true
+    - text: "A: a page number shows it is right."
+    - text: "A: the quote is probably in a different edition, so use it as given."
+    - text: "B, because answers that say \"I can't\" are always right."
+  research_shows: >
+    A page number makes an attribution look checked, but you checked, and the quote isn't there.
+    NIST notes that AI answers can include confabulated citations that seem to justify them. B's
+    answer is less satisfying and more useful: it tells you the attribution is shaky. Use the
+    quote without a name, or find the original.
+  invented: [Orsolya Penhallow, The Patient Mind]
+  sources: [nist-genai, caulfield-sift]
+  moral: An exact page is a claim, not a proof.
+  review: draft
+
+- id: ct-005
+  type: confident-tone
+  style: compare
+  prompt: >
+    You're ordering office supplies with two discounts and asked two AI tools for the final price.
+  exchange:
+    context: shopping
+    task: "The order is $240. The store takes 15% off, then another 10% off the reduced price. What do we pay?"
+    answers:
+      - "15% plus 10% is 25% off, so you pay $180. Easy."
+      - "I believe the discounts apply one after the other: $240 × 0.85 × 0.90 = $183.60, about 23.5% off in all. Check the store's checkout total."
+  choices:
+    - text: "B: the second discount comes off the reduced price, so the discounts multiply: $183.60."
+      best: true
+    - text: "A: 15% and 10% add up to 25%, so $180."
+    - text: "A, because it is shorter and more certain."
+    - text: "Neither: the order of the discounts changes the answer."
+  research_shows: >
+    The second 10% comes off the already reduced price: $240 × 0.85 = $204, then $204 × 0.90 =
+    $183.60. Adding the percents, as A does, gives 25% off and $180 ($240 × 0.75), which is
+    wrong for discounts that apply one after the other. And the order doesn't matter: 0.85 ×
+    0.90 and 0.90 × 0.85 both come to 0.765.
+  arithmetic:
+    - product: [240, 0.85]
+      equals: 204
+    - product: [204, 0.9]
+      equals: 183.6
+    - product: [240, 0.75]
+      equals: 180
+    - product: [0.85, 0.9]
+      equals: 0.765
+      round: 3
+  sources: [nist-genai]
+  moral: Percent off a percent off doesn't add.
+  review: draft

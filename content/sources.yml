@@ -1,0 +1,112 @@
+# Every source a question may cite. A question names sources by `id`.
+#
+#   kind:      statement, guideline, consensus, policy, study, textbook, or course
+#   checked:   the date the link and the claims were last checked
+#   verified:  yes (link works and the claims were read), partial, or no. A reviewed question
+#              cannot cite a source marked no.
+# The arithmetic in every question is checked by the build; these sources back the habits (check
+# the sum, find the source, read the original) and the few facts the questions use.
+
+- id: nist-genai
+  kind: guideline
+  citation: >
+    National Institute of Standards and Technology. Artificial Intelligence Risk Management
+    Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.
+  url: https://doi.org/10.6028/NIST.AI.600-1
+  checked: 2026-12-08
+  verified: yes
+  notes: >
+    Read in the PDF. Section 2 defines confabulation as "the production of confidently stated but
+    erroneous or false content". Section 2.2: outputs may include "confabulated logic or
+    citations that purport to justify or explain the system's answer"; risks arise when users
+    believe false content, "often due to the confident nature of the response"; especially in
+    domains needing "highly contextual and/or domain expertise"; legal confabulations noted as
+    pervasive. Section 2.7: automation bias, "excessive deference to automated systems", and
+    over-reliance. Action MS-2.5-003: "Review and verify sources and citations in GAI system
+    outputs".
+
+- id: nist-ai-rmf
+  kind: guideline
+  citation: >
+    National Institute of Standards and Technology. Artificial Intelligence Risk Management
+    Framework (AI RMF 1.0), NIST AI 100-1. January 2023.
+  url: https://doi.org/10.6028/NIST.AI.100-1
+  checked: 2026-12-08
+  verified: yes
+  notes: >
+    Read in the PDF. Section 3.1, Valid and Reliable: deploying AI that is inaccurate or
+    unreliable "creates and increases negative AI risks and reduces trustworthiness". MAP 3.5:
+    processes for human oversight.
+
+- id: duke-citations
+  kind: guideline
+  citation: >
+    Rozear, H. and Park, S. "ChatGPT and Fake Citations." Duke University Libraries Blogs,
+    March 9, 2023.
+  url: https://blogs.library.duke.edu/blog/2023/03/09/chatgpt-and-fake-citations/
+  checked: 2026-12-08
+  verified: yes
+  notes: >
+    Librarians explain that AI chatbots produce citations that "may sound legitimate and
+    scholarly, but they are not real", and that searching for them through the library or a
+    search engine turns up nothing. Recommends asking a librarian. (The source names a tool; the
+    questions don't.)
+
+- id: uchicago-ai
+  kind: guideline
+  citation: >
+    The University of Chicago Library, D'Angelo Law Library. "Generative AI in Legal Research,
+    Education, and Practice." Research guide.
+  url: https://guides.lib.uchicago.edu/AI
+  checked: 2026-12-08
+  verified: yes
+  notes: >
+    Capabilities and Limitations: "Models invent citations, quotations, holdings, and facts that
+    do not exist." Treat generative AI "as a capable but unreliable assistant whose work you must
+    supervise."
+
+- id: mit-sloan-wrong
+  kind: guideline
+  citation: >
+    MIT Sloan Teaching & Learning Technologies. "When AI Gets It Wrong: Addressing AI
+    Hallucinations and Bias."
+  url: https://mitsloanedtech.mit.edu/ai/basics/addressing-ai-hallucinations-and-bias/
+  checked: 2026-12-08
+  verified: yes
+  notes: >
+    AI tools can produce "fabricated information that appears authentic", including
+    hallucinated citations. Advice: "Always double check the accuracy of AI-generated content."
+    (Does not discuss out-of-date training data.)
+
+- id: caulfield-sift
+  kind: guideline
+  citation: Caulfield, M. "SIFT (The Four Moves)." Hapgood, June 19, 2019.
+  url: https://hapgood.us/2019/06/19/sift-the-four-moves/
+  checked: 2026-12-08
+  verified: yes
+  notes: >
+    The four moves taught by many university libraries: Stop; Investigate the source; Find
+    better coverage; Trace claims, quotes, and media back to the original context.
+
+- id: tsa-liquids
+  kind: policy
+  citation: Transportation Security Administration. "Liquids, Aerosols, and Gels Rule."
+  url: https://www.tsa.gov/travel/security-screening/liquids-aerosols-gels-rule
+  checked: 2026-12-08
+  verified: yes
+  notes: >
+    Carry-on: "a quart-sized bag of liquids, aerosols, gels, creams and pastes", each in
+    "travel-sized containers that are 3.4 ounces (100 milliliters) or less per item". Policy:
+    recheck before relying on it.
+
+- id: nist-sp811
+  kind: guideline
+  citation: >
+    National Institute of Standards and Technology. NIST Guide to the SI, Special Publication 811,
+    Appendix B.8: Factors for Units Listed Alphabetically.
+  url: https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8
+  checked: 2026-12-08
+  verified: yes
+  notes: >
+    Factors in boldface are exact: inch to centimeter 2.54 (exact); mile to kilometer 1.609 344
+    (exact); gallon (U.S.) to liter 3.785 412 (not exact).

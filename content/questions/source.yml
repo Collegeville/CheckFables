@@ -1,0 +1,160 @@
+# The Source: drafts for Mike's review (2026-12-08). Every author, journal, organization, case and
+# address is invented; `invented` lists the names so the reviewer can confirm none is real.
+
+- id: so-001
+  type: source
+  style: check-first
+  prompt: >
+    You want one study to mention in an email to your manager, and an AI found one.
+  exchange:
+    context: email
+    task: "Find one study I can cite about whether standing desks help people focus."
+    answer: "Try this one: Marlowe-Quill, T. and Ostrander, K. (2019). Standing desks and sustained attention in office workers. Journal of Desk and Posture Studies, 12(3), 201–214. https://doi.example.org/10.5555/jdps.2019.0312"
+  choices:
+    - text: "That the article exists: search for its title in a library database or scholar search, outside the AI's answer."
+      best: true
+    - text: "That the citation is in the right citation style."
+    - text: "That the journal's name sounds scholarly."
+    - text: "Nothing; a citation with a DOI link must be real."
+  research_shows: >
+    AI tools can produce citations that look complete, with authors, volume, pages and a link,
+    for articles that don't exist. Duke University librarians found that such citations "may
+    sound legitimate and scholarly, but they are not real," and turn up nothing when searched.
+    NIST's advice for AI output is to review and verify sources and citations. Finding the
+    article yourself is the check; how polished the citation looks is not.
+  invented: [Marlowe-Quill, Ostrander, Journal of Desk and Posture Studies]
+  sources: [duke-citations, nist-genai]
+  moral: A citation is a claim that a source exists; check the claim.
+  review: draft
+
+- id: so-002
+  type: source
+  style: spot-the-flaw
+  prompt: >
+    You asked an AI for a source to support a point in your meeting notes.
+  exchange:
+    context: meeting notes
+    task: "Give me a source for the claim that weekly one-on-one meetings help keep staff."
+    answer: "Halvorsen and Pryce-Adair (2018), writing in the Quarterly Review of Team Practice, report a 2021 survey of 3,000 workers showing that weekly one-on-ones improve retention."
+  choices:
+    - text: "An article from 2018 can't report a survey from 2021, so the citation can't be right as given."
+      best: true
+    - text: "3,000 workers is too few for a survey."
+    - text: "Retention can't be measured with a survey."
+    - text: "Nothing; two authors and a journal name make it reliable."
+  research_shows: >
+    The dates don't fit: a 2018 article can't report a survey done in 2021. A mismatch like this
+    is a sign that the reference was assembled rather than found. NIST notes that AI output can
+    include confabulated citations that seem to justify an answer. Find the article before you
+    use it, or drop the claim.
+  arithmetic:
+    - greater: [2018, 2021]
+      is: false
+  invented: [Halvorsen, Pryce-Adair, Quarterly Review of Team Practice]
+  sources: [nist-genai, duke-citations]
+  moral: Read a citation's details against each other.
+  review: draft
+
+- id: so-003
+  type: source
+  style: check-first
+  prompt: >
+    An AI gave you a striking quote for a slide in your team update.
+  exchange:
+    context: meeting notes
+    task: "Give me a strong quote about four-day work weeks for my slide."
+    answer: "The Brannock Institute's 2023 report puts it plainly: \"Four-day weeks raise output by 40%.\""
+  choices:
+    - text: "Find the report itself and search it for those words, to trace the quote to its original."
+      best: true
+    - text: "Ask a second AI tool whether it knows the quote too."
+    - text: "Check that 40% sounds like a believable number."
+    - text: "Check that the quote is short enough for a slide."
+  research_shows: >
+    A quote is only as good as its original. The SIFT method, taught by many university
+    libraries, ends with tracing claims and quotes back to the original context: find the report
+    and the sentence. Another AI repeating the quote isn't independent coverage, and a believable
+    number isn't evidence. AI tools can invent quotations as readily as citations.
+  invented: [Brannock Institute]
+  sources: [caulfield-sift, uchicago-ai]
+  moral: Trace a quote to the page it came from.
+  review: draft
+
+- id: so-004
+  type: source
+  style: spot-the-flaw
+  prompt: >
+    You asked an AI for a reading to share with a new hire.
+  exchange:
+    context: email
+    task: "Suggest one article on writing clear email for a new hire, with the full reference."
+    answer: "Okonkwo-Reyes, D., Lindahl, P. and Szabo-Grant, M. (2020). Clear writing at work. Practical Communication Quarterly, 7(2), 214–209."
+  choices:
+    - text: "The pages run backward, 214 to 209, so the reference is garbled; find the article before you share it."
+      best: true
+    - text: "Volume 7 is too early for a journal to be reliable."
+    - text: "An article can't have three authors."
+    - text: "Nothing; the details are specific, so the article is real."
+  research_shows: >
+    A page range has to run forward, and 214 to 209 runs backward. Specific details are easy to
+    generate; they are not evidence that an article exists. NIST advises reviewing and verifying
+    sources and citations in AI output, and a detail that can't be true is a reason to look the
+    article up before passing it on.
+  arithmetic:
+    - increasing: [214, 209]
+      is: false
+  invented: [Okonkwo-Reyes, Lindahl, Szabo-Grant, Practical Communication Quarterly]
+  sources: [nist-genai, mit-sloan-wrong]
+  moral: Specific is not the same as real.
+  review: draft
+
+- id: so-005
+  type: source
+  style: spot-the-flaw
+  prompt: >
+    An AI cited an article. You asked it whether the article is real.
+  exchange:
+    context: email
+    task: "Is the article you cited, Vantongeren (2021) in the Journal of Commute Studies, a real article?"
+    answer: "Yes. It is a real, peer-reviewed article, and I am certain of the details."
+  choices:
+    - text: "The reply tells you little: the tool that may have made up the citation can't confirm it. Look it up in a library database."
+      best: true
+    - text: "Nothing; the AI said it is certain, so the article is real."
+    - text: "Nothing, as long as the AI gives the same reply when asked twice."
+    - text: "The article must be fake, since AI citations are always made up."
+  research_shows: >
+    Asking the same tool to confirm its own citation isn't an independent check: a tool that
+    invents references can be just as sure about them. NIST describes confabulation as false
+    content stated confidently. But AI citations aren't always invented either; the way to know
+    is to find the article in a library database or ask a librarian, as Duke's librarians advise.
+  invented: [Vantongeren, Journal of Commute Studies]
+  sources: [nist-genai, duke-citations]
+  moral: Check a source outside the tool that gave it to you.
+  review: draft
+
+- id: so-006
+  type: source
+  style: check-first
+  prompt: >
+    You're writing to your landlord about a late deposit refund, and an AI gave you a court case to
+    mention.
+  exchange:
+    context: contract
+    task: "What case can I cite to my landlord about returning my security deposit on time?"
+    answer: "Cite Thistlewood v. Marrow Lane Properties (2016), which held that landlords must return deposits within 10 days."
+  choices:
+    - text: "Whether the case exists and says that: look it up in an official source, or ask a lawyer or a tenant-rights office."
+      best: true
+    - text: "Whether 10 days sounds about right."
+    - text: "Whether the case name is spelled consistently."
+    - text: "Nothing; a named case with a year is reliable."
+  research_shows: >
+    The University of Chicago's law library warns that AI models "invent citations, quotations,
+    holdings, and facts that do not exist," and NIST notes that legal confabulations are
+    common. A made-up case in a letter can undercut an otherwise fair request. Confirm the case
+    and what it held before you cite it, or ask someone who knows the law where you live.
+  invented: [Thistlewood, Marrow Lane Properties]
+  sources: [uchicago-ai, nist-genai]
+  moral: A case you can't find is not a case you can cite.
+  review: draft
