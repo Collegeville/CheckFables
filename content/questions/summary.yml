@@ -1,4 +1,4 @@
-# The Summary: drafts for Mike's review (2026-12-08). The build checks that every number in the
+# The Summary: reviewed by Mike (2026-12-09). The build checks that every number in the
 # AI's summary is in the source text, or is computed from it by a claim.
 
 - id: su-001
@@ -23,7 +23,8 @@
     the summary against the original, the last of the SIFT moves, is the check.
   sources: [caulfield-sift, nist-genai]
   moral: Check what the summary left out, not only what it says.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: su-002
   type: summary
@@ -48,7 +49,8 @@
     person. For a contract, read the clause itself before you act on it.
   sources: [nist-genai, caulfield-sift]
   moral: A right number in the wrong place is a wrong number.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: su-003
   type: summary
@@ -81,7 +83,8 @@
       equals: 75
   sources: [nist-genai, caulfield-sift]
   moral: Ask where each number in a summary came from.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: su-004
   type: summary
@@ -109,7 +112,8 @@
       equals: 2
   sources: [caulfield-sift, nist-ai-rmf]
   moral: A summary shouldn't be surer than its source.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: su-005
   type: summary
@@ -138,7 +142,8 @@
       equals: 25
   sources: [nist-genai, caulfield-sift]
   moral: Check the direction as well as the size.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: su-006
   type: summary
@@ -162,4 +167,5 @@
     matter. The fix is a glance at the original before you plan around the answer.
   sources: [caulfield-sift, nist-genai]
   moral: Short answers drop conditions first.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH

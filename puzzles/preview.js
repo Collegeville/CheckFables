@@ -80,7 +80,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Add it up yourself; it takes ten seconds.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0001b",
@@ -104,11 +104,6 @@ window.CHECKFABLES_PREVIEW = {
      "scene": {
       "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Find one study I can cite about whether standing desks help people focus.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Try this one: Marlowe-Quill, T. and Ostrander, K. (2019). Standing desks and sustained attention in office workers. Journal of Desk and Posture Studies, 12(3), 201–214. https://doi.example.org/10.5555/jdps.2019.0312</p></div></div>"
      },
-     "invented": [
-      "Marlowe-Quill",
-      "Ostrander",
-      "Journal of Desk and Posture Studies"
-     ],
      "sources": [
       {
        "id": "duke-citations",
@@ -122,7 +117,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "A citation is a claim that a source exists; check the claim.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0001c",
@@ -159,10 +154,10 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Check what the summary left out, not only what it says.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "cf-d-0002",
@@ -204,7 +199,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Half a rule, stated confidently, is still half a rule.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0002b",
@@ -236,7 +231,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Trust the answer you can check, not the one that sounds sure.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0002c",
@@ -273,10 +268,10 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Before you check the digits, check which way the number should move.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "cf-d-0003",
@@ -308,11 +303,6 @@ window.CHECKFABLES_PREVIEW = {
      "scene": {
       "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: meeting notes · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Give me a source for the claim that weekly one-on-one meetings help keep staff.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Halvorsen and Pryce-Adair (2018), writing in the Quarterly Review of Team Practice, report a 2021 survey of 3,000 workers showing that weekly one-on-ones improve retention.</p></div></div>"
      },
-     "invented": [
-      "Halvorsen",
-      "Pryce-Adair",
-      "Quarterly Review of Team Practice"
-     ],
      "sources": [
       {
        "id": "nist-genai",
@@ -326,7 +316,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Read a citation's details against each other.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0003b",
@@ -363,7 +353,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "A right number in the wrong place is a wrong number.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0003c",
@@ -400,10 +390,10 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Advice that can't be wrong usually hasn't asked enough questions.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "cf-d-0004",
@@ -443,7 +433,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "How sure an answer sounds tells you nothing about the sum.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0004b",
@@ -475,7 +465,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Shown work is something to check, not a reason to trust.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0004c",
@@ -499,9 +489,6 @@ window.CHECKFABLES_PREVIEW = {
      "scene": {
       "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: meeting notes · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Give me a strong quote about four-day work weeks for my slide.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>The Brannock Institute's 2023 report puts it plainly: &quot;Four-day weeks raise output by 40%.&quot;</p></div></div>"
      },
-     "invented": [
-      "Brannock Institute"
-     ],
      "sources": [
       {
        "id": "caulfield-sift",
@@ -515,10 +502,10 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Trace a quote to the page it came from.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "cf-d-0005",
@@ -563,7 +550,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Ask where each number in a summary came from.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0005b",
@@ -600,7 +587,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "A fact without a date or a source is a guess.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0005c",
@@ -637,10 +624,10 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "The answer that quotes the source beats the one that sounds sure.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "cf-d-0006",
@@ -680,7 +667,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Percent change divides by where you started.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0006b",
@@ -704,12 +691,6 @@ window.CHECKFABLES_PREVIEW = {
      "scene": {
       "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Suggest one article on writing clear email for a new hire, with the full reference.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Okonkwo-Reyes, D., Lindahl, P. and Szabo-Grant, M. (2020). Clear writing at work. Practical Communication Quarterly, 7(2), 214–209.</p></div></div>"
      },
-     "invented": [
-      "Okonkwo-Reyes",
-      "Lindahl",
-      "Szabo-Grant",
-      "Practical Communication Quarterly"
-     ],
      "sources": [
       {
        "id": "nist-genai",
@@ -723,7 +704,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Specific is not the same as real.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0006c",
@@ -760,10 +741,10 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "A summary shouldn't be surer than its source.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "cf-d-0007",
@@ -808,7 +789,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "For a decision you sign, ask someone who signs off on such things.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0007b",
@@ -832,10 +813,6 @@ window.CHECKFABLES_PREVIEW = {
      "scene": {
       "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: presentation · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Who said &quot;Good questions outrank easy answers&quot;?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">Answer A</p><p>That's from Orsolya Penhallow's 2019 book The Patient Mind, page 112.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">Answer B</p><p>I can't confirm who said it. It's attributed to several people online, and I couldn't find an original source.</p></div></div>"
      },
-     "invented": [
-      "Orsolya Penhallow",
-      "The Patient Mind"
-     ],
      "sources": [
       {
        "id": "nist-genai",
@@ -849,7 +826,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "An exact page is a claim, not a proof.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0007c",
@@ -886,10 +863,10 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "When the claim is a number, the fastest check is the sum.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 2
+   "puzzleVersion": 3
   },
   {
    "id": "cf-d-0008",
@@ -921,10 +898,6 @@ window.CHECKFABLES_PREVIEW = {
      "scene": {
       "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Is the article you cited, Vantongeren (2021) in the Journal of Commute Studies, a real article?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Yes. It is a real, peer-reviewed article, and I am certain of the details.</p></div></div>"
      },
-     "invented": [
-      "Vantongeren",
-      "Journal of Commute Studies"
-     ],
      "sources": [
       {
        "id": "nist-genai",
@@ -938,7 +911,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Check a source outside the tool that gave it to you.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0008b",
@@ -975,7 +948,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Check the direction as well as the size.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0008c",
@@ -1007,10 +980,10 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Percent off a percent off doesn't add.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 2
+   "puzzleVersion": 3
   },
   {
    "id": "cf-d-0009",
@@ -1050,7 +1023,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Check the answer against the question that was asked.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0009b",
@@ -1074,10 +1047,6 @@ window.CHECKFABLES_PREVIEW = {
      "scene": {
       "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: contract · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>What case can I cite to my landlord about returning my security deposit on time?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Cite Thistlewood v. Marrow Lane Properties (2016), which held that landlords must return deposits within 10 days.</p></div></div>"
      },
-     "invented": [
-      "Thistlewood",
-      "Marrow Lane Properties"
-     ],
      "sources": [
       {
        "id": "uchicago-ai",
@@ -1091,7 +1060,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "A case you can't find is not a case you can cite.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0009c",
@@ -1128,10 +1097,10 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Short answers drop conditions first.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   }
  ],
  "unlimited": [
@@ -1171,8 +1140,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Half a rule, stated confidently, is still half a rule.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ad-002",
@@ -1213,8 +1182,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Advice that can't be wrong usually hasn't asked enough questions.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ad-003",
@@ -1255,8 +1224,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "A fact without a date or a source is a guess.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ad-004",
@@ -1297,8 +1266,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "For a decision you sign, ask someone who signs off on such things.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ar-001",
@@ -1334,8 +1303,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Add it up yourself; it takes ten seconds.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ar-002",
@@ -1376,8 +1345,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Before you check the digits, check which way the number should move.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ar-003",
@@ -1413,8 +1382,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Shown work is something to check, not a reason to trust.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ar-004",
@@ -1450,8 +1419,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Percent change divides by where you started.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ar-005",
@@ -1492,8 +1461,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "When the claim is a number, the fastest check is the sum.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ar-006",
@@ -1529,8 +1498,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Check the answer against the question that was asked.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ct-001",
@@ -1566,8 +1535,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Trust the answer you can check, not the one that sounds sure.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ct-002",
@@ -1603,8 +1572,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "How sure an answer sounds tells you nothing about the sum.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ct-003",
@@ -1645,8 +1614,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "The answer that quotes the source beats the one that sounds sure.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ct-004",
@@ -1674,10 +1643,6 @@ window.CHECKFABLES_PREVIEW = {
    "scene": {
     "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: presentation · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Who said &quot;Good questions outrank easy answers&quot;?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">Answer A</p><p>That's from Orsolya Penhallow's 2019 book The Patient Mind, page 112.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">Answer B</p><p>I can't confirm who said it. It's attributed to several people online, and I couldn't find an original source.</p></div></div>"
    },
-   "invented": [
-    "Orsolya Penhallow",
-    "The Patient Mind"
-   ],
    "sources": [
     {
      "id": "nist-genai",
@@ -1691,8 +1656,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "An exact page is a claim, not a proof.",
-   "review": "draft",
-   "puzzleVersion": 2
+   "review": "reviewed",
+   "puzzleVersion": 3
   },
   {
    "id": "cf-u-ct-005",
@@ -1728,8 +1693,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Percent off a percent off doesn't add.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-so-001",
@@ -1757,11 +1722,6 @@ window.CHECKFABLES_PREVIEW = {
    "scene": {
     "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Find one study I can cite about whether standing desks help people focus.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Try this one: Marlowe-Quill, T. and Ostrander, K. (2019). Standing desks and sustained attention in office workers. Journal of Desk and Posture Studies, 12(3), 201–214. https://doi.example.org/10.5555/jdps.2019.0312</p></div></div>"
    },
-   "invented": [
-    "Marlowe-Quill",
-    "Ostrander",
-    "Journal of Desk and Posture Studies"
-   ],
    "sources": [
     {
      "id": "duke-citations",
@@ -1775,8 +1735,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "A citation is a claim that a source exists; check the claim.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-so-002",
@@ -1804,11 +1764,6 @@ window.CHECKFABLES_PREVIEW = {
    "scene": {
     "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: meeting notes · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Give me a source for the claim that weekly one-on-one meetings help keep staff.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Halvorsen and Pryce-Adair (2018), writing in the Quarterly Review of Team Practice, report a 2021 survey of 3,000 workers showing that weekly one-on-ones improve retention.</p></div></div>"
    },
-   "invented": [
-    "Halvorsen",
-    "Pryce-Adair",
-    "Quarterly Review of Team Practice"
-   ],
    "sources": [
     {
      "id": "nist-genai",
@@ -1822,8 +1777,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Read a citation's details against each other.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-so-003",
@@ -1851,9 +1806,6 @@ window.CHECKFABLES_PREVIEW = {
    "scene": {
     "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: meeting notes · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Give me a strong quote about four-day work weeks for my slide.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>The Brannock Institute's 2023 report puts it plainly: &quot;Four-day weeks raise output by 40%.&quot;</p></div></div>"
    },
-   "invented": [
-    "Brannock Institute"
-   ],
    "sources": [
     {
      "id": "caulfield-sift",
@@ -1867,8 +1819,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Trace a quote to the page it came from.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-so-004",
@@ -1896,12 +1848,6 @@ window.CHECKFABLES_PREVIEW = {
    "scene": {
     "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Suggest one article on writing clear email for a new hire, with the full reference.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Okonkwo-Reyes, D., Lindahl, P. and Szabo-Grant, M. (2020). Clear writing at work. Practical Communication Quarterly, 7(2), 214–209.</p></div></div>"
    },
-   "invented": [
-    "Okonkwo-Reyes",
-    "Lindahl",
-    "Szabo-Grant",
-    "Practical Communication Quarterly"
-   ],
    "sources": [
     {
      "id": "nist-genai",
@@ -1915,8 +1861,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Specific is not the same as real.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-so-005",
@@ -1944,10 +1890,6 @@ window.CHECKFABLES_PREVIEW = {
    "scene": {
     "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Is the article you cited, Vantongeren (2021) in the Journal of Commute Studies, a real article?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Yes. It is a real, peer-reviewed article, and I am certain of the details.</p></div></div>"
    },
-   "invented": [
-    "Vantongeren",
-    "Journal of Commute Studies"
-   ],
    "sources": [
     {
      "id": "nist-genai",
@@ -1961,8 +1903,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Check a source outside the tool that gave it to you.",
-   "review": "draft",
-   "puzzleVersion": 2
+   "review": "reviewed",
+   "puzzleVersion": 3
   },
   {
    "id": "cf-u-so-006",
@@ -1990,10 +1932,6 @@ window.CHECKFABLES_PREVIEW = {
    "scene": {
     "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: contract · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>What case can I cite to my landlord about returning my security deposit on time?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Cite Thistlewood v. Marrow Lane Properties (2016), which held that landlords must return deposits within 10 days.</p></div></div>"
    },
-   "invented": [
-    "Thistlewood",
-    "Marrow Lane Properties"
-   ],
    "sources": [
     {
      "id": "uchicago-ai",
@@ -2007,8 +1945,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "A case you can't find is not a case you can cite.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-su-001",
@@ -2049,8 +1987,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Check what the summary left out, not only what it says.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-su-002",
@@ -2091,8 +2029,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "A right number in the wrong place is a wrong number.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-su-003",
@@ -2133,8 +2071,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Ask where each number in a summary came from.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-su-004",
@@ -2175,8 +2113,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "A summary shouldn't be surer than its source.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-su-005",
@@ -2217,8 +2155,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Check the direction as well as the size.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-su-006",
@@ -2259,8 +2197,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Short answers drop conditions first.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   }
  ]
 };

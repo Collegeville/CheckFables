@@ -1,4 +1,4 @@
-# The Source: drafts for Mike's review (2026-12-08). Every author, journal, organization, case and
+# The Source: reviewed by Mike (2026-12-09). Every author, journal, organization, case and
 # address is invented; `invented` lists the names so the reviewer can confirm none is real.
 
 - id: so-001
@@ -25,7 +25,8 @@
   invented: [Marlowe-Quill, Ostrander, Journal of Desk and Posture Studies]
   sources: [duke-citations, nist-genai]
   moral: A citation is a claim that a source exists; check the claim.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: so-002
   type: source
@@ -53,7 +54,8 @@
   invented: [Halvorsen, Pryce-Adair, Quarterly Review of Team Practice]
   sources: [nist-genai, duke-citations]
   moral: Read a citation's details against each other.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: so-003
   type: source
@@ -78,7 +80,8 @@
   invented: [Brannock Institute]
   sources: [caulfield-sift, uchicago-ai]
   moral: Trace a quote to the page it came from.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: so-004
   type: source
@@ -106,7 +109,8 @@
   invented: [Okonkwo-Reyes, Lindahl, Szabo-Grant, Practical Communication Quarterly]
   sources: [nist-genai, mit-sloan-wrong]
   moral: Specific is not the same as real.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: so-005
   type: source
@@ -131,7 +135,8 @@
   invented: [Vantongeren, Journal of Commute Studies]
   sources: [nist-genai, duke-citations]
   moral: Check a source outside the tool that gave it to you.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: so-006
   type: source
@@ -157,4 +162,5 @@
   invented: [Thistlewood, Marrow Lane Properties]
   sources: [uchicago-ai, nist-genai]
   moral: A case you can't find is not a case you can cite.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH

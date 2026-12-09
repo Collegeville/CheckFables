@@ -20,7 +20,7 @@ const Fables = require('../fables-core/fables.js');
 const { loadContent, ROOT } = require('./content.js');
 const { renderExchange, checkQuestion } = require('./checks.js');
 
-const LAUNCH_DAY = null; // set (Mike's choice) once enough questions are reviewed; then never change it
+const LAUNCH_DAY = '2026-12-09'; // the day the game went live (Mike's choice); never change it
 const PREVIEW_DAY = '2026-12-14'; // the preview's first day; afterwards the core replays the set
 const TIME_ZONE = 'America/Chicago';
 const SEED = 'checkfables';

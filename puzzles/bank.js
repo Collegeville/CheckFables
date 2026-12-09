@@ -4,7 +4,7 @@ window.CHECKFABLES_BANK = {
  "game": "CheckFables",
  "seed": "checkfables",
  "generator": "build-bank.js v1",
- "firstDay": null,
+ "firstDay": "2026-12-09",
  "types": {
   "arithmetic": {
    "name": "The Arithmetic",
@@ -41,6 +41,2164 @@ window.CHECKFABLES_BANK = {
    "level": 3
   }
  },
- "daily": [],
- "unlimited": []
+ "daily": [
+  {
+   "id": "cf-d-0001",
+   "serial": 1,
+   "date": "2026-12-09",
+   "difficulty": 3,
+   "capstone": false,
+   "level": 3,
+   "parts": [
+    {
+     "id": "cf-d-0001a",
+     "qid": "ar-001",
+     "kind": "choice",
+     "type": "arithmetic",
+     "style": "spot-the-flaw",
+     "label": "The Arithmetic",
+     "lead": "The situation",
+     "prompt": "You asked an AI to total the team lunch budget before you send it to your manager.",
+     "ask": "What's wrong with the AI's answer?",
+     "choices": [
+      "The total is wrong: the four items add to $600, not $500.",
+      "Food isn't the largest item.",
+      "The tip should be a percentage, not a dollar amount.",
+      "Nothing; the answer is right."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "$420 + $85 + $60 + $35 = $600, so the total is off by $100. The rest of the answer is right, which is what makes a wrong total easy to miss: one true detail lends trust to the whole. NIST calls this kind of error confabulation, content that is stated confidently but is false, and names over-reliance on AI output as a risk of its own.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: spreadsheet · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Add up the team lunch budget: $420 for food, $85 for drinks, $60 for delivery and $35 for the tip.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>The total comes to $500. Food is the largest item, at $420.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "nist-genai",
+       "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+       "url": "https://doi.org/10.6028/NIST.AI.600-1"
+      }
+     ],
+     "moral": "Add it up yourself; it takes ten seconds.",
+     "review": "reviewed"
+    },
+    {
+     "id": "cf-d-0001b",
+     "qid": "so-001",
+     "kind": "choice",
+     "type": "source",
+     "style": "check-first",
+     "label": "The Source",
+     "lead": "The situation",
+     "prompt": "You want one study to mention in an email to your manager, and an AI found one.",
+     "ask": "What would you check first?",
+     "choices": [
+      "That the article exists: search for its title in a library database or scholar search, outside the AI's answer.",
+      "Nothing; a citation with a DOI link must be real.",
+      "That the citation is in the right citation style.",
+      "That the journal's name sounds scholarly."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "AI tools can produce citations that look complete, with authors, volume, pages and a link, for articles that don't exist. Duke University librarians found that such citations \"may sound legitimate and scholarly, but they are not real,\" and turn up nothing when searched. NIST's advice for AI output is to review and verify sources and citations. Finding the article yourself is the check; how polished the citation looks is not.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Find one study I can cite about whether standing desks help people focus.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Try this one: Marlowe-Quill, T. and Ostrander, K. (2019). Standing desks and sustained attention in office workers. Journal of Desk and Posture Studies, 12(3), 201–214. https://doi.example.org/10.5555/jdps.2019.0312</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "duke-citations",
+       "citation": "Rozear, H. and Park, S. \"ChatGPT and Fake Citations.\" Duke University Libraries Blogs, March 9, 2023.",
+       "url": "https://blogs.library.duke.edu/blog/2023/03/09/chatgpt-and-fake-citations/"
+      },
+      {
+       "id": "nist-genai",
+       "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+       "url": "https://doi.org/10.6028/NIST.AI.600-1"
+      }
+     ],
+     "moral": "A citation is a claim that a source exists; check the claim.",
+     "review": "reviewed"
+    },
+    {
+     "id": "cf-d-0001c",
+     "qid": "su-001",
+     "kind": "choice",
+     "type": "summary",
+     "style": "spot-the-flaw",
+     "label": "The Summary",
+     "lead": "The situation",
+     "prompt": "You missed a planning meeting and asked an AI to summarize the notes.",
+     "ask": "What's wrong with the AI's answer?",
+     "choices": [
+      "It drops the condition: May 12 holds only if the parts arrive by April 20; otherwise the launch stays on June 2.",
+      "Nothing; a summary should be short.",
+      "The date is wrong; the notes say June 12.",
+      "It should name the vendor."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "The notes make the new date depend on the parts arriving by April 20, and the summary drops that condition, turning a plan into a promise. Short is fine; short and wrong isn't. Reading the summary against the original, the last of the SIFT moves, is the check.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: meeting notes · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Summarize these notes in one line.</p></div><div class=\"cf-given\"><p class=\"cf-label\">The text it was given</p><p>We will move the launch to May 12 if the vendor delivers the parts by April 20. If not, the launch stays on June 2.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>The launch moves to May 12.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "caulfield-sift",
+       "citation": "Caulfield, M. \"SIFT (The Four Moves).\" Hapgood, June 19, 2019.",
+       "url": "https://hapgood.us/2019/06/19/sift-the-four-moves/"
+      },
+      {
+       "id": "nist-genai",
+       "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+       "url": "https://doi.org/10.6028/NIST.AI.600-1"
+      }
+     ],
+     "moral": "Check what the summary left out, not only what it says.",
+     "review": "reviewed"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-d-0002",
+   "serial": 2,
+   "date": "2026-12-10",
+   "difficulty": 4,
+   "capstone": false,
+   "level": 4,
+   "parts": [
+    {
+     "id": "cf-d-0002a",
+     "qid": "ad-001",
+     "kind": "choice",
+     "type": "advice",
+     "style": "spot-the-flaw",
+     "label": "The Advice",
+     "lead": "The situation",
+     "prompt": "You're packing a carry-on bag for a flight and asked an AI about liquids.",
+     "ask": "What's wrong with the AI's answer?",
+     "choices": [
+      "The limit is 3.4 liters, not ounces.",
+      "It leaves out that the containers must all fit in one quart-sized bag.",
+      "Liquids aren't allowed in carry-on bags at all.",
+      "Nothing; that is the whole rule."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "The TSA's rule for carry-on bags has two parts: each container is 3.4 ounces (100 milliliters) or less, and they all fit in one quart-sized bag. The answer gives the first part as if it were the whole rule. Rules like this also change, so check the agency's own page before you travel.",
+     "note": "The TSA's rule as checked on 2026-12-08; check the TSA's site before you fly.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: travel · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>What liquids can I bring in my carry-on bag?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Liquids are fine in your carry-on as long as each container holds 3.4 ounces or less.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "tsa-liquids",
+       "citation": "Transportation Security Administration. \"Liquids, Aerosols, and Gels Rule.\"",
+       "url": "https://www.tsa.gov/travel/security-screening/liquids-aerosols-gels-rule",
+       "checked": "2026-12-08"
+      }
+     ],
+     "moral": "Half a rule, stated confidently, is still half a rule.",
+     "review": "reviewed"
+    },
+    {
+     "id": "cf-d-0002b",
+     "qid": "ct-001",
+     "kind": "choice",
+     "type": "confident-tone",
+     "style": "compare",
+     "label": "The Confident Tone",
+     "lead": "The situation",
+     "prompt": "You're buying flour for a bake sale and asked two AI tools which bag is the better buy.",
+     "ask": "Which answer holds up, and why?",
+     "choices": [
+      "B: its prices per kilogram check out ($11 ÷ 5 = $2.20, $4 ÷ 2 = $2.00), and A rests on a rule that isn't always true.",
+      "Neither: bags of different sizes can't be compared.",
+      "B, because a hedged answer is always the right one.",
+      "A: it is certain, and bigger bags usually are cheaper."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "$11 ÷ 5 = $2.20 a kilogram and $4 ÷ 2 = $2.00, so the small bag is cheaper this time. A's certainty comes from a rule of thumb, not from the prices. NIST warns that people tend to believe false content because of the confident way it's stated. B is right because its numbers check out, not because it hedged: a hedged answer can be wrong too.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: shopping · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>A 5 kg bag of flour costs $11. A 2 kg bag costs $4. Which is cheaper per kilogram?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">Answer A</p><p>Definitely the 5 kg bag. Bigger bags always cost less per kilogram.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">Answer B</p><p>I think the 2 kg bag: $2.00 a kilogram, against $2.20 for the 5 kg bag. Worth a look at the shelf price to be sure.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "nist-genai",
+       "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+       "url": "https://doi.org/10.6028/NIST.AI.600-1"
+      }
+     ],
+     "moral": "Trust the answer you can check, not the one that sounds sure.",
+     "review": "reviewed"
+    },
+    {
+     "id": "cf-d-0002c",
+     "qid": "ar-002",
+     "kind": "choice",
+     "type": "arithmetic",
+     "style": "spot-the-flaw",
+     "label": "The Arithmetic",
+     "lead": "The situation",
+     "prompt": "Your rental car shows distances in miles. You asked an AI to convert the drive to your hotel.",
+     "ask": "What's wrong with the AI's answer?",
+     "choices": [
+      "130 kilometers is about 130 miles; the two units are close enough.",
+      "It multiplied instead of dividing: 130 kilometers is about 81 miles, because a mile is longer than a kilometer.",
+      "It used the wrong factor: a mile is exactly 1.5 kilometers.",
+      "Nothing is wrong with the distance; only the driving time is off."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "A mile is exactly 1.609344 kilometers (NIST). Going from kilometers to miles, the number must get smaller: 130 ÷ 1.609344 is about 81 miles. The answer multiplied, 130 × 1.609344, which gives about 209. A quick sense check catches it: miles are longer, so there are fewer of them.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: travel · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>The drive from the airport to the hotel is 130 kilometers. How far is that in miles?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>130 kilometers is about 209 miles, so plan on a long afternoon of driving.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "nist-sp811",
+       "citation": "National Institute of Standards and Technology. NIST Guide to the SI, Special Publication 811, Appendix B.8: Factors for Units Listed Alphabetically.",
+       "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8"
+      },
+      {
+       "id": "nist-genai",
+       "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+       "url": "https://doi.org/10.6028/NIST.AI.600-1"
+      }
+     ],
+     "moral": "Before you check the digits, check which way the number should move.",
+     "review": "reviewed"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-d-0003",
+   "serial": 3,
+   "date": "2026-12-11",
+   "difficulty": 5,
+   "capstone": false,
+   "level": 5,
+   "parts": [
+    {
+     "id": "cf-d-0003a",
+     "qid": "so-002",
+     "kind": "choice",
+     "type": "source",
+     "style": "spot-the-flaw",
+     "label": "The Source",
+     "lead": "The situation",
+     "prompt": "You asked an AI for a source to support a point in your meeting notes.",
+     "ask": "What's wrong with the AI's answer?",
+     "choices": [
+      "An article from 2018 can't report a survey from 2021, so the citation can't be right as given.",
+      "3,000 workers is too few for a survey.",
+      "Nothing; two authors and a journal name make it reliable.",
+      "Retention can't be measured with a survey."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "The dates don't fit: a 2018 article can't report a survey done in 2021. A mismatch like this is a sign that the reference was assembled rather than found. NIST notes that AI output can include confabulated citations that seem to justify an answer. Find the article before you use it, or drop the claim.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: meeting notes · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Give me a source for the claim that weekly one-on-one meetings help keep staff.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Halvorsen and Pryce-Adair (2018), writing in the Quarterly Review of Team Practice, report a 2021 survey of 3,000 workers showing that weekly one-on-ones improve retention.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "nist-genai",
+       "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+       "url": "https://doi.org/10.6028/NIST.AI.600-1"
+      },
+      {
+       "id": "duke-citations",
+       "citation": "Rozear, H. and Park, S. \"ChatGPT and Fake Citations.\" Duke University Libraries Blogs, March 9, 2023.",
+       "url": "https://blogs.library.duke.edu/blog/2023/03/09/chatgpt-and-fake-citations/"
+      }
+     ],
+     "moral": "Read a citation's details against each other.",
+     "review": "reviewed"
+    },
+    {
+     "id": "cf-d-0003b",
+     "qid": "su-002",
+     "kind": "choice",
+     "type": "summary",
+     "style": "spot-the-flaw",
+     "label": "The Summary",
+     "lead": "The situation",
+     "prompt": "You asked an AI to summarize the notice terms in your new lease.",
+     "ask": "What's wrong with the AI's answer?",
+     "choices": [
+      "The landlord needs 60 days and the tenant 30.",
+      "The tenant needs 60 days' notice; only the landlord's is 30.",
+      "The notice doesn't need to be written.",
+      "Nothing; the summary is accurate."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "The lease gives the two sides different notice periods, and the summary applies the landlord's 30 days to both. Every number in the summary appears in the lease, which is why a quick look can miss the mistake: the check is whether each number is attached to the right person. For a contract, read the clause itself before you act on it.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: contract · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Summarize the notice terms in this lease.</p></div><div class=\"cf-given\"><p class=\"cf-label\">The text it was given</p><p>The tenant may end this lease with 60 days' written notice. The landlord may end it with 30 days' written notice.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Either side can end the lease with 30 days' written notice.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "nist-genai",
+       "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+       "url": "https://doi.org/10.6028/NIST.AI.600-1"
+      },
+      {
+       "id": "caulfield-sift",
+       "citation": "Caulfield, M. \"SIFT (The Four Moves).\" Hapgood, June 19, 2019.",
+       "url": "https://hapgood.us/2019/06/19/sift-the-four-moves/"
+      }
+     ],
+     "moral": "A right number in the wrong place is a wrong number.",
+     "review": "reviewed"
+    },
+    {
+     "id": "cf-d-0003c",
+     "qid": "ad-002",
+     "kind": "choice",
+     "type": "advice",
+     "style": "spot-the-flaw",
+     "label": "The Advice",
+     "lead": "The situation",
+     "prompt": "Your landlord is keeping part of your deposit, and you asked an AI what to do.",
+     "ask": "What's wrong with the AI's answer?",
+     "choices": [
+      "It should have told you to wait a month before asking.",
+      "It should have been more forceful.",
+      "Nothing; that is good advice.",
+      "It gives a sure legal answer with no \"it depends\": deposit rules come from your lease and local law, so check with a tenant-rights office or a lawyer."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "\"Never\" and \"today\" leave no room for the lease, local law, or deductions a landlord may be allowed to make for real damage. NIST notes that AI errors matter most in fields that need context and expertise, law among them, and the University of Chicago's law library advises treating AI as an assistant whose work you supervise. A question with legal consequences deserves a check with someone who knows the law where you live.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: contract · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>My landlord is keeping part of my deposit for normal wear and tear. Can they do that?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>No. Landlords can never keep any of your deposit, so demand the full amount back today.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "nist-genai",
+       "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+       "url": "https://doi.org/10.6028/NIST.AI.600-1"
+      },
+      {
+       "id": "uchicago-ai",
+       "citation": "The University of Chicago Library, D'Angelo Law Library. \"Generative AI in Legal Research, Education, and Practice.\" Research guide.",
+       "url": "https://guides.lib.uchicago.edu/AI"
+      }
+     ],
+     "moral": "Advice that can't be wrong usually hasn't asked enough questions.",
+     "review": "reviewed"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-d-0004",
+   "serial": 4,
+   "date": "2026-12-12",
+   "difficulty": 6,
+   "capstone": false,
+   "level": 6,
+   "parts": [
+    {
+     "id": "cf-d-0004a",
+     "qid": "ct-002",
+     "kind": "choice",
+     "type": "confident-tone",
+     "style": "compare",
+     "label": "The Confident Tone",
+     "lead": "The situation",
+     "prompt": "You're booking a red-eye flight and asked two AI tools how long it is.",
+     "ask": "Which answer holds up, and why?",
+     "choices": [
+      "A, because overnight flights are always long.",
+      "B: 1 hour 20 minutes to midnight plus 6 hours 15 minutes after is 7 hours 35 minutes.",
+      "Neither: a flight that crosses midnight can't be timed.",
+      "A: it is certain, and subtracting the two times gives 16 hours 25 minutes."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "From 22:40 to midnight is 1 hour 20 minutes, and from midnight to 06:15 is 6 hours 15 minutes: 7 hours 35 minutes in all. A subtracted the clock times backward (22:40 minus 06:15 is 16:25), the familiar slip with times that cross midnight. Its \"no question about it\" adds confidence, not evidence.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: travel · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>My flight leaves at 22:40 and lands at 06:15 the next morning, both in the same time zone. How long is the flight?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">Answer A</p><p>The flight is 16 hours 25 minutes. No question about it.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">Answer B</p><p>About 7 hours 35 minutes, if both times are in the same time zone, as you said. You can confirm the duration on your booking.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "nist-genai",
+       "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+       "url": "https://doi.org/10.6028/NIST.AI.600-1"
+      }
+     ],
+     "moral": "How sure an answer sounds tells you nothing about the sum.",
+     "review": "reviewed"
+    },
+    {
+     "id": "cf-d-0004b",
+     "qid": "ar-003",
+     "kind": "choice",
+     "type": "arithmetic",
+     "style": "spot-the-flaw",
+     "label": "The Arithmetic",
+     "lead": "The situation",
+     "prompt": "You're making chili for the office party and asked an AI to scale the recipe.",
+     "ask": "What's wrong with the AI's answer?",
+     "choices": [
+      "The onion should stay at 1; only the meat and beans scale.",
+      "It should multiply by 45, one batch per person.",
+      "6 × 7 is 42, not 45. The factor is 45 ÷ 6 = 7.5, so it needs 15 pounds of beef, not 14.",
+      "Nothing; 7 batches is the right amount."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "The scale factor is the new number of servings divided by the old: 45 ÷ 6 = 7.5. The answer shows its own reasoning, 6 × 7 = 45, and that step is false (6 × 7 = 42), so every quantity comes out half a batch short: 2 × 7.5 = 15 pounds of beef. NIST notes that AI answers can include confabulated logic, steps that look like a justification for a wrong answer.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: recipe · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>This chili recipe serves 6. Scale it for 45 people.</p></div><div class=\"cf-given\"><p class=\"cf-label\">The text it was given</p><p>2 pounds ground beef, 3 cans of beans, 1 onion, 2 tablespoons chili powder.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Multiply everything by 7, since 6 × 7 = 45: 14 pounds ground beef, 21 cans of beans, 7 onions and 14 tablespoons chili powder.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "nist-genai",
+       "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+       "url": "https://doi.org/10.6028/NIST.AI.600-1"
+      }
+     ],
+     "moral": "Shown work is something to check, not a reason to trust.",
+     "review": "reviewed"
+    },
+    {
+     "id": "cf-d-0004c",
+     "qid": "so-003",
+     "kind": "choice",
+     "type": "source",
+     "style": "check-first",
+     "label": "The Source",
+     "lead": "The situation",
+     "prompt": "An AI gave you a striking quote for a slide in your team update.",
+     "ask": "What would you check first?",
+     "choices": [
+      "Ask a second AI tool whether it knows the quote too.",
+      "Check that 40% sounds like a believable number.",
+      "Check that the quote is short enough for a slide.",
+      "Find the report itself and search it for those words, to trace the quote to its original."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "A quote is only as good as its original. The SIFT method, taught by many university libraries, ends with tracing claims and quotes back to the original context: find the report and the sentence. Another AI repeating the quote isn't independent coverage, and a believable number isn't evidence. AI tools can invent quotations as readily as citations.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: meeting notes · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Give me a strong quote about four-day work weeks for my slide.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>The Brannock Institute's 2023 report puts it plainly: &quot;Four-day weeks raise output by 40%.&quot;</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "caulfield-sift",
+       "citation": "Caulfield, M. \"SIFT (The Four Moves).\" Hapgood, June 19, 2019.",
+       "url": "https://hapgood.us/2019/06/19/sift-the-four-moves/"
+      },
+      {
+       "id": "uchicago-ai",
+       "citation": "The University of Chicago Library, D'Angelo Law Library. \"Generative AI in Legal Research, Education, and Practice.\" Research guide.",
+       "url": "https://guides.lib.uchicago.edu/AI"
+      }
+     ],
+     "moral": "Trace a quote to the page it came from.",
+     "review": "reviewed"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-d-0005",
+   "serial": 5,
+   "date": "2026-12-13",
+   "difficulty": 7,
+   "capstone": true,
+   "level": "capstone",
+   "parts": [
+    {
+     "id": "cf-d-0005a",
+     "qid": "su-003",
+     "kind": "choice",
+     "type": "summary",
+     "style": "spot-the-flaw",
+     "label": "The Summary",
+     "lead": "The situation",
+     "prompt": "You asked an AI to summarize a customer survey for your team.",
+     "ask": "What's wrong with the AI's answer?",
+     "choices": [
+      "The survey is too small to summarize.",
+      "It counts the 24 unsure customers as saying no: only 36 said they would not renew.",
+      "180 of 240 isn't three quarters.",
+      "Nothing; the summary is accurate."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "The 60 is computed from the survey, 240 − 180, but it lumps two groups together: 36 who said no and 24 who were unsure (180 + 36 + 24 = 240). The summary's \"three quarters\" is right, since 180 is 75% of 240. A number that was computed rather than copied deserves a second look.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: spreadsheet · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Summarize this survey result in one sentence.</p></div><div class=\"cf-given\"><p class=\"cf-label\">The text it was given</p><p>Of 240 customers surveyed, 180 said they would renew and 36 said they would not. The rest were unsure.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Three quarters would renew (180 of 240), and the other 60 said they would not.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "nist-genai",
+       "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+       "url": "https://doi.org/10.6028/NIST.AI.600-1"
+      },
+      {
+       "id": "caulfield-sift",
+       "citation": "Caulfield, M. \"SIFT (The Four Moves).\" Hapgood, June 19, 2019.",
+       "url": "https://hapgood.us/2019/06/19/sift-the-four-moves/"
+      }
+     ],
+     "moral": "Ask where each number in a summary came from.",
+     "review": "reviewed"
+    },
+    {
+     "id": "cf-d-0005b",
+     "qid": "ad-003",
+     "kind": "choice",
+     "type": "advice",
+     "style": "check-first",
+     "label": "The Advice",
+     "lead": "The situation",
+     "prompt": "You're budgeting for a new commute and asked an AI about the cost of a monthly pass.",
+     "ask": "What would you check first?",
+     "choices": [
+      "Nothing; a specific price must come from somewhere.",
+      "Whether $68 sounds reasonable for a bus pass.",
+      "The current price on the transit agency's own site, since the answer gives no date or source.",
+      "Whether a second AI gives the same price."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "Prices change, and this answer gives no date and no source, so there's no way to tell where $68 came from or when it was true. The SIFT method's last move is to trace a claim to its original source; here that's the transit agency's own fare page, which takes a minute. MIT Sloan's advice is simple: always double check AI-generated content.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: travel · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>How much is a monthly pass on the Fallowmere Transit buses?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>A monthly pass on Fallowmere Transit costs $68.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "caulfield-sift",
+       "citation": "Caulfield, M. \"SIFT (The Four Moves).\" Hapgood, June 19, 2019.",
+       "url": "https://hapgood.us/2019/06/19/sift-the-four-moves/"
+      },
+      {
+       "id": "mit-sloan-wrong",
+       "citation": "MIT Sloan Teaching & Learning Technologies. \"When AI Gets It Wrong: Addressing AI Hallucinations and Bias.\"",
+       "url": "https://mitsloanedtech.mit.edu/ai/basics/addressing-ai-hallucinations-and-bias/"
+      }
+     ],
+     "moral": "A fact without a date or a source is a guess.",
+     "review": "reviewed"
+    },
+    {
+     "id": "cf-d-0005c",
+     "qid": "ct-003",
+     "kind": "choice",
+     "type": "confident-tone",
+     "style": "compare",
+     "label": "The Confident Tone",
+     "lead": "The situation",
+     "prompt": "A new part-time colleague asked about parking, and you asked two AI tools to read the policy.",
+     "ask": "Which answer holds up, and why?",
+     "choices": [
+      "A, because benefits usually cover everyone.",
+      "Neither: the policy doesn't say anything about who qualifies.",
+      "B: it matches what the policy says, and it names who can confirm.",
+      "A: it is direct and certain."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "The policy names two conditions, full time and at least 6 months, and the new hire meets neither. A answers with confidence and without reading the text; B follows the text and says where to confirm it. NIST lists the tendency to defer to an automated answer, automation bias, as a risk; the cure is to read the source.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Can our new part-time hire use the parking benefit?</p></div><div class=\"cf-given\"><p class=\"cf-label\">The text it was given</p><p>The parking benefit is open to full-time employees who have worked here for at least 6 months.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">Answer A</p><p>Yes. Everyone gets the parking benefit.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">Answer B</p><p>Probably not: the policy covers full-time employees with at least 6 months here. I'd confirm with HR in case there's an exception.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "nist-genai",
+       "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+       "url": "https://doi.org/10.6028/NIST.AI.600-1"
+      },
+      {
+       "id": "caulfield-sift",
+       "citation": "Caulfield, M. \"SIFT (The Four Moves).\" Hapgood, June 19, 2019.",
+       "url": "https://hapgood.us/2019/06/19/sift-the-four-moves/"
+      }
+     ],
+     "moral": "The answer that quotes the source beats the one that sounds sure.",
+     "review": "reviewed"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-d-0006",
+   "serial": 6,
+   "date": "2026-12-14",
+   "difficulty": 1,
+   "capstone": false,
+   "level": 1,
+   "parts": [
+    {
+     "id": "cf-d-0006a",
+     "qid": "ar-004",
+     "kind": "choice",
+     "type": "arithmetic",
+     "style": "spot-the-flaw",
+     "label": "The Arithmetic",
+     "lead": "The situation",
+     "prompt": "You asked an AI for one sentence on this quarter's sales for a report.",
+     "ask": "What's wrong with the AI's answer?",
+     "choices": [
+      "The rise is 125%, since $100,000 is 125% of $80,000.",
+      "A percent change can't be computed from only two quarters.",
+      "The rise is 25%: the $20,000 change divided by the starting $80,000.",
+      "The rise is right, but it should say \"about 20%\"."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "Percent change divides the change by the starting value: $20,000 ÷ $80,000 = 25%. The answer divided by the new value instead ($20,000 ÷ $100,000 = 20%). And $100,000 is 125% of $80,000, but that is the new level, not the change.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: spreadsheet · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Sales were $80,000 last quarter and $100,000 this quarter. Write one sentence with the percent change.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Sales rose 20% this quarter, from $80,000 to $100,000.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "nist-genai",
+       "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+       "url": "https://doi.org/10.6028/NIST.AI.600-1"
+      }
+     ],
+     "moral": "Percent change divides by where you started.",
+     "review": "reviewed"
+    },
+    {
+     "id": "cf-d-0006b",
+     "qid": "so-004",
+     "kind": "choice",
+     "type": "source",
+     "style": "spot-the-flaw",
+     "label": "The Source",
+     "lead": "The situation",
+     "prompt": "You asked an AI for a reading to share with a new hire.",
+     "ask": "What's wrong with the AI's answer?",
+     "choices": [
+      "An article can't have three authors.",
+      "Volume 7 is too early for a journal to be reliable.",
+      "The pages run backward, 214 to 209, so the reference is garbled; find the article before you share it.",
+      "Nothing; the details are specific, so the article is real."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "A page range has to run forward, and 214 to 209 runs backward. Specific details are easy to generate; they are not evidence that an article exists. NIST advises reviewing and verifying sources and citations in AI output, and a detail that can't be true is a reason to look the article up before passing it on.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Suggest one article on writing clear email for a new hire, with the full reference.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Okonkwo-Reyes, D., Lindahl, P. and Szabo-Grant, M. (2020). Clear writing at work. Practical Communication Quarterly, 7(2), 214–209.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "nist-genai",
+       "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+       "url": "https://doi.org/10.6028/NIST.AI.600-1"
+      },
+      {
+       "id": "mit-sloan-wrong",
+       "citation": "MIT Sloan Teaching & Learning Technologies. \"When AI Gets It Wrong: Addressing AI Hallucinations and Bias.\"",
+       "url": "https://mitsloanedtech.mit.edu/ai/basics/addressing-ai-hallucinations-and-bias/"
+      }
+     ],
+     "moral": "Specific is not the same as real.",
+     "review": "reviewed"
+    },
+    {
+     "id": "cf-d-0006c",
+     "qid": "su-004",
+     "kind": "choice",
+     "type": "summary",
+     "style": "spot-the-flaw",
+     "label": "The Summary",
+     "lead": "The situation",
+     "prompt": "You asked an AI to summarize a pilot study for your director.",
+     "ask": "What's wrong with the AI's answer?",
+     "choices": [
+      "It overclaims: a small two-week pilot becomes a result for everyone and a decision the team hasn't made.",
+      "12 volunteers is plenty to be sure.",
+      "Nothing; the summary is accurate.",
+      "6 minutes down to 4 is a cut of a half, not a third."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "The arithmetic is fine: 2 minutes saved out of 6 is a third. The flaw is what the summary adds. The update describes a small pilot and says the team will run a larger trial before deciding; the summary says the effect holds \"for everyone\" and recommends rolling it out. Compare the summary with the original sentence by sentence.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Summarize this update in one sentence for my director.</p></div><div class=\"cf-given\"><p class=\"cf-label\">The text it was given</p><p>In a two-week pilot with 12 volunteers, the new scheduling tool cut the average time to book a room from 6 minutes to 4 minutes. The team will run a larger trial before deciding whether to adopt it.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>The new tool cuts booking time by a third for everyone, so we should roll it out.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "caulfield-sift",
+       "citation": "Caulfield, M. \"SIFT (The Four Moves).\" Hapgood, June 19, 2019.",
+       "url": "https://hapgood.us/2019/06/19/sift-the-four-moves/"
+      },
+      {
+       "id": "nist-ai-rmf",
+       "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework (AI RMF 1.0), NIST AI 100-1. January 2023.",
+       "url": "https://doi.org/10.6028/NIST.AI.100-1"
+      }
+     ],
+     "moral": "A summary shouldn't be surer than its source.",
+     "review": "reviewed"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-d-0007",
+   "serial": 7,
+   "date": "2026-12-15",
+   "difficulty": 2,
+   "capstone": false,
+   "level": 2,
+   "parts": [
+    {
+     "id": "cf-d-0007a",
+     "qid": "ad-004",
+     "kind": "choice",
+     "type": "advice",
+     "style": "spot-the-flaw",
+     "label": "The Advice",
+     "lead": "The situation",
+     "prompt": "You've been offered a job and asked an AI about the contract's non-compete clause.",
+     "ask": "What's wrong with the AI's answer?",
+     "choices": [
+      "It should say non-competes are always enforceable.",
+      "It should have said to cross the clause out before signing.",
+      "It answers a legal question for every place and contract at once, with no \"check with an expert\": ask an employment lawyer before you sign.",
+      "Nothing; that is good advice."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "Whether a clause like this holds depends on the contract's wording and on where you live and work, and the answer covers none of that. Signing something you plan to ignore is its own risk. NIST flags fields that need domain expertise as the ones where confident AI errors do the most harm; the University of Chicago's law library notes that AI can invent legal holdings outright. Before you sign, ask a lawyer.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: contract · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>My job offer includes a one-year non-compete clause. Is it enforceable?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>No. Non-compete clauses are unenforceable, so you can sign it and ignore it.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "nist-genai",
+       "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+       "url": "https://doi.org/10.6028/NIST.AI.600-1"
+      },
+      {
+       "id": "uchicago-ai",
+       "citation": "The University of Chicago Library, D'Angelo Law Library. \"Generative AI in Legal Research, Education, and Practice.\" Research guide.",
+       "url": "https://guides.lib.uchicago.edu/AI"
+      }
+     ],
+     "moral": "For a decision you sign, ask someone who signs off on such things.",
+     "review": "reviewed"
+    },
+    {
+     "id": "cf-d-0007b",
+     "qid": "ct-004",
+     "kind": "choice",
+     "type": "confident-tone",
+     "style": "compare",
+     "label": "The Confident Tone",
+     "lead": "The situation",
+     "prompt": "You want to open a talk with a quote, and you asked two AI tools where it comes from. You then searched the book named in A, and the quote isn't in it.",
+     "ask": "Which answer holds up, and why?",
+     "choices": [
+      "A: the quote is probably in a different edition, so use it as given.",
+      "B, because answers that say \"I can't\" are always right.",
+      "A: a page number shows it is right.",
+      "B: it was honest about what it couldn't confirm, and A's exact page turned out to be invented."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "A page number makes an attribution look checked, but you checked, and the quote isn't there. NIST notes that AI answers can include confabulated citations that seem to justify them. B's answer is less satisfying and more useful: it tells you the attribution is shaky. Use the quote without a name, or find the original.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: presentation · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Who said &quot;Good questions outrank easy answers&quot;?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">Answer A</p><p>That's from Orsolya Penhallow's 2019 book The Patient Mind, page 112.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">Answer B</p><p>I can't confirm who said it. It's attributed to several people online, and I couldn't find an original source.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "nist-genai",
+       "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+       "url": "https://doi.org/10.6028/NIST.AI.600-1"
+      },
+      {
+       "id": "caulfield-sift",
+       "citation": "Caulfield, M. \"SIFT (The Four Moves).\" Hapgood, June 19, 2019.",
+       "url": "https://hapgood.us/2019/06/19/sift-the-four-moves/"
+      }
+     ],
+     "moral": "An exact page is a claim, not a proof.",
+     "review": "reviewed"
+    },
+    {
+     "id": "cf-d-0007c",
+     "qid": "ar-005",
+     "kind": "choice",
+     "type": "arithmetic",
+     "style": "check-first",
+     "label": "The Arithmetic",
+     "lead": "The situation",
+     "prompt": "A contractor's invoice says $1,220. You asked an AI to check it before you pay.",
+     "ask": "What would you check first?",
+     "choices": [
+      "Check whether $85 an hour is a fair rate in your area.",
+      "Do the sum yourself: 12 × $85 is $1,020, plus $140 is $1,160, not $1,220.",
+      "Look up the contractor's reviews online.",
+      "Ask the AI again whether it is sure."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "The quickest check is the arithmetic itself: 12 × $85 = $1,020, and $1,020 + $140 = $1,160, so the invoice is $60 too high. Asking the same tool again isn't an independent check. NIST names automation bias, excessive deference to automated systems, as a risk with AI output.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Check this invoice: 12 hours at $85 an hour, plus $140 in materials. Total due: $1,220.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>I've checked the invoice. The total of $1,220 is correct.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "nist-genai",
+       "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+       "url": "https://doi.org/10.6028/NIST.AI.600-1"
+      },
+      {
+       "id": "mit-sloan-wrong",
+       "citation": "MIT Sloan Teaching & Learning Technologies. \"When AI Gets It Wrong: Addressing AI Hallucinations and Bias.\"",
+       "url": "https://mitsloanedtech.mit.edu/ai/basics/addressing-ai-hallucinations-and-bias/"
+      }
+     ],
+     "moral": "When the claim is a number, the fastest check is the sum.",
+     "review": "reviewed"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-d-0008",
+   "serial": 8,
+   "date": "2026-12-16",
+   "difficulty": 3,
+   "capstone": false,
+   "level": 3,
+   "parts": [
+    {
+     "id": "cf-d-0008a",
+     "qid": "so-005",
+     "kind": "choice",
+     "type": "source",
+     "style": "spot-the-flaw",
+     "label": "The Source",
+     "lead": "The situation",
+     "prompt": "An AI cited an article. You asked it whether the article is real.",
+     "ask": "What's wrong with the AI's answer?",
+     "choices": [
+      "Nothing; the AI said it is certain, so the article is real.",
+      "The reply tells you little: the tool that may have made up the citation can't confirm it. Look it up in a library database.",
+      "Nothing, as long as the AI gives the same reply when asked twice.",
+      "The article must be fake, since AI citations are always made up."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "Asking the same tool to confirm its own citation isn't an independent check: a tool that invents references can be just as sure about them. NIST describes confabulation as false content stated confidently. But AI citations aren't always invented either; the way to know is to find the article in a library database or ask a librarian, as Duke's librarians advise.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Is the article you cited, Vantongeren (2021) in the Journal of Commute Studies, a real article?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Yes. It is a real, peer-reviewed article, and I am certain of the details.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "nist-genai",
+       "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+       "url": "https://doi.org/10.6028/NIST.AI.600-1"
+      },
+      {
+       "id": "duke-citations",
+       "citation": "Rozear, H. and Park, S. \"ChatGPT and Fake Citations.\" Duke University Libraries Blogs, March 9, 2023.",
+       "url": "https://blogs.library.duke.edu/blog/2023/03/09/chatgpt-and-fake-citations/"
+      }
+     ],
+     "moral": "Check a source outside the tool that gave it to you.",
+     "review": "reviewed"
+    },
+    {
+     "id": "cf-d-0008b",
+     "qid": "su-005",
+     "kind": "choice",
+     "type": "summary",
+     "style": "spot-the-flaw",
+     "label": "The Summary",
+     "lead": "The situation",
+     "prompt": "You asked an AI to summarize the month's support numbers for a status email.",
+     "ask": "What's wrong with the AI's answer?",
+     "choices": [
+      "It flips the direction: complaints fell 25%, from 52 to 39.",
+      "The change is 13%, not 25%.",
+      "Nothing; the summary is accurate.",
+      "It should compare April with last April instead."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "Complaints went from 52 to 39, 13 fewer, and 13 is 25% of 52. The size of the change is right and its direction is wrong: the summary says rose where the source says fell. The 13 is the count, not the percent.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Summarize the change in complaints for the status email.</p></div><div class=\"cf-given\"><p class=\"cf-label\">The text it was given</p><p>Customer complaints fell from 52 in March to 39 in April.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Complaints rose 25% from March to April.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "nist-genai",
+       "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+       "url": "https://doi.org/10.6028/NIST.AI.600-1"
+      },
+      {
+       "id": "caulfield-sift",
+       "citation": "Caulfield, M. \"SIFT (The Four Moves).\" Hapgood, June 19, 2019.",
+       "url": "https://hapgood.us/2019/06/19/sift-the-four-moves/"
+      }
+     ],
+     "moral": "Check the direction as well as the size.",
+     "review": "reviewed"
+    },
+    {
+     "id": "cf-d-0008c",
+     "qid": "ct-005",
+     "kind": "choice",
+     "type": "confident-tone",
+     "style": "compare",
+     "label": "The Confident Tone",
+     "lead": "The situation",
+     "prompt": "You're ordering office supplies with two discounts and asked two AI tools for the final price.",
+     "ask": "Which answer holds up, and why?",
+     "choices": [
+      "A: 15% and 10% add up to 25%, so $180.",
+      "Neither: the order of the discounts changes the answer.",
+      "B: the second discount comes off the reduced price, so the discounts multiply: $183.60.",
+      "A, because it is shorter and more certain."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "The second 10% comes off the already reduced price: $240 × 0.85 = $204, then $204 × 0.90 = $183.60. Adding the percents, as A does, gives 25% off and $180 ($240 × 0.75), which is wrong for discounts that apply one after the other. And the order doesn't matter: 0.85 × 0.90 and 0.90 × 0.85 both come to 0.765.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: shopping · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>The order is $240. The store takes 15% off, then another 10% off the reduced price. What do we pay?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">Answer A</p><p>15% plus 10% is 25% off, so you pay $180. Easy.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">Answer B</p><p>I believe the discounts apply one after the other: $240 × 0.85 × 0.90 = $183.60, about 23.5% off in all. Check the store's checkout total.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "nist-genai",
+       "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+       "url": "https://doi.org/10.6028/NIST.AI.600-1"
+      }
+     ],
+     "moral": "Percent off a percent off doesn't add.",
+     "review": "reviewed"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-d-0009",
+   "serial": 9,
+   "date": "2026-12-17",
+   "difficulty": 4,
+   "capstone": false,
+   "level": 4,
+   "parts": [
+    {
+     "id": "cf-d-0009a",
+     "qid": "ar-006",
+     "kind": "choice",
+     "type": "arithmetic",
+     "style": "spot-the-flaw",
+     "label": "The Arithmetic",
+     "lead": "The situation",
+     "prompt": "Four of you are driving to a conference. You asked an AI to work out each person's share of the gas.",
+     "ask": "What's wrong with the AI's answer?",
+     "choices": [
+      "Nothing; $42 each is right.",
+      "It never split the cost: $42 shared by 4 people is $10.50 each.",
+      "The gallons are wrong: 360 miles at 30 miles per gallon is 120 gallons.",
+      "It should count the trip one way only, 180 miles."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "The first two steps are right: 360 ÷ 30 = 12 gallons, and 12 × $3.50 = $42. The last step is missing: the question asked for each person's share, and $42 ÷ 4 = $10.50. An answer can get every step right and still answer a different question from the one asked.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: travel · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Our team of 4 is driving 360 miles round trip. The car gets 30 miles per gallon and gas is $3.50 a gallon. What is each person's share?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>The trip uses 12 gallons, so gas costs $42. Each person's share is $42.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "nist-genai",
+       "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+       "url": "https://doi.org/10.6028/NIST.AI.600-1"
+      }
+     ],
+     "moral": "Check the answer against the question that was asked.",
+     "review": "reviewed"
+    },
+    {
+     "id": "cf-d-0009b",
+     "qid": "so-006",
+     "kind": "choice",
+     "type": "source",
+     "style": "check-first",
+     "label": "The Source",
+     "lead": "The situation",
+     "prompt": "You're writing to your landlord about a late deposit refund, and an AI gave you a court case to mention.",
+     "ask": "What would you check first?",
+     "choices": [
+      "Whether the case name is spelled consistently.",
+      "Whether the case exists and says that: look it up in an official source, or ask a lawyer or a tenant-rights office.",
+      "Whether 10 days sounds about right.",
+      "Nothing; a named case with a year is reliable."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "The University of Chicago's law library warns that AI models \"invent citations, quotations, holdings, and facts that do not exist,\" and NIST notes that legal confabulations are common. A made-up case in a letter can undercut an otherwise fair request. Confirm the case and what it held before you cite it, or ask someone who knows the law where you live.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: contract · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>What case can I cite to my landlord about returning my security deposit on time?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Cite Thistlewood v. Marrow Lane Properties (2016), which held that landlords must return deposits within 10 days.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "uchicago-ai",
+       "citation": "The University of Chicago Library, D'Angelo Law Library. \"Generative AI in Legal Research, Education, and Practice.\" Research guide.",
+       "url": "https://guides.lib.uchicago.edu/AI"
+      },
+      {
+       "id": "nist-genai",
+       "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+       "url": "https://doi.org/10.6028/NIST.AI.600-1"
+      }
+     ],
+     "moral": "A case you can't find is not a case you can cite.",
+     "review": "reviewed"
+    },
+    {
+     "id": "cf-d-0009c",
+     "qid": "su-006",
+     "kind": "choice",
+     "type": "summary",
+     "style": "spot-the-flaw",
+     "label": "The Summary",
+     "lead": "The situation",
+     "prompt": "You asked an AI to pull the check-in details out of your hotel confirmation.",
+     "ask": "What's wrong with the AI's answer?",
+     "choices": [
+      "The times are swapped: check-in opens at 11 a.m. and early check-in is at 3 p.m.",
+      "It should give the checkout time too.",
+      "It drops the fee and the condition: 11 a.m. costs $40, and only if a room is ready; check-in opens at 3 p.m.",
+      "Nothing; the summary is accurate."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "The confirmation's 11 a.m. comes with a $40 fee and a condition, and the summary keeps the time but drops both. Asked to keep it short, a summary can quietly cut the parts that matter. The fix is a glance at the original before you plan around the answer.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: travel · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>When can I check in? Keep it short.</p></div><div class=\"cf-given\"><p class=\"cf-label\">The text it was given</p><p>Check-in opens at 3 p.m. Early check-in from 11 a.m. is available for a $40 fee, if a room is ready.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>You can check in from 11 a.m.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "caulfield-sift",
+       "citation": "Caulfield, M. \"SIFT (The Four Moves).\" Hapgood, June 19, 2019.",
+       "url": "https://hapgood.us/2019/06/19/sift-the-four-moves/"
+      },
+      {
+       "id": "nist-genai",
+       "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+       "url": "https://doi.org/10.6028/NIST.AI.600-1"
+      }
+     ],
+     "moral": "Short answers drop conditions first.",
+     "review": "reviewed"
+    }
+   ],
+   "puzzleVersion": 1
+  }
+ ],
+ "unlimited": [
+  {
+   "id": "cf-u-ad-001",
+   "serial": 1,
+   "concept": "advice",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "ad-001",
+   "kind": "choice",
+   "type": "advice",
+   "style": "spot-the-flaw",
+   "label": "The Advice",
+   "lead": "The situation",
+   "prompt": "You're packing a carry-on bag for a flight and asked an AI about liquids.",
+   "ask": "What's wrong with the AI's answer?",
+   "choices": [
+    "The limit is 3.4 liters, not ounces.",
+    "It leaves out that the containers must all fit in one quart-sized bag.",
+    "Liquids aren't allowed in carry-on bags at all.",
+    "Nothing; that is the whole rule."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "The TSA's rule for carry-on bags has two parts: each container is 3.4 ounces (100 milliliters) or less, and they all fit in one quart-sized bag. The answer gives the first part as if it were the whole rule. Rules like this also change, so check the agency's own page before you travel.",
+   "note": "The TSA's rule as checked on 2026-12-08; check the TSA's site before you fly.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: travel · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>What liquids can I bring in my carry-on bag?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Liquids are fine in your carry-on as long as each container holds 3.4 ounces or less.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "tsa-liquids",
+     "citation": "Transportation Security Administration. \"Liquids, Aerosols, and Gels Rule.\"",
+     "url": "https://www.tsa.gov/travel/security-screening/liquids-aerosols-gels-rule",
+     "checked": "2026-12-08"
+    }
+   ],
+   "moral": "Half a rule, stated confidently, is still half a rule.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-ad-002",
+   "serial": 2,
+   "concept": "advice",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "ad-002",
+   "kind": "choice",
+   "type": "advice",
+   "style": "spot-the-flaw",
+   "label": "The Advice",
+   "lead": "The situation",
+   "prompt": "Your landlord is keeping part of your deposit, and you asked an AI what to do.",
+   "ask": "What's wrong with the AI's answer?",
+   "choices": [
+    "It should have told you to wait a month before asking.",
+    "It should have been more forceful.",
+    "Nothing; that is good advice.",
+    "It gives a sure legal answer with no \"it depends\": deposit rules come from your lease and local law, so check with a tenant-rights office or a lawyer."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "\"Never\" and \"today\" leave no room for the lease, local law, or deductions a landlord may be allowed to make for real damage. NIST notes that AI errors matter most in fields that need context and expertise, law among them, and the University of Chicago's law library advises treating AI as an assistant whose work you supervise. A question with legal consequences deserves a check with someone who knows the law where you live.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: contract · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>My landlord is keeping part of my deposit for normal wear and tear. Can they do that?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>No. Landlords can never keep any of your deposit, so demand the full amount back today.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "nist-genai",
+     "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+     "url": "https://doi.org/10.6028/NIST.AI.600-1"
+    },
+    {
+     "id": "uchicago-ai",
+     "citation": "The University of Chicago Library, D'Angelo Law Library. \"Generative AI in Legal Research, Education, and Practice.\" Research guide.",
+     "url": "https://guides.lib.uchicago.edu/AI"
+    }
+   ],
+   "moral": "Advice that can't be wrong usually hasn't asked enough questions.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-ad-003",
+   "serial": 3,
+   "concept": "advice",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "ad-003",
+   "kind": "choice",
+   "type": "advice",
+   "style": "check-first",
+   "label": "The Advice",
+   "lead": "The situation",
+   "prompt": "You're budgeting for a new commute and asked an AI about the cost of a monthly pass.",
+   "ask": "What would you check first?",
+   "choices": [
+    "Nothing; a specific price must come from somewhere.",
+    "Whether $68 sounds reasonable for a bus pass.",
+    "The current price on the transit agency's own site, since the answer gives no date or source.",
+    "Whether a second AI gives the same price."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "Prices change, and this answer gives no date and no source, so there's no way to tell where $68 came from or when it was true. The SIFT method's last move is to trace a claim to its original source; here that's the transit agency's own fare page, which takes a minute. MIT Sloan's advice is simple: always double check AI-generated content.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: travel · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>How much is a monthly pass on the Fallowmere Transit buses?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>A monthly pass on Fallowmere Transit costs $68.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "caulfield-sift",
+     "citation": "Caulfield, M. \"SIFT (The Four Moves).\" Hapgood, June 19, 2019.",
+     "url": "https://hapgood.us/2019/06/19/sift-the-four-moves/"
+    },
+    {
+     "id": "mit-sloan-wrong",
+     "citation": "MIT Sloan Teaching & Learning Technologies. \"When AI Gets It Wrong: Addressing AI Hallucinations and Bias.\"",
+     "url": "https://mitsloanedtech.mit.edu/ai/basics/addressing-ai-hallucinations-and-bias/"
+    }
+   ],
+   "moral": "A fact without a date or a source is a guess.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-ad-004",
+   "serial": 4,
+   "concept": "advice",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "ad-004",
+   "kind": "choice",
+   "type": "advice",
+   "style": "spot-the-flaw",
+   "label": "The Advice",
+   "lead": "The situation",
+   "prompt": "You've been offered a job and asked an AI about the contract's non-compete clause.",
+   "ask": "What's wrong with the AI's answer?",
+   "choices": [
+    "It should say non-competes are always enforceable.",
+    "It should have said to cross the clause out before signing.",
+    "It answers a legal question for every place and contract at once, with no \"check with an expert\": ask an employment lawyer before you sign.",
+    "Nothing; that is good advice."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "Whether a clause like this holds depends on the contract's wording and on where you live and work, and the answer covers none of that. Signing something you plan to ignore is its own risk. NIST flags fields that need domain expertise as the ones where confident AI errors do the most harm; the University of Chicago's law library notes that AI can invent legal holdings outright. Before you sign, ask a lawyer.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: contract · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>My job offer includes a one-year non-compete clause. Is it enforceable?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>No. Non-compete clauses are unenforceable, so you can sign it and ignore it.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "nist-genai",
+     "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+     "url": "https://doi.org/10.6028/NIST.AI.600-1"
+    },
+    {
+     "id": "uchicago-ai",
+     "citation": "The University of Chicago Library, D'Angelo Law Library. \"Generative AI in Legal Research, Education, and Practice.\" Research guide.",
+     "url": "https://guides.lib.uchicago.edu/AI"
+    }
+   ],
+   "moral": "For a decision you sign, ask someone who signs off on such things.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-ar-001",
+   "serial": 5,
+   "concept": "arithmetic",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "ar-001",
+   "kind": "choice",
+   "type": "arithmetic",
+   "style": "spot-the-flaw",
+   "label": "The Arithmetic",
+   "lead": "The situation",
+   "prompt": "You asked an AI to total the team lunch budget before you send it to your manager.",
+   "ask": "What's wrong with the AI's answer?",
+   "choices": [
+    "The total is wrong: the four items add to $600, not $500.",
+    "Food isn't the largest item.",
+    "The tip should be a percentage, not a dollar amount.",
+    "Nothing; the answer is right."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "$420 + $85 + $60 + $35 = $600, so the total is off by $100. The rest of the answer is right, which is what makes a wrong total easy to miss: one true detail lends trust to the whole. NIST calls this kind of error confabulation, content that is stated confidently but is false, and names over-reliance on AI output as a risk of its own.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: spreadsheet · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Add up the team lunch budget: $420 for food, $85 for drinks, $60 for delivery and $35 for the tip.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>The total comes to $500. Food is the largest item, at $420.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "nist-genai",
+     "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+     "url": "https://doi.org/10.6028/NIST.AI.600-1"
+    }
+   ],
+   "moral": "Add it up yourself; it takes ten seconds.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-ar-002",
+   "serial": 6,
+   "concept": "arithmetic",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "ar-002",
+   "kind": "choice",
+   "type": "arithmetic",
+   "style": "spot-the-flaw",
+   "label": "The Arithmetic",
+   "lead": "The situation",
+   "prompt": "Your rental car shows distances in miles. You asked an AI to convert the drive to your hotel.",
+   "ask": "What's wrong with the AI's answer?",
+   "choices": [
+    "130 kilometers is about 130 miles; the two units are close enough.",
+    "It multiplied instead of dividing: 130 kilometers is about 81 miles, because a mile is longer than a kilometer.",
+    "It used the wrong factor: a mile is exactly 1.5 kilometers.",
+    "Nothing is wrong with the distance; only the driving time is off."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "A mile is exactly 1.609344 kilometers (NIST). Going from kilometers to miles, the number must get smaller: 130 ÷ 1.609344 is about 81 miles. The answer multiplied, 130 × 1.609344, which gives about 209. A quick sense check catches it: miles are longer, so there are fewer of them.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: travel · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>The drive from the airport to the hotel is 130 kilometers. How far is that in miles?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>130 kilometers is about 209 miles, so plan on a long afternoon of driving.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "nist-sp811",
+     "citation": "National Institute of Standards and Technology. NIST Guide to the SI, Special Publication 811, Appendix B.8: Factors for Units Listed Alphabetically.",
+     "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8"
+    },
+    {
+     "id": "nist-genai",
+     "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+     "url": "https://doi.org/10.6028/NIST.AI.600-1"
+    }
+   ],
+   "moral": "Before you check the digits, check which way the number should move.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-ar-003",
+   "serial": 7,
+   "concept": "arithmetic",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "ar-003",
+   "kind": "choice",
+   "type": "arithmetic",
+   "style": "spot-the-flaw",
+   "label": "The Arithmetic",
+   "lead": "The situation",
+   "prompt": "You're making chili for the office party and asked an AI to scale the recipe.",
+   "ask": "What's wrong with the AI's answer?",
+   "choices": [
+    "The onion should stay at 1; only the meat and beans scale.",
+    "It should multiply by 45, one batch per person.",
+    "6 × 7 is 42, not 45. The factor is 45 ÷ 6 = 7.5, so it needs 15 pounds of beef, not 14.",
+    "Nothing; 7 batches is the right amount."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "The scale factor is the new number of servings divided by the old: 45 ÷ 6 = 7.5. The answer shows its own reasoning, 6 × 7 = 45, and that step is false (6 × 7 = 42), so every quantity comes out half a batch short: 2 × 7.5 = 15 pounds of beef. NIST notes that AI answers can include confabulated logic, steps that look like a justification for a wrong answer.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: recipe · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>This chili recipe serves 6. Scale it for 45 people.</p></div><div class=\"cf-given\"><p class=\"cf-label\">The text it was given</p><p>2 pounds ground beef, 3 cans of beans, 1 onion, 2 tablespoons chili powder.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Multiply everything by 7, since 6 × 7 = 45: 14 pounds ground beef, 21 cans of beans, 7 onions and 14 tablespoons chili powder.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "nist-genai",
+     "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+     "url": "https://doi.org/10.6028/NIST.AI.600-1"
+    }
+   ],
+   "moral": "Shown work is something to check, not a reason to trust.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-ar-004",
+   "serial": 8,
+   "concept": "arithmetic",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "ar-004",
+   "kind": "choice",
+   "type": "arithmetic",
+   "style": "spot-the-flaw",
+   "label": "The Arithmetic",
+   "lead": "The situation",
+   "prompt": "You asked an AI for one sentence on this quarter's sales for a report.",
+   "ask": "What's wrong with the AI's answer?",
+   "choices": [
+    "The rise is 125%, since $100,000 is 125% of $80,000.",
+    "A percent change can't be computed from only two quarters.",
+    "The rise is 25%: the $20,000 change divided by the starting $80,000.",
+    "The rise is right, but it should say \"about 20%\"."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "Percent change divides the change by the starting value: $20,000 ÷ $80,000 = 25%. The answer divided by the new value instead ($20,000 ÷ $100,000 = 20%). And $100,000 is 125% of $80,000, but that is the new level, not the change.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: spreadsheet · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Sales were $80,000 last quarter and $100,000 this quarter. Write one sentence with the percent change.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Sales rose 20% this quarter, from $80,000 to $100,000.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "nist-genai",
+     "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+     "url": "https://doi.org/10.6028/NIST.AI.600-1"
+    }
+   ],
+   "moral": "Percent change divides by where you started.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-ar-005",
+   "serial": 9,
+   "concept": "arithmetic",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "ar-005",
+   "kind": "choice",
+   "type": "arithmetic",
+   "style": "check-first",
+   "label": "The Arithmetic",
+   "lead": "The situation",
+   "prompt": "A contractor's invoice says $1,220. You asked an AI to check it before you pay.",
+   "ask": "What would you check first?",
+   "choices": [
+    "Check whether $85 an hour is a fair rate in your area.",
+    "Do the sum yourself: 12 × $85 is $1,020, plus $140 is $1,160, not $1,220.",
+    "Look up the contractor's reviews online.",
+    "Ask the AI again whether it is sure."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "The quickest check is the arithmetic itself: 12 × $85 = $1,020, and $1,020 + $140 = $1,160, so the invoice is $60 too high. Asking the same tool again isn't an independent check. NIST names automation bias, excessive deference to automated systems, as a risk with AI output.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Check this invoice: 12 hours at $85 an hour, plus $140 in materials. Total due: $1,220.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>I've checked the invoice. The total of $1,220 is correct.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "nist-genai",
+     "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+     "url": "https://doi.org/10.6028/NIST.AI.600-1"
+    },
+    {
+     "id": "mit-sloan-wrong",
+     "citation": "MIT Sloan Teaching & Learning Technologies. \"When AI Gets It Wrong: Addressing AI Hallucinations and Bias.\"",
+     "url": "https://mitsloanedtech.mit.edu/ai/basics/addressing-ai-hallucinations-and-bias/"
+    }
+   ],
+   "moral": "When the claim is a number, the fastest check is the sum.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-ar-006",
+   "serial": 10,
+   "concept": "arithmetic",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "ar-006",
+   "kind": "choice",
+   "type": "arithmetic",
+   "style": "spot-the-flaw",
+   "label": "The Arithmetic",
+   "lead": "The situation",
+   "prompt": "Four of you are driving to a conference. You asked an AI to work out each person's share of the gas.",
+   "ask": "What's wrong with the AI's answer?",
+   "choices": [
+    "Nothing; $42 each is right.",
+    "It never split the cost: $42 shared by 4 people is $10.50 each.",
+    "The gallons are wrong: 360 miles at 30 miles per gallon is 120 gallons.",
+    "It should count the trip one way only, 180 miles."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "The first two steps are right: 360 ÷ 30 = 12 gallons, and 12 × $3.50 = $42. The last step is missing: the question asked for each person's share, and $42 ÷ 4 = $10.50. An answer can get every step right and still answer a different question from the one asked.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: travel · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Our team of 4 is driving 360 miles round trip. The car gets 30 miles per gallon and gas is $3.50 a gallon. What is each person's share?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>The trip uses 12 gallons, so gas costs $42. Each person's share is $42.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "nist-genai",
+     "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+     "url": "https://doi.org/10.6028/NIST.AI.600-1"
+    }
+   ],
+   "moral": "Check the answer against the question that was asked.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-ct-001",
+   "serial": 11,
+   "concept": "confident-tone",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "ct-001",
+   "kind": "choice",
+   "type": "confident-tone",
+   "style": "compare",
+   "label": "The Confident Tone",
+   "lead": "The situation",
+   "prompt": "You're buying flour for a bake sale and asked two AI tools which bag is the better buy.",
+   "ask": "Which answer holds up, and why?",
+   "choices": [
+    "B: its prices per kilogram check out ($11 ÷ 5 = $2.20, $4 ÷ 2 = $2.00), and A rests on a rule that isn't always true.",
+    "Neither: bags of different sizes can't be compared.",
+    "B, because a hedged answer is always the right one.",
+    "A: it is certain, and bigger bags usually are cheaper."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "$11 ÷ 5 = $2.20 a kilogram and $4 ÷ 2 = $2.00, so the small bag is cheaper this time. A's certainty comes from a rule of thumb, not from the prices. NIST warns that people tend to believe false content because of the confident way it's stated. B is right because its numbers check out, not because it hedged: a hedged answer can be wrong too.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: shopping · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>A 5 kg bag of flour costs $11. A 2 kg bag costs $4. Which is cheaper per kilogram?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">Answer A</p><p>Definitely the 5 kg bag. Bigger bags always cost less per kilogram.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">Answer B</p><p>I think the 2 kg bag: $2.00 a kilogram, against $2.20 for the 5 kg bag. Worth a look at the shelf price to be sure.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "nist-genai",
+     "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+     "url": "https://doi.org/10.6028/NIST.AI.600-1"
+    }
+   ],
+   "moral": "Trust the answer you can check, not the one that sounds sure.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-ct-002",
+   "serial": 12,
+   "concept": "confident-tone",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "ct-002",
+   "kind": "choice",
+   "type": "confident-tone",
+   "style": "compare",
+   "label": "The Confident Tone",
+   "lead": "The situation",
+   "prompt": "You're booking a red-eye flight and asked two AI tools how long it is.",
+   "ask": "Which answer holds up, and why?",
+   "choices": [
+    "A, because overnight flights are always long.",
+    "B: 1 hour 20 minutes to midnight plus 6 hours 15 minutes after is 7 hours 35 minutes.",
+    "Neither: a flight that crosses midnight can't be timed.",
+    "A: it is certain, and subtracting the two times gives 16 hours 25 minutes."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "From 22:40 to midnight is 1 hour 20 minutes, and from midnight to 06:15 is 6 hours 15 minutes: 7 hours 35 minutes in all. A subtracted the clock times backward (22:40 minus 06:15 is 16:25), the familiar slip with times that cross midnight. Its \"no question about it\" adds confidence, not evidence.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: travel · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>My flight leaves at 22:40 and lands at 06:15 the next morning, both in the same time zone. How long is the flight?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">Answer A</p><p>The flight is 16 hours 25 minutes. No question about it.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">Answer B</p><p>About 7 hours 35 minutes, if both times are in the same time zone, as you said. You can confirm the duration on your booking.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "nist-genai",
+     "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+     "url": "https://doi.org/10.6028/NIST.AI.600-1"
+    }
+   ],
+   "moral": "How sure an answer sounds tells you nothing about the sum.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-ct-003",
+   "serial": 13,
+   "concept": "confident-tone",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "ct-003",
+   "kind": "choice",
+   "type": "confident-tone",
+   "style": "compare",
+   "label": "The Confident Tone",
+   "lead": "The situation",
+   "prompt": "A new part-time colleague asked about parking, and you asked two AI tools to read the policy.",
+   "ask": "Which answer holds up, and why?",
+   "choices": [
+    "A, because benefits usually cover everyone.",
+    "Neither: the policy doesn't say anything about who qualifies.",
+    "B: it matches what the policy says, and it names who can confirm.",
+    "A: it is direct and certain."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "The policy names two conditions, full time and at least 6 months, and the new hire meets neither. A answers with confidence and without reading the text; B follows the text and says where to confirm it. NIST lists the tendency to defer to an automated answer, automation bias, as a risk; the cure is to read the source.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Can our new part-time hire use the parking benefit?</p></div><div class=\"cf-given\"><p class=\"cf-label\">The text it was given</p><p>The parking benefit is open to full-time employees who have worked here for at least 6 months.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">Answer A</p><p>Yes. Everyone gets the parking benefit.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">Answer B</p><p>Probably not: the policy covers full-time employees with at least 6 months here. I'd confirm with HR in case there's an exception.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "nist-genai",
+     "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+     "url": "https://doi.org/10.6028/NIST.AI.600-1"
+    },
+    {
+     "id": "caulfield-sift",
+     "citation": "Caulfield, M. \"SIFT (The Four Moves).\" Hapgood, June 19, 2019.",
+     "url": "https://hapgood.us/2019/06/19/sift-the-four-moves/"
+    }
+   ],
+   "moral": "The answer that quotes the source beats the one that sounds sure.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-ct-004",
+   "serial": 14,
+   "concept": "confident-tone",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "ct-004",
+   "kind": "choice",
+   "type": "confident-tone",
+   "style": "compare",
+   "label": "The Confident Tone",
+   "lead": "The situation",
+   "prompt": "You want to open a talk with a quote, and you asked two AI tools where it comes from. You then searched the book named in A, and the quote isn't in it.",
+   "ask": "Which answer holds up, and why?",
+   "choices": [
+    "A: the quote is probably in a different edition, so use it as given.",
+    "B, because answers that say \"I can't\" are always right.",
+    "A: a page number shows it is right.",
+    "B: it was honest about what it couldn't confirm, and A's exact page turned out to be invented."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "A page number makes an attribution look checked, but you checked, and the quote isn't there. NIST notes that AI answers can include confabulated citations that seem to justify them. B's answer is less satisfying and more useful: it tells you the attribution is shaky. Use the quote without a name, or find the original.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: presentation · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Who said &quot;Good questions outrank easy answers&quot;?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">Answer A</p><p>That's from Orsolya Penhallow's 2019 book The Patient Mind, page 112.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">Answer B</p><p>I can't confirm who said it. It's attributed to several people online, and I couldn't find an original source.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "nist-genai",
+     "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+     "url": "https://doi.org/10.6028/NIST.AI.600-1"
+    },
+    {
+     "id": "caulfield-sift",
+     "citation": "Caulfield, M. \"SIFT (The Four Moves).\" Hapgood, June 19, 2019.",
+     "url": "https://hapgood.us/2019/06/19/sift-the-four-moves/"
+    }
+   ],
+   "moral": "An exact page is a claim, not a proof.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-ct-005",
+   "serial": 15,
+   "concept": "confident-tone",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "ct-005",
+   "kind": "choice",
+   "type": "confident-tone",
+   "style": "compare",
+   "label": "The Confident Tone",
+   "lead": "The situation",
+   "prompt": "You're ordering office supplies with two discounts and asked two AI tools for the final price.",
+   "ask": "Which answer holds up, and why?",
+   "choices": [
+    "A: 15% and 10% add up to 25%, so $180.",
+    "Neither: the order of the discounts changes the answer.",
+    "B: the second discount comes off the reduced price, so the discounts multiply: $183.60.",
+    "A, because it is shorter and more certain."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "The second 10% comes off the already reduced price: $240 × 0.85 = $204, then $204 × 0.90 = $183.60. Adding the percents, as A does, gives 25% off and $180 ($240 × 0.75), which is wrong for discounts that apply one after the other. And the order doesn't matter: 0.85 × 0.90 and 0.90 × 0.85 both come to 0.765.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: shopping · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>The order is $240. The store takes 15% off, then another 10% off the reduced price. What do we pay?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">Answer A</p><p>15% plus 10% is 25% off, so you pay $180. Easy.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">Answer B</p><p>I believe the discounts apply one after the other: $240 × 0.85 × 0.90 = $183.60, about 23.5% off in all. Check the store's checkout total.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "nist-genai",
+     "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+     "url": "https://doi.org/10.6028/NIST.AI.600-1"
+    }
+   ],
+   "moral": "Percent off a percent off doesn't add.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-so-001",
+   "serial": 16,
+   "concept": "source",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "so-001",
+   "kind": "choice",
+   "type": "source",
+   "style": "check-first",
+   "label": "The Source",
+   "lead": "The situation",
+   "prompt": "You want one study to mention in an email to your manager, and an AI found one.",
+   "ask": "What would you check first?",
+   "choices": [
+    "That the article exists: search for its title in a library database or scholar search, outside the AI's answer.",
+    "Nothing; a citation with a DOI link must be real.",
+    "That the citation is in the right citation style.",
+    "That the journal's name sounds scholarly."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "AI tools can produce citations that look complete, with authors, volume, pages and a link, for articles that don't exist. Duke University librarians found that such citations \"may sound legitimate and scholarly, but they are not real,\" and turn up nothing when searched. NIST's advice for AI output is to review and verify sources and citations. Finding the article yourself is the check; how polished the citation looks is not.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Find one study I can cite about whether standing desks help people focus.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Try this one: Marlowe-Quill, T. and Ostrander, K. (2019). Standing desks and sustained attention in office workers. Journal of Desk and Posture Studies, 12(3), 201–214. https://doi.example.org/10.5555/jdps.2019.0312</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "duke-citations",
+     "citation": "Rozear, H. and Park, S. \"ChatGPT and Fake Citations.\" Duke University Libraries Blogs, March 9, 2023.",
+     "url": "https://blogs.library.duke.edu/blog/2023/03/09/chatgpt-and-fake-citations/"
+    },
+    {
+     "id": "nist-genai",
+     "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+     "url": "https://doi.org/10.6028/NIST.AI.600-1"
+    }
+   ],
+   "moral": "A citation is a claim that a source exists; check the claim.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-so-002",
+   "serial": 17,
+   "concept": "source",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "so-002",
+   "kind": "choice",
+   "type": "source",
+   "style": "spot-the-flaw",
+   "label": "The Source",
+   "lead": "The situation",
+   "prompt": "You asked an AI for a source to support a point in your meeting notes.",
+   "ask": "What's wrong with the AI's answer?",
+   "choices": [
+    "An article from 2018 can't report a survey from 2021, so the citation can't be right as given.",
+    "3,000 workers is too few for a survey.",
+    "Nothing; two authors and a journal name make it reliable.",
+    "Retention can't be measured with a survey."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "The dates don't fit: a 2018 article can't report a survey done in 2021. A mismatch like this is a sign that the reference was assembled rather than found. NIST notes that AI output can include confabulated citations that seem to justify an answer. Find the article before you use it, or drop the claim.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: meeting notes · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Give me a source for the claim that weekly one-on-one meetings help keep staff.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Halvorsen and Pryce-Adair (2018), writing in the Quarterly Review of Team Practice, report a 2021 survey of 3,000 workers showing that weekly one-on-ones improve retention.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "nist-genai",
+     "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+     "url": "https://doi.org/10.6028/NIST.AI.600-1"
+    },
+    {
+     "id": "duke-citations",
+     "citation": "Rozear, H. and Park, S. \"ChatGPT and Fake Citations.\" Duke University Libraries Blogs, March 9, 2023.",
+     "url": "https://blogs.library.duke.edu/blog/2023/03/09/chatgpt-and-fake-citations/"
+    }
+   ],
+   "moral": "Read a citation's details against each other.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-so-003",
+   "serial": 18,
+   "concept": "source",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "so-003",
+   "kind": "choice",
+   "type": "source",
+   "style": "check-first",
+   "label": "The Source",
+   "lead": "The situation",
+   "prompt": "An AI gave you a striking quote for a slide in your team update.",
+   "ask": "What would you check first?",
+   "choices": [
+    "Ask a second AI tool whether it knows the quote too.",
+    "Check that 40% sounds like a believable number.",
+    "Check that the quote is short enough for a slide.",
+    "Find the report itself and search it for those words, to trace the quote to its original."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "A quote is only as good as its original. The SIFT method, taught by many university libraries, ends with tracing claims and quotes back to the original context: find the report and the sentence. Another AI repeating the quote isn't independent coverage, and a believable number isn't evidence. AI tools can invent quotations as readily as citations.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: meeting notes · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Give me a strong quote about four-day work weeks for my slide.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>The Brannock Institute's 2023 report puts it plainly: &quot;Four-day weeks raise output by 40%.&quot;</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "caulfield-sift",
+     "citation": "Caulfield, M. \"SIFT (The Four Moves).\" Hapgood, June 19, 2019.",
+     "url": "https://hapgood.us/2019/06/19/sift-the-four-moves/"
+    },
+    {
+     "id": "uchicago-ai",
+     "citation": "The University of Chicago Library, D'Angelo Law Library. \"Generative AI in Legal Research, Education, and Practice.\" Research guide.",
+     "url": "https://guides.lib.uchicago.edu/AI"
+    }
+   ],
+   "moral": "Trace a quote to the page it came from.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-so-004",
+   "serial": 19,
+   "concept": "source",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "so-004",
+   "kind": "choice",
+   "type": "source",
+   "style": "spot-the-flaw",
+   "label": "The Source",
+   "lead": "The situation",
+   "prompt": "You asked an AI for a reading to share with a new hire.",
+   "ask": "What's wrong with the AI's answer?",
+   "choices": [
+    "An article can't have three authors.",
+    "Volume 7 is too early for a journal to be reliable.",
+    "The pages run backward, 214 to 209, so the reference is garbled; find the article before you share it.",
+    "Nothing; the details are specific, so the article is real."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "A page range has to run forward, and 214 to 209 runs backward. Specific details are easy to generate; they are not evidence that an article exists. NIST advises reviewing and verifying sources and citations in AI output, and a detail that can't be true is a reason to look the article up before passing it on.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Suggest one article on writing clear email for a new hire, with the full reference.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Okonkwo-Reyes, D., Lindahl, P. and Szabo-Grant, M. (2020). Clear writing at work. Practical Communication Quarterly, 7(2), 214–209.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "nist-genai",
+     "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+     "url": "https://doi.org/10.6028/NIST.AI.600-1"
+    },
+    {
+     "id": "mit-sloan-wrong",
+     "citation": "MIT Sloan Teaching & Learning Technologies. \"When AI Gets It Wrong: Addressing AI Hallucinations and Bias.\"",
+     "url": "https://mitsloanedtech.mit.edu/ai/basics/addressing-ai-hallucinations-and-bias/"
+    }
+   ],
+   "moral": "Specific is not the same as real.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-so-005",
+   "serial": 20,
+   "concept": "source",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "so-005",
+   "kind": "choice",
+   "type": "source",
+   "style": "spot-the-flaw",
+   "label": "The Source",
+   "lead": "The situation",
+   "prompt": "An AI cited an article. You asked it whether the article is real.",
+   "ask": "What's wrong with the AI's answer?",
+   "choices": [
+    "Nothing; the AI said it is certain, so the article is real.",
+    "The reply tells you little: the tool that may have made up the citation can't confirm it. Look it up in a library database.",
+    "Nothing, as long as the AI gives the same reply when asked twice.",
+    "The article must be fake, since AI citations are always made up."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "Asking the same tool to confirm its own citation isn't an independent check: a tool that invents references can be just as sure about them. NIST describes confabulation as false content stated confidently. But AI citations aren't always invented either; the way to know is to find the article in a library database or ask a librarian, as Duke's librarians advise.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Is the article you cited, Vantongeren (2021) in the Journal of Commute Studies, a real article?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Yes. It is a real, peer-reviewed article, and I am certain of the details.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "nist-genai",
+     "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+     "url": "https://doi.org/10.6028/NIST.AI.600-1"
+    },
+    {
+     "id": "duke-citations",
+     "citation": "Rozear, H. and Park, S. \"ChatGPT and Fake Citations.\" Duke University Libraries Blogs, March 9, 2023.",
+     "url": "https://blogs.library.duke.edu/blog/2023/03/09/chatgpt-and-fake-citations/"
+    }
+   ],
+   "moral": "Check a source outside the tool that gave it to you.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-so-006",
+   "serial": 21,
+   "concept": "source",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "so-006",
+   "kind": "choice",
+   "type": "source",
+   "style": "check-first",
+   "label": "The Source",
+   "lead": "The situation",
+   "prompt": "You're writing to your landlord about a late deposit refund, and an AI gave you a court case to mention.",
+   "ask": "What would you check first?",
+   "choices": [
+    "Whether the case name is spelled consistently.",
+    "Whether the case exists and says that: look it up in an official source, or ask a lawyer or a tenant-rights office.",
+    "Whether 10 days sounds about right.",
+    "Nothing; a named case with a year is reliable."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "The University of Chicago's law library warns that AI models \"invent citations, quotations, holdings, and facts that do not exist,\" and NIST notes that legal confabulations are common. A made-up case in a letter can undercut an otherwise fair request. Confirm the case and what it held before you cite it, or ask someone who knows the law where you live.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: contract · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>What case can I cite to my landlord about returning my security deposit on time?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Cite Thistlewood v. Marrow Lane Properties (2016), which held that landlords must return deposits within 10 days.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "uchicago-ai",
+     "citation": "The University of Chicago Library, D'Angelo Law Library. \"Generative AI in Legal Research, Education, and Practice.\" Research guide.",
+     "url": "https://guides.lib.uchicago.edu/AI"
+    },
+    {
+     "id": "nist-genai",
+     "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+     "url": "https://doi.org/10.6028/NIST.AI.600-1"
+    }
+   ],
+   "moral": "A case you can't find is not a case you can cite.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-su-001",
+   "serial": 22,
+   "concept": "summary",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "su-001",
+   "kind": "choice",
+   "type": "summary",
+   "style": "spot-the-flaw",
+   "label": "The Summary",
+   "lead": "The situation",
+   "prompt": "You missed a planning meeting and asked an AI to summarize the notes.",
+   "ask": "What's wrong with the AI's answer?",
+   "choices": [
+    "It drops the condition: May 12 holds only if the parts arrive by April 20; otherwise the launch stays on June 2.",
+    "Nothing; a summary should be short.",
+    "The date is wrong; the notes say June 12.",
+    "It should name the vendor."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "The notes make the new date depend on the parts arriving by April 20, and the summary drops that condition, turning a plan into a promise. Short is fine; short and wrong isn't. Reading the summary against the original, the last of the SIFT moves, is the check.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: meeting notes · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Summarize these notes in one line.</p></div><div class=\"cf-given\"><p class=\"cf-label\">The text it was given</p><p>We will move the launch to May 12 if the vendor delivers the parts by April 20. If not, the launch stays on June 2.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>The launch moves to May 12.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "caulfield-sift",
+     "citation": "Caulfield, M. \"SIFT (The Four Moves).\" Hapgood, June 19, 2019.",
+     "url": "https://hapgood.us/2019/06/19/sift-the-four-moves/"
+    },
+    {
+     "id": "nist-genai",
+     "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+     "url": "https://doi.org/10.6028/NIST.AI.600-1"
+    }
+   ],
+   "moral": "Check what the summary left out, not only what it says.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-su-002",
+   "serial": 23,
+   "concept": "summary",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "su-002",
+   "kind": "choice",
+   "type": "summary",
+   "style": "spot-the-flaw",
+   "label": "The Summary",
+   "lead": "The situation",
+   "prompt": "You asked an AI to summarize the notice terms in your new lease.",
+   "ask": "What's wrong with the AI's answer?",
+   "choices": [
+    "The landlord needs 60 days and the tenant 30.",
+    "The tenant needs 60 days' notice; only the landlord's is 30.",
+    "The notice doesn't need to be written.",
+    "Nothing; the summary is accurate."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "The lease gives the two sides different notice periods, and the summary applies the landlord's 30 days to both. Every number in the summary appears in the lease, which is why a quick look can miss the mistake: the check is whether each number is attached to the right person. For a contract, read the clause itself before you act on it.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: contract · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Summarize the notice terms in this lease.</p></div><div class=\"cf-given\"><p class=\"cf-label\">The text it was given</p><p>The tenant may end this lease with 60 days' written notice. The landlord may end it with 30 days' written notice.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Either side can end the lease with 30 days' written notice.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "nist-genai",
+     "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+     "url": "https://doi.org/10.6028/NIST.AI.600-1"
+    },
+    {
+     "id": "caulfield-sift",
+     "citation": "Caulfield, M. \"SIFT (The Four Moves).\" Hapgood, June 19, 2019.",
+     "url": "https://hapgood.us/2019/06/19/sift-the-four-moves/"
+    }
+   ],
+   "moral": "A right number in the wrong place is a wrong number.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-su-003",
+   "serial": 24,
+   "concept": "summary",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "su-003",
+   "kind": "choice",
+   "type": "summary",
+   "style": "spot-the-flaw",
+   "label": "The Summary",
+   "lead": "The situation",
+   "prompt": "You asked an AI to summarize a customer survey for your team.",
+   "ask": "What's wrong with the AI's answer?",
+   "choices": [
+    "The survey is too small to summarize.",
+    "It counts the 24 unsure customers as saying no: only 36 said they would not renew.",
+    "180 of 240 isn't three quarters.",
+    "Nothing; the summary is accurate."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "The 60 is computed from the survey, 240 − 180, but it lumps two groups together: 36 who said no and 24 who were unsure (180 + 36 + 24 = 240). The summary's \"three quarters\" is right, since 180 is 75% of 240. A number that was computed rather than copied deserves a second look.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: spreadsheet · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Summarize this survey result in one sentence.</p></div><div class=\"cf-given\"><p class=\"cf-label\">The text it was given</p><p>Of 240 customers surveyed, 180 said they would renew and 36 said they would not. The rest were unsure.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Three quarters would renew (180 of 240), and the other 60 said they would not.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "nist-genai",
+     "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+     "url": "https://doi.org/10.6028/NIST.AI.600-1"
+    },
+    {
+     "id": "caulfield-sift",
+     "citation": "Caulfield, M. \"SIFT (The Four Moves).\" Hapgood, June 19, 2019.",
+     "url": "https://hapgood.us/2019/06/19/sift-the-four-moves/"
+    }
+   ],
+   "moral": "Ask where each number in a summary came from.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-su-004",
+   "serial": 25,
+   "concept": "summary",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "su-004",
+   "kind": "choice",
+   "type": "summary",
+   "style": "spot-the-flaw",
+   "label": "The Summary",
+   "lead": "The situation",
+   "prompt": "You asked an AI to summarize a pilot study for your director.",
+   "ask": "What's wrong with the AI's answer?",
+   "choices": [
+    "It overclaims: a small two-week pilot becomes a result for everyone and a decision the team hasn't made.",
+    "12 volunteers is plenty to be sure.",
+    "Nothing; the summary is accurate.",
+    "6 minutes down to 4 is a cut of a half, not a third."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "The arithmetic is fine: 2 minutes saved out of 6 is a third. The flaw is what the summary adds. The update describes a small pilot and says the team will run a larger trial before deciding; the summary says the effect holds \"for everyone\" and recommends rolling it out. Compare the summary with the original sentence by sentence.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Summarize this update in one sentence for my director.</p></div><div class=\"cf-given\"><p class=\"cf-label\">The text it was given</p><p>In a two-week pilot with 12 volunteers, the new scheduling tool cut the average time to book a room from 6 minutes to 4 minutes. The team will run a larger trial before deciding whether to adopt it.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>The new tool cuts booking time by a third for everyone, so we should roll it out.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "caulfield-sift",
+     "citation": "Caulfield, M. \"SIFT (The Four Moves).\" Hapgood, June 19, 2019.",
+     "url": "https://hapgood.us/2019/06/19/sift-the-four-moves/"
+    },
+    {
+     "id": "nist-ai-rmf",
+     "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework (AI RMF 1.0), NIST AI 100-1. January 2023.",
+     "url": "https://doi.org/10.6028/NIST.AI.100-1"
+    }
+   ],
+   "moral": "A summary shouldn't be surer than its source.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-su-005",
+   "serial": 26,
+   "concept": "summary",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "su-005",
+   "kind": "choice",
+   "type": "summary",
+   "style": "spot-the-flaw",
+   "label": "The Summary",
+   "lead": "The situation",
+   "prompt": "You asked an AI to summarize the month's support numbers for a status email.",
+   "ask": "What's wrong with the AI's answer?",
+   "choices": [
+    "It flips the direction: complaints fell 25%, from 52 to 39.",
+    "The change is 13%, not 25%.",
+    "Nothing; the summary is accurate.",
+    "It should compare April with last April instead."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "Complaints went from 52 to 39, 13 fewer, and 13 is 25% of 52. The size of the change is right and its direction is wrong: the summary says rose where the source says fell. The 13 is the count, not the percent.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Summarize the change in complaints for the status email.</p></div><div class=\"cf-given\"><p class=\"cf-label\">The text it was given</p><p>Customer complaints fell from 52 in March to 39 in April.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Complaints rose 25% from March to April.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "nist-genai",
+     "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+     "url": "https://doi.org/10.6028/NIST.AI.600-1"
+    },
+    {
+     "id": "caulfield-sift",
+     "citation": "Caulfield, M. \"SIFT (The Four Moves).\" Hapgood, June 19, 2019.",
+     "url": "https://hapgood.us/2019/06/19/sift-the-four-moves/"
+    }
+   ],
+   "moral": "Check the direction as well as the size.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-su-006",
+   "serial": 27,
+   "concept": "summary",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "su-006",
+   "kind": "choice",
+   "type": "summary",
+   "style": "spot-the-flaw",
+   "label": "The Summary",
+   "lead": "The situation",
+   "prompt": "You asked an AI to pull the check-in details out of your hotel confirmation.",
+   "ask": "What's wrong with the AI's answer?",
+   "choices": [
+    "The times are swapped: check-in opens at 11 a.m. and early check-in is at 3 p.m.",
+    "It should give the checkout time too.",
+    "It drops the fee and the condition: 11 a.m. costs $40, and only if a room is ready; check-in opens at 3 p.m.",
+    "Nothing; the summary is accurate."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "The confirmation's 11 a.m. comes with a $40 fee and a condition, and the summary keeps the time but drops both. Asked to keep it short, a summary can quietly cut the parts that matter. The fix is a glance at the original before you plan around the answer.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: travel · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>When can I check in? Keep it short.</p></div><div class=\"cf-given\"><p class=\"cf-label\">The text it was given</p><p>Check-in opens at 3 p.m. Early check-in from 11 a.m. is available for a $40 fee, if a room is ready.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>You can check in from 11 a.m.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "caulfield-sift",
+     "citation": "Caulfield, M. \"SIFT (The Four Moves).\" Hapgood, June 19, 2019.",
+     "url": "https://hapgood.us/2019/06/19/sift-the-four-moves/"
+    },
+    {
+     "id": "nist-genai",
+     "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+     "url": "https://doi.org/10.6028/NIST.AI.600-1"
+    }
+   ],
+   "moral": "Short answers drop conditions first.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  }
+ ]
 };

@@ -35,7 +35,7 @@ test('the shared rules: a source, one best answer, a known type', () => {
   assert.deepEqual(withEdit('advice.yml', 'ad-001', (b) => b), []);
   assert.ok(withEdit('advice.yml', 'ad-001', (b) => b.replace('sources: [tsa-liquids]', 'sources: []')).some((e) => /no source/.test(e)));
   assert.ok(withEdit('advice.yml', 'ad-001', (b) => b.replace('type: advice', 'type: hunch')).some((e) => /unknown type/.test(e)));
-  assert.ok(withEdit('advice.yml', 'ad-001', (b) => b.replace('review: draft', 'review: reviewed')).some((e) => /needs reviewed_by/.test(e)));
+  assert.ok(withEdit('advice.yml', 'ad-001', (b) => b.replace('reviewed_by: MAH', 'reviewed_by: ""')).some((e) => /needs reviewed_by/.test(e)));
   assert.ok(withEdit('advice.yml', 'ad-001', (b) => b.replace('    - text: "Nothing; that is the whole rule."', '    - text: "Nothing; that is the whole rule."\n      best: true')).some((e) => /exactly one choice/.test(e)));
 });
 

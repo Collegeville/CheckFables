@@ -1,4 +1,4 @@
-# The Arithmetic: drafts for Mike's review (2026-12-08). Each plants one wrong figure in the AI's
+# The Arithmetic: reviewed by Mike (2026-12-09). Each plants one wrong figure in the AI's
 # answer; the build computes every claim and checks the wrong figure is the AI's.
 
 - id: ar-001
@@ -30,7 +30,8 @@
       equals: 100
   sources: [nist-genai]
   moral: Add it up yourself; it takes ten seconds.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ar-002
   type: arithmetic
@@ -63,7 +64,8 @@
       round: 0
   sources: [nist-sp811, nist-genai]
   moral: Before you check the digits, check which way the number should move.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ar-003
   type: arithmetic
@@ -97,7 +99,8 @@
       equals: 15
   sources: [nist-genai]
   moral: Shown work is something to check, not a reason to trust.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ar-004
   type: arithmetic
@@ -129,7 +132,8 @@
       equals: 125
   sources: [nist-genai]
   moral: Percent change divides by where you started.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ar-005
   type: arithmetic
@@ -161,7 +165,8 @@
       equals: 60
   sources: [nist-genai, mit-sloan-wrong]
   moral: When the claim is a number, the fastest check is the sum.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ar-006
   type: arithmetic
@@ -194,4 +199,5 @@
       not: 42
   sources: [nist-genai]
   moral: Check the answer against the question that was asked.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
