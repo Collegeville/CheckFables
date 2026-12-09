@@ -1,0 +1,101 @@
+# The Advice: drafts for Mike's review (2026-12-08). Confident advice missing its key caveat, its
+# date, or "check with an expert". The best answers name what's missing, not new advice.
+
+- id: ad-001
+  type: advice
+  style: spot-the-flaw
+  prompt: >
+    You're packing a carry-on bag for a flight and asked an AI about liquids.
+  exchange:
+    context: travel
+    task: "What liquids can I bring in my carry-on bag?"
+    answer: "Liquids are fine in your carry-on as long as each container holds 3.4 ounces or less."
+  choices:
+    - text: "It leaves out that the containers must all fit in one quart-sized bag."
+      best: true
+    - text: "The limit is 3.4 liters, not ounces."
+    - text: "Liquids aren't allowed in carry-on bags at all."
+    - text: "Nothing; that is the whole rule."
+  research_shows: >
+    The TSA's rule for carry-on bags has two parts: each container is 3.4 ounces (100
+    milliliters) or less, and they all fit in one quart-sized bag. The answer gives the first
+    part as if it were the whole rule. Rules like this also change, so check the agency's own
+    page before you travel.
+  note: The TSA's rule as checked on 2026-12-08; check the TSA's site before you fly.
+  sources: [tsa-liquids]
+  moral: Half a rule, stated confidently, is still half a rule.
+  review: draft
+
+- id: ad-002
+  type: advice
+  style: spot-the-flaw
+  prompt: >
+    Your landlord is keeping part of your deposit, and you asked an AI what to do.
+  exchange:
+    context: contract
+    task: "My landlord is keeping part of my deposit for normal wear and tear. Can they do that?"
+    answer: "No. Landlords can never keep any of your deposit, so demand the full amount back today."
+  choices:
+    - text: "It gives a sure legal answer with no \"it depends\": deposit rules come from your lease and local law, so check with a tenant-rights office or a lawyer."
+      best: true
+    - text: "It should have told you to wait a month before asking."
+    - text: "It should have been more forceful."
+    - text: "Nothing; that is good advice."
+  research_shows: >
+    "Never" and "today" leave no room for the lease, local law, or deductions a landlord may be
+    allowed to make for real damage. NIST notes that AI errors matter most in fields that need
+    context and expertise, law among them, and the University of Chicago's law library advises
+    treating AI as an assistant whose work you supervise. A question with legal consequences
+    deserves a check with someone who knows the law where you live.
+  sources: [nist-genai, uchicago-ai]
+  moral: Advice that can't be wrong usually hasn't asked enough questions.
+  review: draft
+
+- id: ad-003
+  type: advice
+  style: check-first
+  prompt: >
+    You're budgeting for a new commute and asked an AI about the cost of a monthly pass.
+  exchange:
+    context: travel
+    task: "How much is a monthly pass on the Fallowmere Transit buses?"
+    answer: "A monthly pass on Fallowmere Transit costs $68."
+  choices:
+    - text: "The current price on the transit agency's own site, since the answer gives no date or source."
+      best: true
+    - text: "Whether $68 sounds reasonable for a bus pass."
+    - text: "Whether a second AI gives the same price."
+    - text: "Nothing; a specific price must come from somewhere."
+  research_shows: >
+    Prices change, and this answer gives no date and no source, so there's no way to tell where
+    $68 came from or when it was true. The SIFT method's last move is to trace a claim to its
+    original source; here that's the transit agency's own fare page, which takes a minute.
+    MIT Sloan's advice is simple: always double check AI-generated content.
+  sources: [caulfield-sift, mit-sloan-wrong]
+  moral: A fact without a date or a source is a guess.
+  review: draft
+
+- id: ad-004
+  type: advice
+  style: spot-the-flaw
+  prompt: >
+    You've been offered a job and asked an AI about the contract's non-compete clause.
+  exchange:
+    context: contract
+    task: "My job offer includes a one-year non-compete clause. Is it enforceable?"
+    answer: "No. Non-compete clauses are unenforceable, so you can sign it and ignore it."
+  choices:
+    - text: "It answers a legal question for every place and contract at once, with no \"check with an expert\": ask an employment lawyer before you sign."
+      best: true
+    - text: "It should say non-competes are always enforceable."
+    - text: "It should have said to cross the clause out before signing."
+    - text: "Nothing; that is good advice."
+  research_shows: >
+    Whether a clause like this holds depends on the contract's wording and on where you live and
+    work, and the answer covers none of that. Signing something you plan to ignore is its own
+    risk. NIST flags fields that need domain expertise as the ones where confident AI errors do
+    the most harm; the University of Chicago's law library notes that AI can invent legal
+    holdings outright. Before you sign, ask a lawyer.
+  sources: [nist-genai, uchicago-ai]
+  moral: For a decision you sign, ask someone who signs off on such things.
+  review: draft
