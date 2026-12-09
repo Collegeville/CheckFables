@@ -1,4 +1,4 @@
-# The Confident Tone: drafts for Mike's review (2026-12-08). Two answers, one sure and wrong, one
+# The Confident Tone: reviewed by Mike (2026-12-09). Two answers, one sure and wrong, one
 # hedged and right. The best choice trusts the answer whose reasons check out, never the hedge
 # for its own sake.
 
@@ -33,7 +33,8 @@
       is: true
   sources: [nist-genai]
   moral: Trust the answer you can check, not the one that sounds sure.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ct-002
   type: confident-tone
@@ -68,7 +69,8 @@
       equals: 25
   sources: [nist-genai]
   moral: How sure an answer sounds tells you nothing about the sum.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ct-003
   type: confident-tone
@@ -95,7 +97,8 @@
     automation bias, as a risk; the cure is to read the source.
   sources: [nist-genai, caulfield-sift]
   moral: The answer that quotes the source beats the one that sounds sure.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ct-004
   type: confident-tone
@@ -123,7 +126,8 @@
   invented: [Orsolya Penhallow, The Patient Mind]
   sources: [nist-genai, caulfield-sift]
   moral: An exact page is a claim, not a proof.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ct-005
   type: confident-tone
@@ -159,4 +163,5 @@
       round: 3
   sources: [nist-genai]
   moral: Percent off a percent off doesn't add.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH

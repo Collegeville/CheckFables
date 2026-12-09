@@ -6,9 +6,9 @@ Is the AI's answer right? A daily puzzle on checking an AI's everyday answers: t
 
 AI answers arrive fluent and sure of themselves, and most of the time they're close. Checking them is now an everyday professional skill of its own, in email, meeting notes, travel plans, spreadsheets, recipes and contracts. CheckFables keeps the habit sharp. It is for practice and fun, never for grading. AI puzzles that belong to another subject stay in their own games: VnVFables (AI-written numerical code), SequelFables (AI-written queries) and ResearchFables (AI in research).
 
-## Status: in review
+## Status: live
 
-All 27 questions are drafts waiting for Mike's review. `LAUNCH_DAY` is not set, so nothing is published yet; `tools/ready.js` keeps the Publish workflow from deploying until a reviewed daily puzzle exists.
+CheckFables went live on 2026-12-09 with 27 questions Mike reviewed: nine days of daily puzzles, after which FablesCore replays the collection until new reviewed questions add days. Mike chose to launch below the family standard (13 weeks and 100 Unlimited), so the weekly Family check will list CheckFables until the bank grows.
 
 ## How it plays
 
@@ -47,7 +47,7 @@ The code is in `tools/checks.js`. `tools/content.js` is shared with ResearchFabl
 ## Launching
 
 1. **Enough reviewed questions.** The family standard is 13 weeks of daily puzzles and 100 Unlimited; a smaller start works if Mike agrees.
-2. **Set `LAUNCH_DAY`** in `tools/build-bank.js` to the first day (Mike's choice), rebuild the bank, and never change it afterward.
+2. **`LAUNCH_DAY`** in `tools/build-bank.js` is 2026-12-09, the day the game went live. Never change it.
 3. **One-time GitHub settings,** on the GitHub website: **Settings > Pages > Build and deployment > Source:** choose **GitHub Actions**; and **Settings > Actions > General > Workflow permissions:** tick **Allow GitHub Actions to create and approve pull requests**.
 4. Set `active: true` for CheckFables in FablesCore's `registry.json`, and add it to the Collegeville site's Professional Skills shelf.
 

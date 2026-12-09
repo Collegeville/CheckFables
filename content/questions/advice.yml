@@ -1,4 +1,4 @@
-# The Advice: drafts for Mike's review (2026-12-08). Confident advice missing its key caveat, its
+# The Advice: reviewed by Mike (2026-12-09). Confident advice missing its key caveat, its
 # date, or "check with an expert". The best answers name what's missing, not new advice.
 
 - id: ad-001
@@ -24,7 +24,8 @@
   note: The TSA's rule as checked on 2026-12-08; check the TSA's site before you fly.
   sources: [tsa-liquids]
   moral: Half a rule, stated confidently, is still half a rule.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ad-002
   type: advice
@@ -49,7 +50,8 @@
     deserves a check with someone who knows the law where you live.
   sources: [nist-genai, uchicago-ai]
   moral: Advice that can't be wrong usually hasn't asked enough questions.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ad-003
   type: advice
@@ -73,7 +75,8 @@
     MIT Sloan's advice is simple: always double check AI-generated content.
   sources: [caulfield-sift, mit-sloan-wrong]
   moral: A fact without a date or a source is a guess.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ad-004
   type: advice
@@ -98,4 +101,5 @@
     holdings outright. Before you sign, ask a lawyer.
   sources: [nist-genai, uchicago-ai]
   moral: For a decision you sign, ask someone who signs off on such things.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
