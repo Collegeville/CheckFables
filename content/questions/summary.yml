@@ -366,7 +366,8 @@
       equals: 14
   sources: [caulfield-sift, nist-genai]
   moral: A summary shouldn't find a cause the source didn't.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: su-014
   type: summary
@@ -397,7 +398,8 @@
       equals: 13
   sources: [caulfield-sift, nist-genai]
   moral: A range has two ends; keep both.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: su-015
   type: summary
@@ -423,7 +425,8 @@
   invented: [Lumarra P40]
   sources: [caulfield-sift, nist-genai]
   moral: A summary can be all true and still one-sided.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: su-016
   type: summary
@@ -451,7 +454,8 @@
       equals: 3
   sources: [caulfield-sift, nist-genai]
   moral: A time without its time zone is half a deadline.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: su-017
   type: summary
@@ -477,7 +481,8 @@
     original is how you know.
   sources: [caulfield-sift, mit-sloan-wrong]
   moral: Sometimes the check says "it's right."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: su-018
   type: summary
@@ -508,4 +513,5 @@
       equals: 1550
   sources: [caulfield-sift, nist-genai]
   moral: Money in isn't money given.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH

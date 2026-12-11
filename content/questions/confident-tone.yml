@@ -402,7 +402,8 @@
       equals: 44
   sources: [nist-genai]
   moral: Judge the reasons, not the tone.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ct-013
   type: confident-tone
@@ -430,7 +431,8 @@
     sent, that counts. Read the boundary words: "after", "by", "before".
   sources: [nist-genai, caulfield-sift]
   moral: Read the small words at the edges of a deadline.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ct-014
   type: confident-tone
@@ -465,7 +467,8 @@
       equals: 60
   sources: [nist-genai]
   moral: When you need enough, round up.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ct-015
   type: confident-tone
@@ -497,7 +500,8 @@
       equals: 75
   sources: [nist-genai]
   moral: A hedge doesn't fix the arithmetic.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ct-016
   type: confident-tone
@@ -535,7 +539,8 @@
       equals: 66.67
   sources: [nist-genai]
   moral: Three times as much is a 200% increase.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ct-017
   type: confident-tone
@@ -569,4 +574,5 @@
       equals: 40
   sources: [nist-genai]
   moral: Count everything on the agenda.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH

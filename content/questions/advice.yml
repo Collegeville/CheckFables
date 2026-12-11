@@ -288,7 +288,8 @@
     which is the danger: an open door feels like enough ventilation, and it isn't.
   sources: [cdc-carbon-monoxide]
   moral: Sensible-sounding isn't the same as safe.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ad-012
   type: advice
@@ -316,7 +317,8 @@
       equals: 1500
   sources: [ftc-fake-checks]
   moral: Money showing isn't money cleared.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ad-013
   type: advice
@@ -341,7 +343,8 @@
     the shorter limit applies, so check the forecast.
   sources: [cdc-food-safety]
   moral: A rule with an exception is only half given without it.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ad-014
   type: advice
@@ -367,7 +370,8 @@
     the last thunder.
   sources: [nws-lightning, nws-lightning-outdoors]
   moral: Thunder, not rain, is the signal to go inside.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ad-015
   type: advice
@@ -391,7 +395,8 @@
     for well-settled everyday advice, the check is a glance at the official source.
   sources: [cdc-handwashing]
   moral: Checking can confirm good advice, too.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ad-016
   type: advice
@@ -416,4 +421,5 @@
     sound reassuring and don't change either one.
   sources: [usfa-heating]
   moral: Reassuring words aren't a safety rule.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH

@@ -2287,7 +2287,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Undo a percentage by dividing, not by taking it off again.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0020b",
@@ -2319,7 +2319,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Average speed is total distance over total time.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0020c",
@@ -2351,10 +2351,10 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Every two weeks is 26 times a year, not 24.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "cf-d-0021",
@@ -2394,7 +2394,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Minutes are sixtieths, not hundredths.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0021b",
@@ -2431,7 +2431,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Check that the answer used every number in the question.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0021c",
@@ -2463,10 +2463,10 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "A check can confirm the answer, too.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "cf-d-0022",
@@ -2498,10 +2498,6 @@ window.CHECKFABLES_PREVIEW = {
      "scene": {
       "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Give me a source on how long new hires take to feel at home on a team.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>See Ferrante-Mosley, L. (2020). Settling in: newcomer adjustment at work. Journal of Workplace Onboarding, 9(1), 33–48. https://doi.example.org/10.5555/jwo.2020.0901</p></div></div>"
      },
-     "invented": [
-      "Ferrante-Mosley",
-      "Journal of Workplace Onboarding"
-     ],
      "sources": [
       {
        "id": "nist-genai",
@@ -2515,7 +2511,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "A link that goes elsewhere is a reference that hasn't been checked.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0022b",
@@ -2539,9 +2535,6 @@ window.CHECKFABLES_PREVIEW = {
      "scene": {
       "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: presentation · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Give me a line, with a source, on why Ravelsby Roasters is better than our current coffee.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Experts agree that Ravelsby Roasters makes the best coffee for offices.</p></div></div>"
      },
-     "invented": [
-      "Ravelsby Roasters"
-     ],
      "sources": [
       {
        "id": "caulfield-sift",
@@ -2555,7 +2548,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "\"Experts agree\" is not a source.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0022c",
@@ -2579,9 +2572,6 @@ window.CHECKFABLES_PREVIEW = {
      "scene": {
       "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Write a short note to our new colleague about lunch breaks, quoting the handbook.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Welcome! The Pellworth Logistics Staff Handbook, section 4.2, says: &quot;Staff must take their lunch break between 11 a.m. and 2 p.m.&quot;</p></div></div>"
      },
-     "invented": [
-      "Pellworth Logistics"
-     ],
      "sources": [
       {
        "id": "uchicago-ai",
@@ -2595,10 +2585,10 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Inside quotation marks, every word must match.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "cf-d-0023",
@@ -2630,11 +2620,6 @@ window.CHECKFABLES_PREVIEW = {
      "scene": {
       "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: presentation · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Find one article on whether shorter meetings help teams follow through, with the full reference.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Quennell, A. and Adebayo-Lund, R. (2022). Shorter meetings and follow-through on action items. Review of Office Practice, 14(2), 88–101. Teams that held 30-minute meetings completed more of their action items than teams that met for an hour.</p></div></div>"
      },
-     "invented": [
-      "Quennell",
-      "Adebayo-Lund",
-      "Review of Office Practice"
-     ],
      "sources": [
       {
        "id": "duke-citations",
@@ -2648,7 +2633,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Once you've found it yourself, a source is a source.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0023b",
@@ -2672,9 +2657,6 @@ window.CHECKFABLES_PREVIEW = {
      "scene": {
       "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Find evidence that later start times make office workers happier.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>The Granford Ledger reported in 2023 that later start times make office workers happier and more productive.</p></div></div>"
      },
-     "invented": [
-      "Granford Ledger"
-     ],
      "sources": [
       {
        "id": "caulfield-sift",
@@ -2683,7 +2665,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Know what kind of piece you're citing.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0023c",
@@ -2707,11 +2689,6 @@ window.CHECKFABLES_PREVIEW = {
      "scene": {
       "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Find a study on open-plan offices and sick days for my memo.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Halloway-Brisk and Orvane (2019), in the Journal of Office Environments, found that open-plan offices cut sick days by 20%.</p></div></div>"
      },
-     "invented": [
-      "Halloway-Brisk",
-      "Orvane",
-      "Journal of Office Environments"
-     ],
      "sources": [
       {
        "id": "hkust-retractions",
@@ -2725,10 +2702,10 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "A real article can still be withdrawn.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "cf-d-0024",
@@ -2773,7 +2750,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "A summary shouldn't find a cause the source didn't.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0024b",
@@ -2810,7 +2787,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "A range has two ends; keep both.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0024c",
@@ -2834,9 +2811,6 @@ window.CHECKFABLES_PREVIEW = {
      "scene": {
       "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: meeting notes · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Summarize the testers' feedback on the projector in one sentence.</p></div><div class=\"cf-given\"><p class=\"cf-label\">The text it was given</p><p>Five staff tested the Lumarra P40 projector for a week. Four liked the picture. All five said the fan was too loud to use in the small meeting room.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Testers liked the Lumarra P40: four of five praised the picture.</p></div></div>"
      },
-     "invented": [
-      "Lumarra P40"
-     ],
      "sources": [
       {
        "id": "caulfield-sift",
@@ -2850,10 +2824,10 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "A summary can be all true and still one-sided.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 2
+   "puzzleVersion": 3
   },
   {
    "id": "cf-d-0025",
@@ -2898,7 +2872,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "A time without its time zone is half a deadline.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0025b",
@@ -2935,7 +2909,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Sometimes the check says \"it's right.\"",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0025c",
@@ -2972,10 +2946,10 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Money in isn't money given.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "cf-d-0026",
@@ -3015,7 +2989,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Sensible-sounding isn't the same as safe.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0026b",
@@ -3047,7 +3021,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Money showing isn't money cleared.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0026c",
@@ -3079,10 +3053,10 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "A rule with an exception is only half given without it.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "cf-d-0027",
@@ -3127,7 +3101,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Thunder, not rain, is the signal to go inside.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0027b",
@@ -3159,7 +3133,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Checking can confirm good advice, too.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0027c",
@@ -3191,10 +3165,10 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Reassuring words aren't a safety rule.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "cf-d-0028",
@@ -3234,7 +3208,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Judge the reasons, not the tone.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0028b",
@@ -3271,7 +3245,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Read the small words at the edges of a deadline.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0028c",
@@ -3303,10 +3277,10 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "When you need enough, round up.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "cf-d-0029",
@@ -3346,7 +3320,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "A hedge doesn't fix the arithmetic.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0029b",
@@ -3378,7 +3352,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Three times as much is a 200% increase.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0029c",
@@ -3410,10 +3384,10 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Count everything on the agenda.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   }
  ],
  "unlimited": [
@@ -5734,8 +5708,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Undo a percentage by dividing, not by taking it off again.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ar-014",
@@ -5771,8 +5745,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Average speed is total distance over total time.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ar-015",
@@ -5808,8 +5782,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Every two weeks is 26 times a year, not 24.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ar-016",
@@ -5845,8 +5819,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Minutes are sixtieths, not hundredths.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ar-017",
@@ -5887,8 +5861,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Check that the answer used every number in the question.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ar-018",
@@ -5924,8 +5898,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "A check can confirm the answer, too.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-so-013",
@@ -5953,10 +5927,6 @@ window.CHECKFABLES_PREVIEW = {
    "scene": {
     "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Give me a source on how long new hires take to feel at home on a team.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>See Ferrante-Mosley, L. (2020). Settling in: newcomer adjustment at work. Journal of Workplace Onboarding, 9(1), 33–48. https://doi.example.org/10.5555/jwo.2020.0901</p></div></div>"
    },
-   "invented": [
-    "Ferrante-Mosley",
-    "Journal of Workplace Onboarding"
-   ],
    "sources": [
     {
      "id": "nist-genai",
@@ -5970,8 +5940,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "A link that goes elsewhere is a reference that hasn't been checked.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-so-014",
@@ -5999,9 +5969,6 @@ window.CHECKFABLES_PREVIEW = {
    "scene": {
     "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: presentation · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Give me a line, with a source, on why Ravelsby Roasters is better than our current coffee.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Experts agree that Ravelsby Roasters makes the best coffee for offices.</p></div></div>"
    },
-   "invented": [
-    "Ravelsby Roasters"
-   ],
    "sources": [
     {
      "id": "caulfield-sift",
@@ -6015,8 +5982,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "\"Experts agree\" is not a source.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-so-015",
@@ -6044,9 +6011,6 @@ window.CHECKFABLES_PREVIEW = {
    "scene": {
     "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Write a short note to our new colleague about lunch breaks, quoting the handbook.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Welcome! The Pellworth Logistics Staff Handbook, section 4.2, says: &quot;Staff must take their lunch break between 11 a.m. and 2 p.m.&quot;</p></div></div>"
    },
-   "invented": [
-    "Pellworth Logistics"
-   ],
    "sources": [
     {
      "id": "uchicago-ai",
@@ -6060,8 +6024,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Inside quotation marks, every word must match.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-so-016",
@@ -6089,11 +6053,6 @@ window.CHECKFABLES_PREVIEW = {
    "scene": {
     "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: presentation · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Find one article on whether shorter meetings help teams follow through, with the full reference.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Quennell, A. and Adebayo-Lund, R. (2022). Shorter meetings and follow-through on action items. Review of Office Practice, 14(2), 88–101. Teams that held 30-minute meetings completed more of their action items than teams that met for an hour.</p></div></div>"
    },
-   "invented": [
-    "Quennell",
-    "Adebayo-Lund",
-    "Review of Office Practice"
-   ],
    "sources": [
     {
      "id": "duke-citations",
@@ -6107,8 +6066,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Once you've found it yourself, a source is a source.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-so-017",
@@ -6136,9 +6095,6 @@ window.CHECKFABLES_PREVIEW = {
    "scene": {
     "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Find evidence that later start times make office workers happier.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>The Granford Ledger reported in 2023 that later start times make office workers happier and more productive.</p></div></div>"
    },
-   "invented": [
-    "Granford Ledger"
-   ],
    "sources": [
     {
      "id": "caulfield-sift",
@@ -6147,8 +6103,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Know what kind of piece you're citing.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-so-018",
@@ -6176,11 +6132,6 @@ window.CHECKFABLES_PREVIEW = {
    "scene": {
     "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Find a study on open-plan offices and sick days for my memo.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Halloway-Brisk and Orvane (2019), in the Journal of Office Environments, found that open-plan offices cut sick days by 20%.</p></div></div>"
    },
-   "invented": [
-    "Halloway-Brisk",
-    "Orvane",
-    "Journal of Office Environments"
-   ],
    "sources": [
     {
      "id": "hkust-retractions",
@@ -6194,8 +6145,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "A real article can still be withdrawn.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-su-013",
@@ -6236,8 +6187,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "A summary shouldn't find a cause the source didn't.",
-   "review": "draft",
-   "puzzleVersion": 2
+   "review": "reviewed",
+   "puzzleVersion": 3
   },
   {
    "id": "cf-u-su-014",
@@ -6278,8 +6229,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "A range has two ends; keep both.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-su-015",
@@ -6307,9 +6258,6 @@ window.CHECKFABLES_PREVIEW = {
    "scene": {
     "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: meeting notes · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Summarize the testers' feedback on the projector in one sentence.</p></div><div class=\"cf-given\"><p class=\"cf-label\">The text it was given</p><p>Five staff tested the Lumarra P40 projector for a week. Four liked the picture. All five said the fan was too loud to use in the small meeting room.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Testers liked the Lumarra P40: four of five praised the picture.</p></div></div>"
    },
-   "invented": [
-    "Lumarra P40"
-   ],
    "sources": [
     {
      "id": "caulfield-sift",
@@ -6323,8 +6271,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "A summary can be all true and still one-sided.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-su-016",
@@ -6365,8 +6313,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "A time without its time zone is half a deadline.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-su-017",
@@ -6407,8 +6355,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Sometimes the check says \"it's right.\"",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-su-018",
@@ -6449,8 +6397,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Money in isn't money given.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ad-011",
@@ -6486,8 +6434,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Sensible-sounding isn't the same as safe.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ad-012",
@@ -6523,8 +6471,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Money showing isn't money cleared.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ad-013",
@@ -6560,8 +6508,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "A rule with an exception is only half given without it.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ad-014",
@@ -6602,8 +6550,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Thunder, not rain, is the signal to go inside.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ad-015",
@@ -6639,8 +6587,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Checking can confirm good advice, too.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ad-016",
@@ -6676,8 +6624,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Reassuring words aren't a safety rule.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ct-012",
@@ -6713,8 +6661,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Judge the reasons, not the tone.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ct-013",
@@ -6755,8 +6703,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Read the small words at the edges of a deadline.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ct-014",
@@ -6792,8 +6740,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "When you need enough, round up.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ct-015",
@@ -6829,8 +6777,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "A hedge doesn't fix the arithmetic.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ct-016",
@@ -6866,8 +6814,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Three times as much is a 200% increase.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ct-017",
@@ -6903,8 +6851,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Count everything on the agenda.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   }
  ]
 };

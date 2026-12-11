@@ -355,7 +355,8 @@
   invented: [Ferrante-Mosley, Journal of Workplace Onboarding]
   sources: [nist-genai, duke-citations]
   moral: A link that goes elsewhere is a reference that hasn't been checked.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: so-014
   type: source
@@ -381,7 +382,8 @@
   invented: [Ravelsby Roasters]
   sources: [caulfield-sift, mit-sloan-wrong]
   moral: "\"Experts agree\" is not a source."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: so-015
   type: source
@@ -408,7 +410,8 @@
   invented: [Pellworth Logistics]
   sources: [uchicago-ai, caulfield-sift]
   moral: Inside quotation marks, every word must match.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: so-016
   type: source
@@ -435,7 +438,8 @@
   invented: [Quennell, Adebayo-Lund, Review of Office Practice]
   sources: [duke-citations, nist-genai]
   moral: Once you've found it yourself, a source is a source.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: so-017
   type: source
@@ -461,7 +465,8 @@
   invented: [Granford Ledger]
   sources: [caulfield-sift]
   moral: Know what kind of piece you're citing.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: so-018
   type: source
@@ -488,4 +493,5 @@
   invented: [Halloway-Brisk, Orvane, Journal of Office Environments]
   sources: [hkust-retractions, nist-genai]
   moral: A real article can still be withdrawn.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH

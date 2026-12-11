@@ -448,7 +448,8 @@
       equals: 114.49
   sources: [nist-genai]
   moral: Undo a percentage by dividing, not by taking it off again.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ar-014
   type: arithmetic
@@ -485,7 +486,8 @@
       not: 45
   sources: [nist-genai]
   moral: Average speed is total distance over total time.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ar-015
   type: arithmetic
@@ -522,7 +524,8 @@
       equals: 24000
   sources: [nist-genai]
   moral: Every two weeks is 26 times a year, not 24.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ar-016
   type: arithmetic
@@ -553,7 +556,8 @@
       not: 7.45
   sources: [nist-genai]
   moral: Minutes are sixtieths, not hundredths.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ar-017
   type: arithmetic
@@ -591,7 +595,8 @@
       round: 0
   sources: [nist-genai, mit-sloan-wrong]
   moral: Check that the answer used every number in the question.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ar-018
   type: arithmetic
@@ -628,4 +633,5 @@
       equals: 3
   sources: [nist-genai]
   moral: A check can confirm the answer, too.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
