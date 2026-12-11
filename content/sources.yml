@@ -109,4 +109,78 @@
   verified: yes
   notes: >
     Factors in boldface are exact: inch to centimeter 2.54 (exact); mile to kilometer 1.609 344
-    (exact); gallon (U.S.) to liter 3.785 412 (not exact).
+    (exact); gallon (U.S.) to liter 3.785 412 (not exact). Re-read on 2026-12-11: pound
+    (avoirdupois) to kilogram 4.535 924 E-01, that is 0.4535924 (not in boldface).
+
+# Added for batch 2 (2026-12-11).
+
+- id: cdc-food-safety
+  kind: guideline
+  citation: >
+    Centers for Disease Control and Prevention. "Preventing Food Poisoning." Food Safety,
+    November 24, 2025.
+  url: https://www.cdc.gov/food-safety/prevention/index.html
+  checked: 2026-12-11
+  verified: yes
+  notes: >
+    Read on the page: "The only way to tell if food is safely cooked is to use a food
+    thermometer"; you can't tell by color and texture (except seafood). Its table lists all
+    poultry at 165°F, and leftovers and casseroles at 165°F.
+
+- id: ftc-phishing
+  kind: guideline
+  citation: >
+    Federal Trade Commission, Consumer Advice. "How To Recognize and Avoid Phishing Scams."
+    September 2022.
+  url: https://consumer.ftc.gov/articles/how-recognize-and-avoid-phishing-scams
+  checked: 2026-12-11
+  verified: yes
+  notes: >
+    Read on the page: scammers often claim there's a problem with your account; if you have an
+    account, contact the company "using a phone number or website you know is real", not the
+    information in the message; report phishing (forward emails to the Anti-Phishing Working
+    Group, report to the FTC).
+
+- id: ftc-gift-cards
+  kind: guideline
+  citation: >
+    Federal Trade Commission, Consumer Advice. "Avoiding and Reporting Gift Card Scams." July
+    2023.
+  url: https://consumer.ftc.gov/articles/avoiding-and-reporting-gift-card-scams
+  checked: 2026-12-11
+  verified: yes
+  notes: >
+    Read on the page: "Only scammers will tell you to buy a gift card"; no real business or
+    agency asks to be paid with one; don't give the numbers on the card or send a photo of it.
+    Scammers pose as agencies, tech support, utilities, and friends or family in an emergency;
+    the advice is to contact the person yourself to check. (The page doesn't mention a boss by
+    name.)
+
+- id: copyright-fair-use-faq
+  kind: guideline
+  citation: >
+    U.S. Copyright Office. "Can I Use Someone Else's Work? Can Someone Else Use Mine?" Fair Use
+    (FAQ).
+  url: https://www.copyright.gov/help/faq/faq-fairuse.html
+  checked: 2026-12-11
+  verified: yes
+  notes: >
+    Read on the page: under "How much of someone else's work can I use without getting
+    permission?", there are no legal rules permitting the use of a specific number of words;
+    whether a use is fair depends on all the circumstances; in cases of doubt, the Office
+    recommends getting permission. (The page doesn't discuss whether crediting the author
+    substitutes for permission, so no question relies on that.)
+
+- id: govuk-thailand-entry
+  kind: policy
+  citation: >
+    UK Foreign, Commonwealth & Development Office. "Thailand: Entry requirements." Foreign travel
+    advice, GOV.UK.
+  url: https://www.gov.uk/foreign-travel-advice/thailand/entry-requirements
+  checked: 2026-12-11
+  verified: yes
+  notes: >
+    Read on the page (advice for British travellers): the passport must have an expiry date at
+    least 6 months after the date you arrive, and at least 1 blank page; check with your travel
+    provider that your documents meet the requirements. Used only as one example of a country
+    that requires validity beyond the trip. Policy: recheck before relying on it.

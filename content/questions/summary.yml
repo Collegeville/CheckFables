@@ -169,3 +169,165 @@
   moral: Short answers drop conditions first.
   review: reviewed
   reviewed_by: MAH
+
+# Batch 2 (2026-12-11): drafts for Mike's review.
+
+- id: su-007
+  type: summary
+  style: spot-the-flaw
+  prompt: >
+    You asked an AI to turn a building notice into one line for your team's chat.
+  exchange:
+    context: email
+    task: "Summarize this notice in one line for the team."
+    given: "The office closes at noon on Friday for the building's fire drill and reopens Monday at 8 a.m. Staff who need to be in on Friday afternoon should email facilities by Wednesday."
+    answer: "The office closes Friday at noon for a fire drill and reopens Monday at 8 a.m.; email facilities by Wednesday if you need to be in Friday afternoon."
+  choices:
+    - text: "Nothing; the summary keeps the times, the reason and the Wednesday deadline."
+      best: true
+    - text: "It should say the office reopens Monday at noon."
+    - text: "It drops the condition about Friday afternoon."
+    - text: "It's too long to be a summary."
+  research_shows: >
+    Read against the notice, every part is there: closing Friday at noon, the reason, reopening
+    Monday at 8 a.m., and the Wednesday deadline for anyone who needs Friday afternoon. Checking
+    AI output doesn't mean assuming it's wrong; it means reading it against the original, and
+    sometimes the original agrees.
+  sources: [caulfield-sift, mit-sloan-wrong]
+  moral: Checking can end in "it's right."
+  review: draft
+
+- id: su-008
+  type: summary
+  style: spot-the-flaw
+  prompt: >
+    You asked an AI to summarize the board's update on membership dues for your newsletter.
+  exchange:
+    context: meeting notes
+    task: "Summarize the dues update in one sentence."
+    given: "The board may raise dues by up to 5% next year, depending on the budget vote in March."
+    answer: "Dues will go up 5% next year."
+  choices:
+    - text: "It turns a possibility into a decision: dues may rise by up to 5%, depending on a vote in March."
+      best: true
+    - text: "The figure is wrong; the notes say 3%."
+    - text: "It should say dues are going down."
+    - text: "Nothing; the summary is accurate."
+  research_shows: >
+    Three small words carry the meaning: "may", "up to" and "depending on". The summary drops all
+    three, so a possible rise of at most 5%, still waiting on a vote, becomes a certain rise of
+    exactly 5%. The number is right and the claim is not. Read the summary against the original
+    before it goes in the newsletter.
+  sources: [caulfield-sift, nist-genai]
+  moral: Watch for "may" turning into "will".
+  review: draft
+
+- id: su-009
+  type: summary
+  style: spot-the-flaw
+  prompt: >
+    You asked an AI to summarize the support team's response times for a status report.
+  exchange:
+    context: spreadsheet
+    task: "Summarize our reply times in one sentence."
+    given: "Average reply time to customer tickets was 4 hours overall. For tickets marked urgent, it was 9 hours."
+    answer: "Reply times are strong: 4 hours on average, urgent tickets included."
+  choices:
+    - text: "It hides the urgent tickets behind the overall average: urgent tickets took 9 hours, more than twice as long."
+      best: true
+    - text: "The average is wrong; it should be 9 hours."
+    - text: "4 and 9 should be averaged to 6.5 hours."
+    - text: "Nothing; the summary is accurate."
+  research_shows: >
+    The 4 hours is the right overall figure, and "urgent tickets included" is true in the sense
+    that they're in the average. But the source gives urgent tickets their own number, 9 hours,
+    more than twice the overall figure (2 × 4 = 8), and that's the one a reader would care
+    about. An overall average can hide the group that does worst. Averaging 4 and 9 wouldn't
+    help either: it ignores how many tickets are in each group.
+  arithmetic:
+    - product: [4, 2]
+      equals: 8
+    - greater: [9, 8]
+      is: true
+    - mean: [4, 9]
+      equals: 6.5
+  sources: [caulfield-sift, nist-genai]
+  moral: An average can hide the part that matters.
+  review: draft
+
+- id: su-010
+  type: summary
+  style: check-first
+  prompt: >
+    You asked an AI to summarize a software quote for your budget request.
+  exchange:
+    context: contract
+    task: "Summarize the cost of this software in one line for my budget request."
+    given: "The subscription costs $12,000 a month for the first 6 months, then $9,000 a month."
+    answer: "The software costs $12,000, dropping to $9,000 later."
+  choices:
+    - text: "Whether $12,000 is a one-time or a monthly cost: the quote says a month, so the first 6 months alone are $72,000."
+      best: true
+    - text: "Whether $9,000 is a fair price for software."
+    - text: "Whether the vendor is well known."
+    - text: "Nothing; both prices are in the quote."
+  research_shows: >
+    Both numbers come from the quote, and both lost their "a month". Six months at $12,000 is
+    $72,000 before the lower price starts, a very different line in a budget. The quickest check
+    is to read each number in the summary against the original and ask what it is per: once, a
+    month or a year.
+  arithmetic:
+    - product: [12000, 6]
+      equals: 72000
+  sources: [caulfield-sift, nist-genai]
+  moral: Ask what each number is per.
+  review: draft
+
+- id: su-011
+  type: summary
+  style: spot-the-flaw
+  prompt: >
+    You asked an AI to pull the client meeting time out of two emails.
+  exchange:
+    context: email
+    task: "When and where is the client meeting? Read both emails."
+    given: "Monday, 9:02 a.m.: The client meeting is Thursday at 2 p.m. in Room B.\n\nTuesday, 4:15 p.m.: Update from the client: the meeting moves to Friday at 10 a.m., same room."
+    answer: "The client meeting is Thursday at 2 p.m. in Room B."
+  choices:
+    - text: "It uses the first email, which the second one replaced: the meeting is Friday at 10 a.m. in Room B."
+      best: true
+    - text: "The room is wrong; it moved to Room A."
+    - text: "It should list both times so you can choose."
+    - text: "Nothing; the first email has the details."
+  research_shows: >
+    The summary is accurate to the Monday email, and the Tuesday email moved the meeting to
+    Friday at 10 a.m. When a summary draws on several messages, check that it used the latest
+    one. Every detail here appears in the source, which is why it reads as right.
+  sources: [caulfield-sift, nist-genai]
+  moral: Check which version the summary used.
+  review: draft
+
+- id: su-012
+  type: summary
+  style: spot-the-flaw
+  prompt: >
+    You asked an AI to summarize a vendor's offer for your purchasing team.
+  exchange:
+    context: shopping
+    task: "Summarize the vendor's offer in one sentence."
+    given: "The vendor offers 10% off orders over $5,000 placed before March 31. Shipping is charged at cost."
+    answer: "The vendor offers 10% off orders over $5,000 placed before March 31, with free shipping."
+  choices:
+    - text: "It adds free shipping, which the offer doesn't include: shipping is charged at cost."
+      best: true
+    - text: "The discount is 5%, not 10%."
+    - text: "It drops the March 31 deadline."
+    - text: "Nothing; the summary is accurate."
+  research_shows: >
+    The discount, the threshold and the deadline are all right. Then the summary adds a
+    detail the offer contradicts. A summary can go wrong by adding as well as by dropping, and
+    added details are easy to believe because they sit next to true ones. NIST notes that AI
+    output can include confident content that isn't true.
+  sources: [nist-genai, caulfield-sift]
+  moral: Check what the summary added, too.
+  review: draft

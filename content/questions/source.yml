@@ -164,3 +164,160 @@
   moral: A case you can't find is not a case you can cite.
   review: reviewed
   reviewed_by: MAH
+
+# Batch 2 (2026-12-11): drafts for Mike's review.
+
+- id: so-007
+  type: source
+  style: check-first
+  prompt: >
+    You're writing a proposal to cut the number of weekly meetings, and an AI gave you a
+    statistic to open with.
+  exchange:
+    context: presentation
+    task: "Give me a statistic about how much meeting time is wasted, with its source."
+    answer: "According to the Pemberton Workplace Survey, 71% of meetings are unproductive."
+  choices:
+    - text: "Find the survey's own report and check that it says 71%, and who was asked, and when."
+      best: true
+    - text: "Check whether 71% matches your own feeling about meetings."
+    - text: "Search for the sentence online and use it if other sites repeat it."
+    - text: "Nothing; a named survey is a source."
+  research_shows: >
+    A survey's name is not the survey. The SIFT method ends with tracing a claim to its original:
+    find the report and see whether it says 71%, about which workers, and in what year. Pages
+    that repeat a number aren't independent coverage; they may all trace back to the same
+    unchecked line. AI tools can confabulate statistics and their sources alike.
+  invented: [Pemberton Workplace Survey]
+  sources: [caulfield-sift, nist-genai]
+  moral: A number is only as good as the report you can open.
+  review: draft
+
+- id: so-008
+  type: source
+  style: spot-the-flaw
+  prompt: >
+    An AI cited a study for your memo on remote work. You found the study. Its summary says that
+    in one firm's call center, staff who worked from home for nine months handled 13% more calls
+    per shift than staff in the office.
+  exchange:
+    context: email
+    task: "Find a study showing that remote workers are more productive."
+    answer: "Corliss and Banerjee-Whitt (2021) found that remote workers are 13% more productive."
+  choices:
+    - text: "The study is real, but it is narrower than the claim: one call center, calls per shift, not remote workers in general."
+      best: true
+    - text: "The study must be made up, because the AI cited it."
+    - text: "The figure is wrong: the study says 9%, not 13%."
+    - text: "Nothing; the study exists, so the claim is supported."
+  research_shows: >
+    Finding the study is half the check. The other half is reading it against the claim: the
+    study measured calls handled by call-center staff in one firm, and the answer turns that into
+    a fact about all remote workers. NIST's advice is to review and verify sources in AI output,
+    and SIFT's last move, tracing a claim to its original context, is how you see the gap.
+  invented: [Corliss, Banerjee-Whitt]
+  sources: [caulfield-sift, nist-genai]
+  moral: A real source can still fail to say what's claimed.
+  review: draft
+
+- id: so-009
+  type: source
+  style: check-first
+  prompt: >
+    An AI gave you a finding for your team's wellness newsletter, citing a blog post.
+  exchange:
+    context: email
+    task: "Give me one fact about short breaks and focus, with a source."
+    answer: "Taking a five-minute break every hour improves focus by 30%, according to the Brightdesk Blog's post on a recent study from Ashcombe University."
+  choices:
+    - text: "Find the Ashcombe study itself, not the blog post, and see what it measured and found."
+      best: true
+    - text: "Check that the blog post is well written and recent."
+    - text: "Check how many people shared the blog post."
+    - text: "Nothing; a university study cited by a blog is two sources."
+  research_shows: >
+    A blog post about a study is a retelling, and details like "30%" often change in the
+    retelling. SIFT's fourth move is to trace claims back to the original context: here, the
+    study. If you can't find it, or it says something different, leave the number out. A blog
+    citing a study is one source, not two.
+  invented: [Brightdesk Blog, Ashcombe University]
+  sources: [caulfield-sift, mit-sloan-wrong]
+  moral: Go past the retelling to the original.
+  review: draft
+
+- id: so-010
+  type: source
+  style: spot-the-flaw
+  prompt: >
+    A colleague's slide says that Tollbridge Partners cut its travel costs in half by switching to
+    video calls. You asked an AI for the source.
+  exchange:
+    context: presentation
+    task: "Find me the source for the claim that Tollbridge Partners cut its travel costs in half by switching to video calls."
+    answer: "I couldn't find a published source for that claim. I'd ask your colleague where it came from, or treat it as unverified until someone finds one."
+  choices:
+    - text: "Nothing is wrong: it says plainly that it found no source, which is more useful than an invented one."
+      best: true
+    - text: "It should have given its best guess at a citation."
+    - text: "It's wrong: an AI can always find a source if one exists."
+    - text: "It should have confirmed the claim, since a colleague wrote it."
+  research_shows: >
+    Not every AI answer is wrong, and this one is sound: it reports what it couldn't find and
+    says how to settle it. The risk NIST describes is the opposite, a confident answer with a
+    confabulated citation. Duke's librarians advise asking a librarian, or here the colleague,
+    when a source can't be found. An honest "I couldn't find it" is a good answer.
+  invented: [Tollbridge Partners]
+  sources: [nist-genai, duke-citations]
+  moral: "\"I couldn't find it\" can be the right answer."
+  review: draft
+
+- id: so-011
+  type: source
+  style: spot-the-flaw
+  prompt: >
+    You're choosing chairs for the office and asked an AI whether one model is worth the price.
+  exchange:
+    context: shopping
+    task: "Is there evidence that the Ferncliff Ergo chair reduces back pain?"
+    answer: "Yes. A study by Ferncliff Seating found that people who used the Ferncliff Ergo for a month reported 40% less back pain."
+  choices:
+    - text: "The study comes from the company that sells the chair, so it isn't independent evidence; look for coverage from someone without a stake."
+      best: true
+    - text: "A month is too long for a study."
+    - text: "The figure should be in pounds of pressure, not percent."
+    - text: "Nothing; a study with a number is evidence."
+  research_shows: >
+    The source is the seller. SIFT's second move is to investigate the source: who made it, and
+    what they gain. A company's own study can be honest, but it isn't independent, and a
+    self-reported 40% from the maker is a reason to find better coverage, SIFT's third move,
+    before you spend the budget.
+  invented: [Ferncliff Ergo, Ferncliff Seating]
+  sources: [caulfield-sift]
+  moral: Ask who made the source, and what they sell.
+  review: draft
+
+- id: so-012
+  type: source
+  style: spot-the-flaw
+  prompt: >
+    Your office follows the 8th edition of the Calloway Style Manual. You asked an AI how to
+    write numbers in a report.
+  exchange:
+    context: email
+    task: "Should I spell out numbers under 100 in our reports?"
+    answer: "Yes. The Calloway Style Manual, 6th edition (2012), section 9.3, says to spell out every number under 100."
+  choices:
+    - text: "It cites an older edition than the one your office uses; check the rule in the 8th edition before you change anything."
+      best: true
+    - text: "A style manual can't have a section 9.3."
+    - text: "It should have cited a dictionary instead."
+    - text: "Nothing; a section number shows the rule is current."
+  research_shows: >
+    A source can be real and still be the wrong one. Rules change between editions, and this
+    answer cites the 6th edition when your office uses the 8th. Investigating the source, SIFT's
+    second move, includes asking whether it's the current version. Look the rule up in the
+    edition you follow.
+  invented: [Calloway Style Manual]
+  sources: [caulfield-sift, mit-sloan-wrong]
+  moral: Check that the source is the current one.
+  review: draft
