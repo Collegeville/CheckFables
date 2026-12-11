@@ -125,7 +125,10 @@
   notes: >
     Read on the page: "The only way to tell if food is safely cooked is to use a food
     thermometer"; you can't tell by color and texture (except seafood). Its table lists all
-    poultry at 165°F, and leftovers and casseroles at 165°F.
+    poultry at 165°F, and leftovers and casseroles at 165°F. Re-read on 2026-12-11 for batch 3:
+    "Never leave perishable food out for more than 2 hours (or 1 hour if exposed to temperatures
+    above 90°F)"; "If the food is exposed to temperatures above 90°F, like a hot car or picnic,
+    refrigerate it within 1 hour."
 
 - id: ftc-phishing
   kind: guideline
@@ -184,3 +187,103 @@
     least 6 months after the date you arrive, and at least 1 blank page; check with your travel
     provider that your documents meet the requirements. Used only as one example of a country
     that requires validity beyond the trip. Policy: recheck before relying on it.
+
+# Added for batch 3 (2026-12-11).
+
+- id: cdc-carbon-monoxide
+  kind: guideline
+  citation: >
+    Centers for Disease Control and Prevention. "Carbon Monoxide (CO) Poisoning Basics." Carbon
+    Monoxide Poisoning, October 26, 2026.
+  url: https://www.cdc.gov/carbon-monoxide/about/index.html
+  checked: 2026-12-11
+  verified: yes
+  notes: >
+    Read on the page: "Never use a generator inside your home or garage, even if doors and
+    windows are open." "Only use generators outside, more than 20 feet away from any windows,
+    doors, and vents." Install battery-operated or battery back-up CO detectors near every
+    sleeping area.
+
+- id: cdc-handwashing
+  kind: guideline
+  citation: >
+    Centers for Disease Control and Prevention. "About Handwashing." Clean Hands, February 16,
+    2024.
+  url: https://www.cdc.gov/clean-hands/about/index.html
+  checked: 2026-12-11
+  verified: yes
+  notes: >
+    Read on the page: washing hands with soap and water is the best way to get rid of germs in
+    most situations; "Scrub your hands for at least 20 seconds"; if soap and water are not
+    readily available, use an alcohol-based hand sanitizer "that contains at least 60% alcohol".
+    (The page doesn't discuss visibly dirty or greasy hands, so no question relies on that.)
+
+- id: ftc-fake-checks
+  kind: guideline
+  citation: >
+    Federal Trade Commission, Consumer Advice. "How To Spot, Avoid, and Report Fake Check Scams."
+    June 2025.
+  url: https://consumer.ftc.gov/articles/how-spot-avoid-and-report-fake-check-scams
+  checked: 2026-12-11
+  verified: yes
+  notes: >
+    Read on the page: banks must make deposited funds available quickly, but "Even if you see the
+    funds in your account, that doesn't mean it's a good check"; "It can take weeks for a bank
+    to figure out that the check is a fake", and then "you're stuck paying the money back to the
+    bank". A buyer who "accidentally" overpays and asks you to refund the balance is running a
+    scam: "Don't accept a check for more than the selling price."
+
+- id: nws-lightning
+  kind: guideline
+  citation: National Weather Service. "Lightning Safety." weather.gov.
+  url: https://www.weather.gov/safety/lightning-safety
+  checked: 2026-12-11
+  verified: yes
+  notes: >
+    Read on the page (no date shown): "When Thunder Roars, Go Indoors." "If you hear thunder, you
+    are likely within striking distance of the storm." "There is no safe place outside when
+    thunderstorms are in the area."
+
+- id: nws-lightning-outdoors
+  kind: guideline
+  citation: >
+    National Weather Service. "When a Safe Building or Vehicle is Nearby." Lightning safety,
+    weather.gov.
+  url: https://www.weather.gov/safety/lightning-outdoors
+  checked: 2026-12-11
+  verified: yes
+  notes: >
+    Read on the page (no date shown): "The only completely safe action is to get inside a safe
+    building or vehicle." "The tent and picnic shelter are NOT safe places." "Do NOT stay in the
+    dugouts." For youth sports: "Once in a safe place, wait 30 minutes after the last rumble of
+    thunder before resuming play."
+
+- id: usfa-heating
+  kind: guideline
+  citation: >
+    U.S. Fire Administration (FEMA). "Heating Fire Safety." Page last reviewed May 4, 2023.
+  url: https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/heating/
+  checked: 2026-12-11
+  verified: yes
+  notes: >
+    Read on the page: "Keep anything that can burn at least 3 feet from all heat sources" (space
+    heaters among them); "Turn space heaters off when leaving the room or going to bed." (The
+    page's only word on cords is a general caption, "don't use extension cords on appliances",
+    so no question relies on power-strip advice.)
+
+- id: hkust-retractions
+  kind: guideline
+  citation: >
+    Wong, G. (ed.). "How to Avoid Citing Retracted Papers by Mistake." HKUST Library, April 6,
+    2022.
+  url: https://library.hkust.edu.hk/sc/avoid-citing-retracted-papers/
+  checked: 2026-12-11
+  verified: yes
+  notes: >
+    Read on the page: articles may be retracted "for different reasons, such as issues in
+    authorship or data", and the journal "normally issues a retraction notice"; the original may
+    have "Retracted" added to its title. "If you cite a retracted work without knowing, it may
+    cast doubts on your research quality and integrity"; it is legitimate to discuss a retracted
+    article if you are aware of the retraction and the reasons. Check the journal site, the
+    article's metadata (CrossMark), or the Retraction Watch Database. (The page doesn't say a
+    retracted paper's findings are false, so the question doesn't claim that.)

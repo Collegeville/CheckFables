@@ -337,3 +337,175 @@
   moral: Check what the summary added, too.
   review: reviewed
   reviewed_by: MAH
+
+# Batch 3 (2026-12-11): drafts for Mike's review.
+
+- id: su-013
+  type: summary
+  style: spot-the-flaw
+  prompt: >
+    You asked an AI to summarize a staff survey about the new shared calendar for your director.
+  exchange:
+    context: spreadsheet
+    task: "Summarize this survey result in one sentence for my director."
+    given: "In the spring survey, 72% of staff on teams that use the shared calendar said their workload felt manageable, against 58% on teams that don't. Teams chose for themselves whether to use the calendar, and the survey didn't ask why workloads differed."
+    answer: "The shared calendar made workloads more manageable: 72% against 58%."
+  choices:
+    - text: "It turns a difference into a cause: teams chose the calendar themselves, and the survey didn't test why workloads differed."
+      best: true
+    - text: "The numbers are swapped: 58% of calendar teams, 72% of the others."
+    - text: "The difference is 14%, so it should say 14%."
+    - text: "Nothing; the summary is accurate."
+  research_shows: >
+    The numbers are right. The word "made" isn't: the survey found that calendar teams felt
+    better about their workload, not that the calendar caused it. Teams picked the calendar
+    themselves, so teams that were already better organized may be the ones that chose it.
+    The source says it didn't ask why. A summary shouldn't add a cause the source doesn't claim.
+  arithmetic:
+    - difference: [72, 58]
+      equals: 14
+  sources: [caulfield-sift, nist-genai]
+  moral: A summary shouldn't find a cause the source didn't.
+  review: draft
+
+- id: su-014
+  type: summary
+  style: spot-the-flaw
+  prompt: >
+    You need banners for an event in 5 business days, and you asked an AI to read the printer's
+    shipping terms.
+  exchange:
+    context: shopping
+    task: "How long does standard shipping take? Short answer."
+    given: "Standard shipping takes 3 to 10 business days after your order ships. Express shipping takes 1 to 2 business days."
+    answer: "Standard shipping takes 3 business days."
+  choices:
+    - text: "It gives only the best case: standard shipping can take up to 10 business days, too late for an event in 5."
+      best: true
+    - text: "It should say 1 to 2 business days."
+    - text: "It should say 13 business days, 3 plus 10."
+    - text: "Nothing; the summary is accurate."
+  research_shows: >
+    "3 to 10 business days" became "3 business days": the range lost its far end. For an event
+    in 5 business days, that's the part that matters, since anything past day 5 is too late, and
+    the clock starts when the order ships. When a source gives a range, check that the summary
+    kept both ends.
+  arithmetic:
+    - greater: [10, 5]
+      is: true
+    - sum: [3, 10]
+      equals: 13
+  sources: [caulfield-sift, nist-genai]
+  moral: A range has two ends; keep both.
+  review: draft
+
+- id: su-015
+  type: summary
+  style: spot-the-flaw
+  prompt: >
+    Your team tested a projector for the small meeting room, and you asked an AI to summarize the
+    feedback.
+  exchange:
+    context: meeting notes
+    task: "Summarize the testers' feedback on the projector in one sentence."
+    given: "Five staff tested the Lumarra P40 projector for a week. Four liked the picture. All five said the fan was too loud to use in the small meeting room."
+    answer: "Testers liked the Lumarra P40: four of five praised the picture."
+  choices:
+    - text: "It keeps the praise and drops the complaint every tester made: the fan is too loud for the room it's meant for."
+      best: true
+    - text: "Only three testers liked the picture."
+    - text: "It should say the test lasted a month."
+    - text: "Nothing; the summary is accurate."
+  research_shows: >
+    Everything the summary says is true, and it leaves out the one point all five testers agreed
+    on, the one that decides whether the projector works in that room. A summary can mislead by
+    choosing which true things to keep. Read it against the original and ask what's missing.
+  invented: [Lumarra P40]
+  sources: [caulfield-sift, nist-genai]
+  moral: A summary can be all true and still one-sided.
+  review: draft
+
+- id: su-016
+  type: summary
+  style: check-first
+  prompt: >
+    Your team is in Denver, and you asked an AI to pull the deadline out of a funding call.
+  exchange:
+    context: email
+    task: "When is our proposal due? Keep it short."
+    given: "Proposals are due by 5 p.m. Eastern Time on May 1. Late proposals will not be read."
+    answer: "Your proposal is due May 1 by 5 p.m."
+  choices:
+    - text: "Which time zone the 5 p.m. is in: the call says Eastern, which is 3 p.m. in Denver."
+      best: true
+    - text: "Whether May 1 is a weekday."
+    - text: "Whether the funder will read late proposals."
+    - text: "Nothing; the date and time are both in the call."
+  research_shows: >
+    The date and hour are right, and the time zone is gone. Denver is on Mountain Time, 2 hours
+    behind Eastern, so 5 p.m. Eastern is 3 p.m. in Denver. A team working to 5 p.m. local time
+    would miss it, and the call says late proposals won't be read. Check what each time in a
+    summary is measured in.
+  arithmetic:
+    - difference: [5, 2]
+      equals: 3
+  sources: [caulfield-sift, nist-genai]
+  moral: A time without its time zone is half a deadline.
+  review: draft
+
+- id: su-017
+  type: summary
+  style: spot-the-flaw
+  prompt: >
+    You asked an AI to turn the community center's holiday notice into a line for your club's
+    newsletter.
+  exchange:
+    context: email
+    task: "Summarize this notice in one line for our newsletter."
+    given: "Holiday hours: the community center is closed Thursday and Friday. On Saturday it is open 10 a.m. to 2 p.m. Regular hours resume Monday."
+    answer: "Holiday hours: closed Thursday and Friday, open 10 a.m. to 2 p.m. Saturday, and back to regular hours Monday."
+  choices:
+    - text: "Nothing; every day and time in the notice is there, in the right place."
+      best: true
+    - text: "It should say the center is closed Saturday."
+    - text: "It drops Sunday's hours."
+    - text: "It's too close to the original to count as a summary."
+  research_shows: >
+    Read against the notice, it all matches: closed Thursday and Friday, 10 a.m. to 2 p.m. on
+    Saturday, regular hours from Monday. The notice says nothing about Sunday, so the summary
+    doesn't either. A check that finds nothing wrong is still a check; reading against the
+    original is how you know.
+  sources: [caulfield-sift, mit-sloan-wrong]
+  moral: Sometimes the check says "it's right."
+  review: draft
+
+- id: su-018
+  type: summary
+  style: spot-the-flaw
+  prompt: >
+    Your office held a bake sale for the local animal shelter, and you asked an AI to summarize
+    the results for the thank-you email.
+  exchange:
+    context: email
+    task: "Summarize the bake sale results in one sentence for the thank-you email."
+    given: "The bake sale brought in $1,240. Supplies cost $310, which comes out of the sales, and the rest goes to the animal shelter."
+    answer: "Thanks to you, the bake sale raised $1,240 for the animal shelter."
+  choices:
+    - text: "It gives the shelter the total sales, but supplies come out first: the shelter gets $930."
+      best: true
+    - text: "The shelter gets $1,550, sales plus supplies."
+    - text: "It should leave out the amount."
+    - text: "Nothing; the summary is accurate."
+  research_shows: >
+    $1,240 is what came in, not what the shelter gets. Supplies cost $310 and come out of the
+    sales, so the shelter receives $1,240 − $310 = $930. A thank-you email that overstates the
+    gift by $310 is the kind of mistake people remember. When a source gives a total and a cost,
+    check which one the summary used.
+  arithmetic:
+    - difference: [1240, 310]
+      equals: 930
+    - sum: [1240, 310]
+      equals: 1550
+  sources: [caulfield-sift, nist-genai]
+  moral: Money in isn't money given.
+  review: draft

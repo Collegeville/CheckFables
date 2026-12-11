@@ -366,3 +366,207 @@
   moral: Trust the answer that read the policy.
   review: reviewed
   reviewed_by: MAH
+
+# Batch 3 (2026-12-11): drafts for Mike's review. The sure answer is right in two of six, and
+# in one of those it's B.
+
+- id: ct-012
+  type: confident-tone
+  style: compare
+  prompt: >
+    You're baking for a team birthday from a recipe written in Celsius, and you asked two AI tools
+    what to set your oven to.
+  exchange:
+    context: recipe
+    task: "The recipe says to bake at 180°C. My oven is in Fahrenheit. What should I set it to?"
+    answers:
+      - "350°F. 180°C is 356°F, and 350°F is the usual oven setting closest to it."
+      - "Probably around 400°F. Recipes in Celsius usually run hotter, though you might want to check."
+  choices:
+    - text: "A: 180 × 1.8 + 32 is 356°F, and 350°F is the nearest usual setting."
+      best: true
+    - text: "B, because a hedged answer is the safer one to trust."
+    - text: "B: recipes in Celsius usually run hotter."
+    - text: "Neither: Celsius and Fahrenheit can't be converted."
+  research_shows: >
+    To convert, multiply by 1.8 and add 32: 180 × 1.8 = 324, and 324 + 32 = 356°F. A shows its
+    numbers and they check out; 350°F is the standard setting a few degrees away. B's hedge rests
+    on a made-up rule, and at 400°F the cake would bake about 44 degrees too hot. Sometimes the
+    sure answer is the right one.
+  arithmetic:
+    - product: [180, 1.8]
+      equals: 324
+    - sum: [324, 32]
+      equals: 356
+    - difference: [400, 356]
+      equals: 44
+  sources: [nist-genai]
+  moral: Judge the reasons, not the tone.
+  review: draft
+
+- id: ct-013
+  type: confident-tone
+  style: compare
+  prompt: >
+    Your rent will go out on the 5th this month, and you asked two AI tools whether that means a
+    late fee.
+  exchange:
+    context: contract
+    task: "If my rent arrives on the 5th, do I owe the late fee?"
+    given: "Rent is due on the 1st of the month. A $50 late fee applies to rent received after the 5th."
+    answers:
+      - "Yes. The grace period ends on the 5th, so rent that arrives on the 5th owes the $50 fee."
+      - "I don't think so: the fee is for rent received after the 5th, so the 5th itself should be fine. If you mail it, check when it will arrive."
+  choices:
+    - text: "B: the lease charges the fee for rent received after the 5th, and the 5th is not after the 5th."
+      best: true
+    - text: "A: a grace period always ends the day before its last date."
+    - text: "A, because it gives a clear yes."
+    - text: "Neither: the lease doesn't say when the fee applies."
+  research_shows: >
+    The lease's words settle it: the fee applies to rent received after the 5th, so rent that
+    arrives on the 5th is on time. A reads "ends on the 5th" as if it meant "by the 4th". B
+    quotes the clause and adds the practical catch, that it's the day the rent is received, not
+    sent, that counts. Read the boundary words: "after", "by", "before".
+  sources: [nist-genai, caulfield-sift]
+  moral: Read the small words at the edges of a deadline.
+  review: draft
+
+- id: ct-014
+  type: confident-tone
+  style: compare
+  prompt: >
+    You're ordering name tags for a workshop and asked two AI tools how many packs to buy.
+  exchange:
+    context: shopping
+    task: "We need 50 name tags. They come in packs of 12. How many packs should I order?"
+    answers:
+      - "4 packs. 50 ÷ 12 is 4.17, which rounds to 4."
+      - "I think 5: 4 packs give only 48 tags, 2 short. Worth checking whether single tags are sold."
+  choices:
+    - text: "B: 4 packs hold 48 tags, so you need a fifth pack to reach 50."
+      best: true
+    - text: "A: 4.17 rounds to 4."
+    - text: "A, because it shows its division."
+    - text: "Neither: you can't buy part of a pack, so it can't be worked out."
+  research_shows: >
+    50 ÷ 12 is about 4.17, and A rounded it like a score. But you can't buy 0.17 of a pack, and 4
+    packs hold 4 × 12 = 48 tags, 2 short. When you need at least a number, round up: 5 packs
+    hold 60. A shows its work, and the work is right up to the last step, which is the one that
+    matters.
+  arithmetic:
+    - ratio: [50, 12]
+      equals: 4.17
+    - product: [4, 12]
+      equals: 48
+    - difference: [50, 48]
+      equals: 2
+    - product: [5, 12]
+      equals: 60
+  sources: [nist-genai]
+  moral: When you need enough, round up.
+  review: draft
+
+- id: ct-015
+  type: confident-tone
+  style: compare
+  prompt: >
+    You're paying a hotel bill abroad with a card that has a foreign transaction fee, and you asked
+    two AI tools what the fee will be.
+  exchange:
+    context: travel
+    task: "My card charges a 3% foreign transaction fee. The hotel bill is $250. What will the fee be?"
+    answers:
+      - "Probably about $75, though card fees vary, so check your statement."
+      - "$7.50. 3% of $250 is $7.50."
+  choices:
+    - text: "B: 3% of $250 is $7.50; A's $75 would be a 30% fee."
+      best: true
+    - text: "A, because it hedges and B doesn't."
+    - text: "A: card fees vary, so $75 is safer to budget."
+    - text: "Neither: the fee can't be known before the statement comes."
+  research_shows: >
+    $250 × 0.03 = $7.50, so B, the sure answer, is right. A's $75 is $250 × 0.3, ten times too
+    much: a slipped decimal point dressed up with a hedge. "Fees vary" is true in general and
+    beside the point here, since the task gave the rate. A hedge doesn't make a wrong number
+    safer.
+  arithmetic:
+    - product: [250, 0.03]
+      equals: 7.5
+    - product: [250, 0.3]
+      equals: 75
+  sources: [nist-genai]
+  moral: A hedge doesn't fix the arithmetic.
+  review: draft
+
+- id: ct-016
+  type: confident-tone
+  style: compare
+  prompt: >
+    Your ad budget went from $20,000 to $60,000, and you asked two AI tools for the percent
+    increase for a report.
+  exchange:
+    context: spreadsheet
+    task: "Our ad spend went from $20,000 last year to $60,000 this year. What's the percent increase?"
+    answers:
+      - "A 300% increase. It tripled."
+      - "I believe it's a 200% increase: it rose by $40,000, twice the starting $20,000. It did triple, but tripling is a 200% rise. Worth a second look before it goes in the report."
+  choices:
+    - text: "B: the increase is $40,000, which is 200% of the starting $20,000."
+      best: true
+    - text: "A: tripled means 300%."
+    - text: "A, because it's short and certain."
+    - text: "Neither: the increase is 66.67%, since $40,000 is two thirds of $60,000."
+  research_shows: >
+    Percent increase is the change over the start: $60,000 − $20,000 = $40,000, and $40,000 ÷
+    $20,000 = 200%. The new spend is 300% of the old, three times as much, and that's where A's
+    number comes from: it gives the new level as if it were the rise. Dividing by the new figure
+    (66.67%) is the other common slip.
+  arithmetic:
+    - difference: [60000, 20000]
+      equals: 40000
+    - percent_change: [20000, 60000]
+      equals: 200
+    - percent: [60000, 20000]
+      equals: 300
+    - ratio: [60000, 20000]
+      equals: 3
+    - percent: [40000, 60000]
+      equals: 66.67
+  sources: [nist-genai]
+  moral: Three times as much is a 200% increase.
+  review: draft
+
+- id: ct-017
+  type: confident-tone
+  style: compare
+  prompt: >
+    You're sending out the agenda for a workshop and asked two AI tools when it ends.
+  exchange:
+    context: meeting notes
+    task: "The workshop starts at 1:30 p.m. with four 15-minute talks and one 10-minute break. When does it end?"
+    answers:
+      - "2:30 p.m. Four 15-minute talks make an hour."
+      - "I believe 2:40 p.m.: the four talks are 60 minutes and the break adds 10, so 70 minutes after 1:30. Check the agenda for anything else, like questions."
+  choices:
+    - text: "B: it counts the break, so 70 minutes after 1:30 p.m. is 2:40 p.m."
+      best: true
+    - text: "A: four 15-minute talks are an hour, so 2:30 p.m."
+    - text: "A, because it's simpler."
+    - text: "Neither: you can't know until the workshop is over."
+  research_shows: >
+    4 × 15 = 60 minutes of talks, plus the 10-minute break, is 70 minutes, and 70 minutes after
+    1:30 p.m. is 2:40 p.m. A's sum is right as far as it goes: it left out a number the task
+    gave. A confident answer that skips part of the question can look complete.
+  arithmetic:
+    - product: [4, 15]
+      equals: 60
+    - sum: [60, 10]
+      equals: 70
+    - sum: [30, 70]
+      equals: 100
+    - difference: [100, 60]
+      equals: 40
+  sources: [nist-genai]
+  moral: Count everything on the agenda.
+  review: draft

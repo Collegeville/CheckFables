@@ -327,3 +327,165 @@
   moral: Check that the source is the current one.
   review: reviewed
   reviewed_by: MAH
+
+# Batch 3 (2026-12-11): drafts for Mike's review.
+
+- id: so-013
+  type: source
+  style: spot-the-flaw
+  prompt: >
+    An AI gave you a reference with a link for a handout on welcoming new hires. You clicked the
+    link, and it opened an article on a different topic, by different authors.
+  exchange:
+    context: email
+    task: "Give me a source on how long new hires take to feel at home on a team."
+    answer: "See Ferrante-Mosley, L. (2020). Settling in: newcomer adjustment at work. Journal of Workplace Onboarding, 9(1), 33–48. https://doi.example.org/10.5555/jwo.2020.0901"
+  choices:
+    - text: "The link and the reference don't match, so neither confirms the other: search for the title itself before you cite it."
+      best: true
+    - text: "Cite the article the link opened instead, since it's real."
+    - text: "The link is just out of date; the reference itself is fine."
+    - text: "Nothing; links often change, and the details are complete."
+  research_shows: >
+    A link is part of the claim. When it opens something else, you've learned the reference was
+    not checked against a real page, and the article it describes may not exist. Swapping in the
+    article the link opened doesn't help: it's about something else. NIST's advice for AI output
+    is to review and verify sources and citations; here that means finding the titled article
+    in a library database, or dropping it.
+  invented: [Ferrante-Mosley, Journal of Workplace Onboarding]
+  sources: [nist-genai, duke-citations]
+  moral: A link that goes elsewhere is a reference that hasn't been checked.
+  review: draft
+
+- id: so-014
+  type: source
+  style: check-first
+  prompt: >
+    You're writing a proposal to switch the office coffee supplier, and an AI gave you a line to
+    back it up.
+  exchange:
+    context: presentation
+    task: "Give me a line, with a source, on why Ravelsby Roasters is better than our current coffee."
+    answer: "Experts agree that Ravelsby Roasters makes the best coffee for offices."
+  choices:
+    - text: "Which experts: the line names no person, report or tasting, so ask for one and find it, or leave the claim out."
+      best: true
+    - text: "Whether Ravelsby Roasters' own website says the same."
+    - text: "Whether the line sounds persuasive enough for the proposal."
+    - text: "Nothing; \"experts agree\" means it's well established."
+  research_shows: >
+    The task asked for a source and the answer gave none: "experts agree" names nobody you could
+    look up. SIFT's moves start with investigating the source, and here there is no source to
+    investigate. The seller's website isn't independent. Ask for a named source and find it
+    yourself, or make the case with your own taste test.
+  invented: [Ravelsby Roasters]
+  sources: [caulfield-sift, mit-sloan-wrong]
+  moral: "\"Experts agree\" is not a source."
+  review: draft
+
+- id: so-015
+  type: source
+  style: spot-the-flaw
+  prompt: >
+    An AI quoted your company handbook in a note to a new colleague. You opened the Pellworth
+    Logistics Staff Handbook to section 4.2, which reads: "Staff should take their lunch break
+    between 11 a.m. and 2 p.m."
+  exchange:
+    context: email
+    task: "Write a short note to our new colleague about lunch breaks, quoting the handbook."
+    answer: "Welcome! The Pellworth Logistics Staff Handbook, section 4.2, says: \"Staff must take their lunch break between 11 a.m. and 2 p.m.\""
+  choices:
+    - text: "The quote changes \"should\" to \"must\", turning a suggestion into a rule; use the handbook's own words."
+      best: true
+    - text: "The section number is wrong."
+    - text: "The times are wrong; the handbook says noon to 2 p.m."
+    - text: "Nothing; \"should\" and \"must\" mean the same thing."
+  research_shows: >
+    The section and times are right, and one word isn't. "Should" is advice; "must" is a rule a
+    new colleague might worry about breaking. The University of Chicago's law library warns that
+    AI can produce quotations that don't exist as given, and SIFT's last move is to trace a
+    quote back to its original. Inside quotation marks, every word has to match.
+  invented: [Pellworth Logistics]
+  sources: [uchicago-ai, caulfield-sift]
+  moral: Inside quotation marks, every word must match.
+  review: draft
+
+- id: so-016
+  type: source
+  style: spot-the-flaw
+  prompt: >
+    An AI gave you a reference for a slide on meeting length. You searched the library database:
+    the article is there, with the same authors, year, journal and pages, and its abstract
+    reports what the AI said.
+  exchange:
+    context: presentation
+    task: "Find one article on whether shorter meetings help teams follow through, with the full reference."
+    answer: "Quennell, A. and Adebayo-Lund, R. (2022). Shorter meetings and follow-through on action items. Review of Office Practice, 14(2), 88–101. Teams that held 30-minute meetings completed more of their action items than teams that met for an hour."
+  choices:
+    - text: "Nothing; you found the article yourself and it says what the answer claims, so you can cite it."
+      best: true
+    - text: "It must be made up, since an AI found it."
+    - text: "Ask the AI whether it's sure before you use it."
+    - text: "Cite it only if a second AI tool finds it too."
+  research_shows: >
+    You did the check that matters: you found the article outside the AI's answer, and the
+    details and the finding match. Duke's librarians advise exactly that, searching the library
+    or a search engine. AI citations aren't always invented; the point of checking is to find out
+    which ones are real, and this one is.
+  invented: [Quennell, Adebayo-Lund, Review of Office Practice]
+  sources: [duke-citations, nist-genai]
+  moral: Once you've found it yourself, a source is a source.
+  review: draft
+
+- id: so-017
+  type: source
+  style: check-first
+  prompt: >
+    You're asking your manager for a later start time, and an AI gave you a newspaper piece to
+    point to.
+  exchange:
+    context: email
+    task: "Find evidence that later start times make office workers happier."
+    answer: "The Granford Ledger reported in 2023 that later start times make office workers happier and more productive."
+  choices:
+    - text: "Find the piece and see what kind it is: an opinion column is one writer's view, and a news story points to a study you'd then look up."
+      best: true
+    - text: "Check how many readers the Granford Ledger has."
+    - text: "Check that 2023 is recent enough."
+    - text: "Nothing; a newspaper is a reliable source."
+  research_shows: >
+    "Reported" makes any newspaper piece sound like evidence. SIFT's second move is to
+    investigate the source: is this a news story about research, or an opinion column? If it's a
+    column, it's an argument, not a finding. If it's a news story, the evidence is the study it
+    describes, and that's the one to trace and cite.
+  invented: [Granford Ledger]
+  sources: [caulfield-sift]
+  moral: Know what kind of piece you're citing.
+  review: draft
+
+- id: so-018
+  type: source
+  style: spot-the-flaw
+  prompt: >
+    An AI cited a study for your memo on open-plan offices. You looked it up on the journal's
+    site: its title now begins with "Retracted", and a retraction notice is linked.
+  exchange:
+    context: email
+    task: "Find a study on open-plan offices and sick days for my memo."
+    answer: "Halloway-Brisk and Orvane (2019), in the Journal of Office Environments, found that open-plan offices cut sick days by 20%."
+  choices:
+    - text: "The study has been retracted, so it can't back the memo as given: read the notice, and find other evidence or say plainly that it was retracted."
+      best: true
+    - text: "Nothing; it was published in a journal, so it's fine to cite."
+    - text: "Nothing; the AI found a real article, which is all that matters."
+    - text: "Retracted only means it's old; cite the newer edition."
+  research_shows: >
+    Finding the article is the first check; reading its status is the second. Journals retract
+    papers for reasons such as problems with the data or authorship, and mark them with a
+    notice. HKUST Library warns that citing a retracted work without knowing can cast doubt on
+    your own work; if you discuss it, say it was retracted and why. The answer passed it on as a
+    finding.
+  invented: [Halloway-Brisk, Orvane, Journal of Office Environments]
+  sources: [hkust-retractions, nist-genai]
+  moral: A real article can still be withdrawn.
+  review: draft
