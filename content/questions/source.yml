@@ -495,3 +495,167 @@
   moral: A real article can still be withdrawn.
   review: reviewed
   reviewed_by: MAH
+
+# Batch 4 (2026-12-11): drafts for Mike's review. Each question cites a page that names the
+# check it teaches (NIH on preprints, NCCIH's health-news checklist, MedlinePlus's checklist).
+
+- id: so-019
+  type: source
+  style: spot-the-flaw
+  prompt: >
+    An AI cited a study for your memo on desk lighting. You looked it up and found it on the
+    Lanthorn Preprint Server, with a note that it has not been peer reviewed.
+  exchange:
+    context: email
+    task: "Find a published study on whether brighter desk lamps reduce afternoon tiredness."
+    answer: "A published study by Ilvesander and Kossuth-Rae (2025) found that brighter desk lamps cut afternoon tiredness by a quarter."
+  choices:
+    - text: "It's a preprint, not yet peer reviewed, so \"published study\" overstates it, and its results may still change."
+      best: true
+    - text: "A preprint is the same as a journal article, so nothing is wrong."
+    - text: "It must be made up, since it isn't in a journal."
+    - text: "Nothing; it's online, so it's published."
+  research_shows: >
+    The study exists, and it isn't what the answer calls it. NIH describes preprints as
+    "complete and public drafts of scientific documents, not yet certified by peer review", and
+    warns that "any aspect of the research, including the results and conclusions, may change
+    as a result of peer review." A draft isn't made up, and it isn't a published finding either.
+    If the memo uses it, it should say what it is.
+  invented: [Lanthorn Preprint Server, Ilvesander, Kossuth-Rae]
+  sources: [nih-preprints, nist-genai]
+  moral: A draft isn't a published finding.
+  review: draft
+
+- id: so-020
+  type: source
+  style: spot-the-flaw
+  prompt: >
+    An AI gave you a fact for the office wellness newsletter. You found the study it cited: it
+    tested whether mice exposed to peppermint scent got through a maze faster.
+  exchange:
+    context: email
+    task: "Give me one fact, with a source, about peppermint scent and focus at work."
+    answer: "Peppermint scent sharpens focus at work: Brindlecombe and Oyelaran-Petch (2022), in the Journal of Scent and Cognition, found it improves performance on mental tasks."
+  choices:
+    - text: "The study was in mice, and the answer applies it to people at work; an animal finding isn't a finding about people."
+      best: true
+    - text: "The journal's name is too long to be real."
+    - text: "Studies in mice are always wrong."
+    - text: "Nothing; the study exists and found an effect."
+  research_shows: >
+    The study is real, and it doesn't show what the answer says. The first question on NCCIH's
+    checklist for health news is whether it was tested on people: "Findings from animal or
+    laboratory research may not be immediately meaningful to your health until rigorous clinical
+    research is conducted examining the result further." Mice in a maze are not staff at desks.
+    That doesn't make the study wrong; it makes it the wrong evidence for this claim.
+  invented: [Brindlecombe, Oyelaran-Petch, Journal of Scent and Cognition]
+  sources: [nccih-news-checklist, caulfield-sift]
+  moral: Ask who, or what, was studied.
+  review: draft
+
+- id: so-021
+  type: source
+  style: check-first
+  prompt: >
+    You're proposing that the break room stock chamomile tea, and an AI gave you a line of
+    evidence.
+  exchange:
+    context: presentation
+    task: "Give me evidence that chamomile tea helps afternoon focus."
+    answer: "It's proven: a study at the Fenwarde Clinic found that chamomile tea improved afternoon focus."
+  choices:
+    - text: "Find the study and see how many people it tested, and whether any other study found the same: one study rarely proves anything."
+      best: true
+    - text: "Whether chamomile tea costs less than coffee."
+    - text: "Whether the clinic's name sounds medical."
+    - text: "Nothing; \"proven\" means it's settled."
+  research_shows: >
+    "Proven" is a big word for one study. NCCIH's checklist for health news asks, "Were enough
+    people studied? When the number of people in a study is small, the results aren't as
+    strong," and "Is this the first time a study has been reported with these results? One
+    study rarely proves anything." Find the study first; then you'll know whether to say
+    "proven", "one small study found", or nothing.
+  invented: [Fenwarde Clinic]
+  sources: [nccih-news-checklist]
+  moral: One study is a start, not a proof.
+  review: draft
+
+- id: so-022
+  type: source
+  style: spot-the-flaw
+  prompt: >
+    You're thinking of buying a scented diffuser blend for the office and asked an AI whether
+    there's evidence it reduces stress.
+  exchange:
+    context: shopping
+    task: "Is there good evidence that the Thistlebrook Calm diffuser blend reduces stress?"
+    answer: "The only study I found was paid for by Thistlebrook, which sells the blend, and it tested 18 people for one week. That's a reason for caution, not proof. I'd look for an independent study before deciding."
+  choices:
+    - text: "Nothing; it names who paid for the study and how small it was, both good reasons for caution."
+      best: true
+    - text: "It should have said the study proves the blend works."
+    - text: "It's wrong to mention who paid; that doesn't affect a study."
+    - text: "It should have refused to answer."
+  research_shows: >
+    This answer holds up. NCCIH's checklist for health news asks, "Was the study funded by a
+    group that could profit financially from the study findings? If so, you should be wary of
+    the results," and notes that when few people are studied, "the results aren't as strong."
+    The answer raises both, and says what would settle it. Good answers tell you how much to
+    trust their own sources.
+  invented: [Thistlebrook]
+  sources: [nccih-news-checklist]
+  moral: An answer that weighs its own source is worth trusting more.
+  review: draft
+
+- id: so-023
+  type: source
+  style: spot-the-flaw
+  prompt: >
+    An AI gave you a study for a talk on stretching breaks. You found it: 40 college rowers did
+    a stretching routine after practice for eight weeks.
+  exchange:
+    context: presentation
+    task: "Find a study showing that stretching breaks reduce back pain for office workers."
+    answer: "Quillfeather and Danso-Rourke (2021), in the Bulletin of Sport Recovery, found that a daily stretching routine reduces back pain, so it will help office workers too."
+  choices:
+    - text: "The people studied were young athletes, not office workers, so the study doesn't show the result carries over to your audience."
+      best: true
+    - text: "40 people is too many for a study."
+    - text: "The study should have lasted eight months."
+    - text: "Nothing; a stretching study applies to everyone."
+  research_shows: >
+    The study is real, and the people in it aren't the people in your talk. NCCIH's checklist
+    for health news asks, "Were the study participants similar to you in ways that may matter,
+    such as age, race, or sex?" College rowers stretching after practice differ from office
+    workers in age and in what they do all day. "So it will help office workers too" is the
+    answer's guess, not the study's finding.
+  invented: [Quillfeather, Danso-Rourke, Bulletin of Sport Recovery]
+  sources: [nccih-news-checklist, caulfield-sift]
+  moral: Check that the people studied are like the people you mean.
+  review: draft
+
+- id: so-024
+  type: source
+  style: check-first
+  prompt: >
+    An AI gave you a fact for the team newsletter, citing a health website you hadn't heard of.
+  exchange:
+    context: email
+    task: "Give me one fact, with a source, about whether blue-light glasses reduce eye strain."
+    answer: "According to the Brightlane Wellness Hub, blue-light glasses cut screen eye strain by half."
+  choices:
+    - text: "Who runs the site and who pays for it: its About page, whether it sells glasses or runs ads, and whether experts review what it posts."
+      best: true
+    - text: "Whether the website looks professional."
+    - text: "Whether \"by half\" sounds believable."
+    - text: "Nothing; a health website is a source."
+  research_shows: >
+    MedlinePlus's checklist for health information online starts with the provider: "Who is in
+    charge of the Web site? Why are they providing the site?" Then the money: "Where does the
+    money to support the site come from?" And quality: "Do experts review the information that
+    goes on the site?" and "Is it up-to-date?" A polished look answers none of these
+    questions; the site's About page and its ads often answer several.
+  invented: [Brightlane Wellness Hub]
+  sources: [medlineplus-checklist, caulfield-sift]
+  moral: Before you trust a site, find out who runs it.
+  review: draft

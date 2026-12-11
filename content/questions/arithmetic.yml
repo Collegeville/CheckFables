@@ -635,3 +635,248 @@
   moral: A check can confirm the answer, too.
   review: reviewed
   reviewed_by: MAH
+
+# Batch 4 (2026-12-11): drafts for Mike's review.
+
+- id: ar-019
+  type: arithmetic
+  style: spot-the-flaw
+  prompt: >
+    You're ordering carpet for the small meeting room. It's sold by the square yard, and you
+    asked an AI to convert the room's size.
+  exchange:
+    context: shopping
+    task: "The room is 12 feet by 15 feet. Carpet is sold by the square yard. How many square yards do I need?"
+    answer: "12 × 15 is 180 square feet. A yard is 3 feet, so that's 60 square yards."
+  choices:
+    - text: "A square yard is 3 feet by 3 feet, which is 9 square feet, so 180 square feet is 20 square yards, not 60."
+      best: true
+    - text: "The area is wrong: 12 feet by 15 feet is 27 square feet."
+    - text: "It should multiply: 180 × 3 is 540 square yards."
+    - text: "Nothing; 60 square yards is right."
+  research_shows: >
+    The area is right: 12 × 15 = 180 square feet. The slip is in the conversion. A yard is 3
+    feet, but a square yard is 3 feet by 3 feet, 3 × 3 = 9 square feet. NIST lists a square yard
+    as 0.8361274 square meter and a square foot as 0.09290304, which comes to the same 9. So
+    180 ÷ 9 = 20 square yards. Dividing by 3 converts a length, not an area, and would order 3
+    times the carpet you need.
+  arithmetic:
+    - product: [12, 15]
+      equals: 180
+    - product: [3, 3]
+      equals: 9
+    - ratio: [0.8361274, 0.09290304]
+      equals: 9
+    - ratio: [180, 9]
+      equals: 20
+    - ratio: [180, 9]
+      not: 60
+    - ratio: [180, 3]
+      equals: 60
+    - ratio: [60, 20]
+      equals: 3
+    - product: [180, 3]
+      equals: 540
+  sources: [nist-sp811, nist-genai]
+  moral: Square units convert by the square.
+  review: draft
+
+- id: ar-020
+  type: arithmetic
+  style: spot-the-flaw
+  prompt: >
+    You sell handmade mugs at a craft fair to raise money for the office charity drive, and you
+    asked an AI for your profit margin.
+  exchange:
+    context: spreadsheet
+    task: "I buy each mug for $40 and sell it for $50. What's my profit margin, as a percent of the selling price?"
+    answer: "You make $10 on each mug, and $10 on $40 is a 25% profit margin."
+  choices:
+    - text: "It divided by the cost, not by the selling price the task asked for: $10 of $50 is 20%."
+      best: true
+    - text: "The profit is $90, the cost plus the price."
+    - text: "The margin is 80%, since $40 is 80% of $50."
+    - text: "Nothing; 25% is the margin."
+  research_shows: >
+    The profit is right: $50 − $40 = $10. The task asked for it as a percent of the selling
+    price, so $10 ÷ $50 = 20%. The answer divided by what you paid instead, $10 ÷ $40 = 25%,
+    which answers a different question. The two figures are easy to swap, and the task said
+    which one it wanted.
+  arithmetic:
+    - difference: [50, 40]
+      equals: 10
+    - percent: [10, 50]
+      equals: 20
+    - percent: [10, 50]
+      not: 25
+    - percent: [10, 40]
+      equals: 25
+    - percent: [40, 50]
+      equals: 80
+    - sum: [40, 50]
+      equals: 90
+  sources: [nist-genai]
+  moral: A percent is only as right as what you divide by.
+  review: draft
+
+- id: ar-021
+  type: arithmetic
+  style: spot-the-flaw
+  prompt: >
+    Your company's two offices took the same staff survey, and you asked an AI for the overall
+    average score.
+  exchange:
+    context: spreadsheet
+    task: "Our north office has 10 staff, and they averaged 8 out of 10 on the survey. Our south office has 30 staff, and they averaged 6. What's the average across all 40 staff?"
+    answer: "The overall average is 7, halfway between the two offices' 8 and 6."
+  choices:
+    - text: "It treats the offices as the same size: the 30 south-office scores count three times as much, so the average is 6.5."
+      best: true
+    - text: "The average is 14, the two scores added."
+    - text: "The average is 8, the higher office's score."
+    - text: "Nothing; 7 is the average."
+  research_shows: >
+    Halfway between 8 and 6 is 7, but that weighs a 10-person office the same as a 30-person
+    one. Add up the scores instead: 10 × 8 = 80 and 30 × 6 = 180, so 260 points across 40 staff,
+    and 260 ÷ 40 = 6.5. When groups differ in size, an average of averages comes out wrong.
+  arithmetic:
+    - product: [10, 8]
+      equals: 80
+    - product: [30, 6]
+      equals: 180
+    - sum: [80, 180]
+      equals: 260
+    - sum: [10, 30]
+      equals: 40
+    - ratio: [260, 40]
+      equals: 6.5
+    - ratio: [260, 40]
+      not: 7
+    - mean: [8, 6]
+      equals: 7
+    - sum: [8, 6]
+      equals: 14
+  sources: [nist-genai]
+  moral: Weigh each group by its size.
+  review: draft
+
+- id: ar-022
+  type: arithmetic
+  style: spot-the-flaw
+  prompt: >
+    You need 3 notebooks for a training day, and two stores have different deals. You asked an
+    AI which is cheaper.
+  exchange:
+    context: shopping
+    task: "Notebooks are $12 each at both stores. Store A has buy 2, get 1 free. Store B has 30% off each notebook. I need 3. Which is cheaper?"
+    answer: "Store A. You pay for 2 of the 3, so $24, against $25.20 at Store B, where each notebook is $8.40. Buy 2, get 1 free works out to about 33% off when you need all three, which beats 30%."
+  choices:
+    - text: "Nothing; its sums check out: $24 at Store A and $25.20 at Store B."
+      best: true
+    - text: "Store B is cheaper, because 30% off always beats a free item."
+    - text: "Store A charges $36, since nothing is really free."
+    - text: "The two deals can't be compared."
+  research_shows: >
+    The answer holds up. At Store A, 3 notebooks cost 2 × $12 = $24. At Store B each costs
+    $12 × 0.7 = $8.40, and 3 cost $25.20. Paying for 2 of 3 is a third off, about 33%. Its
+    "when you need all three" matters too: if you needed only 2, Store B would be cheaper, at
+    $16.80. Checking sometimes ends with "it's right."
+  arithmetic:
+    - product: [12, 2]
+      equals: 24
+    - product: [12, 0.7]
+      equals: 8.4
+    - product: [8.4, 3]
+      equals: 25.2
+    - percent: [1, 3]
+      equals: 33
+      round: 0
+    - percent: [1, 3]
+      not: 30
+      round: 0
+    - product: [8.4, 2]
+      equals: 16.8
+    - product: [12, 3]
+      equals: 36
+  sources: [nist-genai]
+  moral: A check can confirm the answer, too.
+  review: draft
+
+- id: ar-023
+  type: arithmetic
+  style: spot-the-flaw
+  prompt: >
+    You're packing for a work trip, and the forecast says it will be 10°C warmer there than at
+    home. You asked an AI what that means in Fahrenheit.
+  exchange:
+    context: travel
+    task: "The forecast says my destination will be 10°C warmer than home. How many degrees Fahrenheit warmer is that?"
+    answer: "10°C is 50°F, so it will be 50 degrees Fahrenheit warmer."
+  choices:
+    - text: "It converted a temperature, not a difference: a change of 10 Celsius degrees is 18 Fahrenheit degrees."
+      best: true
+    - text: "It's 10 degrees Fahrenheit warmer; the two scales move together."
+    - text: "It's 82 degrees Fahrenheit warmer: 50 plus 32."
+    - text: "Nothing; 10°C is 50°F."
+  research_shows: >
+    A reading of 10°C is indeed 50°F (10 × 1.8 = 18, plus 32). But a change works differently:
+    each Celsius degree is 1.8 Fahrenheit degrees, and the 32 drops out, so 10 degrees warmer
+    in Celsius is 18 degrees warmer in Fahrenheit. NIST's conversion table lists a temperature
+    and a temperature interval separately for just this reason. Try two readings: 15°C is 59°F
+    and 25°C is 77°F, 18 degrees apart.
+  arithmetic:
+    - product: [10, 1.8]
+      equals: 18
+    - sum: [18, 32]
+      equals: 50
+    - product: [10, 1.8]
+      not: 50
+    - product: [15, 1.8]
+      equals: 27
+    - sum: [27, 32]
+      equals: 59
+    - product: [25, 1.8]
+      equals: 45
+    - sum: [45, 32]
+      equals: 77
+    - difference: [77, 59]
+      equals: 18
+    - sum: [50, 32]
+      equals: 82
+  sources: [nist-sp811, nist-genai]
+  moral: A temperature and a change in temperature convert differently.
+  review: draft
+
+- id: ar-024
+  type: arithmetic
+  style: check-first
+  prompt: >
+    Your team's design software costs $35 a month, or $480 for a year paid up front. You asked
+    an AI which plan saves money.
+  exchange:
+    context: spreadsheet
+    task: "The software is $35 a month, or $480 a year paid up front. Which is cheaper, and by how much?"
+    answer: "Paying monthly comes to $520 a year, so the $480 yearly plan saves you $40."
+  choices:
+    - text: "Multiply the monthly price by 12 yourself: $420 a year, so paying monthly is $60 cheaper."
+      best: true
+    - text: "Ask the AI to double-check its yearly total."
+    - text: "Check whether $480 is a typical price for design software."
+    - text: "Nothing; paying up front always saves money."
+  research_shows: >
+    12 × $35 = $420, not $520, so the monthly plan costs $480 − $420 = $60 less over a year. One
+    wrong product turned a $60 saving into a $40 loss. The check is one multiplication, and it
+    beats asking the same tool again, which isn't an independent check. MIT Sloan's advice for
+    AI output is to always double check it.
+  arithmetic:
+    - product: [35, 12]
+      equals: 420
+    - product: [35, 12]
+      not: 520
+    - difference: [480, 420]
+      equals: 60
+    - difference: [520, 480]
+      equals: 40
+  sources: [nist-genai, mit-sloan-wrong]
+  moral: A yearly deal is worth one multiplication.
+  review: draft

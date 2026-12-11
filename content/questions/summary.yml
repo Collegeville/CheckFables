@@ -515,3 +515,162 @@
   moral: Money in isn't money given.
   review: reviewed
   reviewed_by: MAH
+
+# Batch 4 (2026-12-11): drafts for Mike's review.
+
+- id: su-019
+  type: summary
+  style: spot-the-flaw
+  prompt: >
+    You're going to a conference and asked an AI to summarize the travel policy's booking steps.
+  exchange:
+    context: travel
+    task: "Summarize the booking steps in one line."
+    given: "Submit a travel request and wait for your manager's approval. Once it is approved, book flights through the travel desk. Bookings made before approval will not be reimbursed."
+    answer: "Book your flights through the travel desk, then submit a travel request for approval."
+  choices:
+    - text: "It reverses the order: approval comes first, and flights booked before it won't be paid back."
+      best: true
+    - text: "It should say to book flights yourself, not through the travel desk."
+    - text: "It leaves out the manager's name."
+    - text: "Nothing; both steps are there."
+  research_shows: >
+    Both steps are in the summary, in the wrong order, and the order is the rule: request,
+    approval, then booking. The policy adds that bookings made before approval will not be
+    reimbursed, so following the summary could leave you paying for the flight. When a source
+    gives steps, check the sequence as well as the steps.
+  sources: [caulfield-sift, nist-genai]
+  moral: Steps in the wrong order are the wrong steps.
+  review: draft
+
+- id: su-020
+  type: summary
+  style: spot-the-flaw
+  prompt: >
+    You asked an AI to turn a schedule change into one line for the team calendar.
+  exchange:
+    context: meeting notes
+    task: "Summarize the change to our stand-up in one line."
+    given: "Starting March 4, the team stand-up moves from every Monday to every other Tuesday, at 9:30 a.m."
+    answer: "From March 4, stand-up is every Tuesday at 9:30 a.m."
+  choices:
+    - text: "It drops \"other\": the stand-up is every other Tuesday, half as often as the summary says."
+      best: true
+    - text: "The time is wrong; the notes say 9 a.m."
+    - text: "It should say Monday, not Tuesday."
+    - text: "Nothing; the summary is accurate."
+  research_shows: >
+    The date, the day and the time are right. One word is missing, and it halves the meetings:
+    "every other Tuesday" became "every Tuesday". Anyone using the summary would turn up on
+    Tuesdays with no meeting. Small words carry the meaning in schedules; read the summary
+    against the original before it goes on the calendar.
+  sources: [caulfield-sift, nist-genai]
+  moral: "\"Every other\" is not \"every\"."
+  review: draft
+
+- id: su-021
+  type: summary
+  style: spot-the-flaw
+  prompt: >
+    You asked an AI to summarize a round of customer calls for your manager.
+  exchange:
+    context: email
+    task: "Summarize the call results in one sentence for my manager."
+    given: "We phoned 20 customers who had placed an order in the last week. 15 of them said they were satisfied with delivery."
+    answer: "75% of our customers are satisfied with delivery."
+  choices:
+    - text: "It turns 20 phone calls into all customers: 15 of the 20 people called, all with orders in the last week, said they were satisfied."
+      best: true
+    - text: "The percent is wrong: 15 of 20 is 15%."
+    - text: "It should round 75% up to 80%."
+    - text: "Nothing; the summary is accurate."
+  research_shows: >
+    The arithmetic is right: 15 of 20 is 75%. The claim isn't: the source is about 20 people
+    who ordered last week, and the summary makes it about "our customers". Twenty calls is a
+    small window on everyone, and the source doesn't say how they were chosen. Keep the count
+    in the summary ("15 of 20 customers we called") so the reader can see how much it rests on.
+  arithmetic:
+    - percent: [15, 20]
+      equals: 75
+  sources: [caulfield-sift, nist-genai]
+  moral: Say how many were asked, not just the percent.
+  review: draft
+
+- id: su-022
+  type: summary
+  style: spot-the-flaw
+  prompt: >
+    You asked an AI to summarize a vendor's update about the new office chairs.
+  exchange:
+    context: email
+    task: "Summarize the vendor's update in one line."
+    given: "The vendor confirmed it cannot deliver the new chairs before June 10. It will send a delivery date by May 30."
+    answer: "The vendor confirmed it will deliver the new chairs by June 10."
+  choices:
+    - text: "It flips the meaning: the vendor said it cannot deliver before June 10, and there's no delivery date yet."
+      best: true
+    - text: "The date is wrong; the update says June 30."
+    - text: "It should say the chairs are cancelled."
+    - text: "Nothing; the summary is accurate."
+  research_shows: >
+    "Cannot deliver before June 10" means June 10 at the earliest; "will deliver by June 10"
+    means June 10 at the latest. The dates match and the meaning is reversed, and the summary
+    also drops that a delivery date will only come by May 30. A dropped "not" is easy to miss
+    because every number still matches the source.
+  sources: [caulfield-sift, nist-genai]
+  moral: Check that the summary kept the "not".
+  review: draft
+
+- id: su-023
+  type: summary
+  style: spot-the-flaw
+  prompt: >
+    You asked an AI to turn a parking notice into one line for the team chat.
+  exchange:
+    context: email
+    task: "Summarize this notice in one line for the team."
+    given: "Level 2 of the parking garage is closed Monday through Wednesday for painting. Park on Level 3 on those days. Level 1 visitor spaces stay open."
+    answer: "Level 2 is closed Monday to Wednesday for painting; park on Level 3, and Level 1 visitor spaces stay open."
+  choices:
+    - text: "Nothing; it keeps the closed level, the days, where to park and the visitor spaces."
+      best: true
+    - text: "It should say Level 3 is closed."
+    - text: "It drops the reason for the closing."
+    - text: "It's too long to be a summary."
+  research_shows: >
+    Read against the notice, every part is there: Level 2 closed Monday through Wednesday,
+    the reason, Level 3 for parking, and Level 1 visitor spaces open. Checking a summary means
+    reading it against the original, and sometimes the two agree.
+  sources: [caulfield-sift, mit-sloan-wrong]
+  moral: A careful check can end with "it's right."
+  review: draft
+
+- id: su-024
+  type: summary
+  style: check-first
+  prompt: >
+    You asked an AI to summarize a revenue table for your quarterly update.
+  exchange:
+    context: spreadsheet
+    task: "Summarize the change in revenue in one sentence."
+    given: "Quarterly revenue (in thousands of dollars): Q1 450, Q2 520."
+    answer: "Revenue rose from $450 in Q1 to $520 in Q2."
+  choices:
+    - text: "What unit the figures are in: the table is in thousands of dollars, so revenue rose from $450,000 to $520,000."
+      best: true
+    - text: "Whether Q2 comes after Q1."
+    - text: "Whether revenue should be summarized at all."
+    - text: "Nothing; both numbers are in the table."
+  research_shows: >
+    Both numbers are copied correctly, and the unit is gone. The table's heading says the
+    figures are in thousands of dollars, so each is 1,000 times larger: $450,000 and $520,000.
+    A summary that reports $450 of revenue is off by a factor of a thousand. Check what each
+    number in a summary is counted in.
+  arithmetic:
+    - product: [450, 1000]
+      equals: 450000
+    - product: [520, 1000]
+      equals: 520000
+  sources: [caulfield-sift, nist-genai]
+  moral: Check the unit in the heading.
+  review: draft

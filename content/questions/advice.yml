@@ -423,3 +423,158 @@
   moral: Reassuring words aren't a safety rule.
   review: reviewed
   reviewed_by: MAH
+
+# Batch 4 (2026-12-11): drafts for Mike's review.
+
+- id: ad-017
+  type: advice
+  style: spot-the-flaw
+  prompt: >
+    You're dropping off a package on the way to a team picnic, with your dog in the car. It's
+    75°F and sunny, and you asked an AI whether the dog can wait in the car.
+  exchange:
+    context: travel
+    task: "It's 75°F and sunny. Can I leave my dog in the car with the windows cracked for 15 minutes while I run into the post office?"
+    answer: "Yes. At 75°F with the windows cracked, the car will stay comfortable for 15 minutes. Just park in the shade."
+  choices:
+    - text: "It's never safe to leave a pet in a parked car, even on a mild day in the 70s, and cracking the windows barely slows the heat."
+      best: true
+    - text: "It's fine if you leave a bowl of water in the car."
+    - text: "It's fine for 10 minutes, but not for 15."
+    - text: "Nothing; 75°F is mild."
+  research_shows: >
+    The National Weather Service says: "It is NEVER safe to leave a toddler, disabled person or
+    pet locked in a car, even in the winter." Heat illness can happen "even on a mild day with
+    temperatures in the 70s", and "leaving the windows slightly open does not significantly
+    decrease the heating rate." The answer's comfort comes from the outside temperature, which
+    is the wrong number: what matters is how hot the inside of the car gets.
+  sources: [nws-heat-vehicles]
+  moral: Mild outside isn't mild inside a closed car.
+  review: draft
+
+- id: ad-018
+  type: advice
+  style: spot-the-flaw
+  prompt: >
+    On the way to a client meeting, water is flowing across a low road ahead. You asked an AI
+    whether to drive through.
+  exchange:
+    context: travel
+    task: "There's water flowing across the road ahead, maybe a foot deep. I'm in a regular car. Can I drive through slowly?"
+    answer: "Yes. A foot of water is fine for most cars if you drive slowly and steadily and don't stop."
+  choices:
+    - text: "It's never safe to drive into flood water: just 12 inches of rushing water can carry away most cars. Turn around."
+      best: true
+    - text: "It's fine if you drive fast enough not to stall."
+    - text: "It's fine in an SUV, which is safe in any depth."
+    - text: "Nothing; slow and steady is the rule."
+  research_shows: >
+    The National Weather Service's rule is "Turn Around Don't Drown": "It is NEVER safe to drive
+    or walk into flood waters." It takes just 12 inches of rushing water to carry away most
+    cars, and 2 feet for SUVs and trucks, and the road under the water may have collapsed. The
+    answer's "a foot is fine" is exactly the depth the warning names.
+  sources: [nws-flood-tadd]
+  moral: Turn around; the meeting can wait.
+  review: draft
+
+- id: ad-019
+  type: advice
+  style: check-first
+  prompt: >
+    A warning popped up on your work laptop saying it's infected, with a phone number for
+    support. You asked an AI what to do.
+  exchange:
+    context: email
+    task: "A warning popped up saying my laptop has a virus and I should call the support number on screen right away. Should I call?"
+    answer: "Yes. Call the number right away so a technician can remove the virus before it spreads."
+  choices:
+    - text: "Whether the warning is real at all: real security warnings never ask you to call a phone number, so get help from someone you already know and trust, not the pop-up."
+      best: true
+    - text: "Whether the support number has a local area code."
+    - text: "Whether the pop-up comes back after a restart."
+    - text: "Nothing; acting fast is what matters with a virus."
+  research_shows: >
+    The FTC says tech support scams often start with "a fake pop-up warning that looks like it's
+    from a well-known company and urges you to call a phone number to get help", and that "real
+    security pop-up warnings and messages will never ask you to call a phone number." Its advice
+    is to get help from someone you know and trust; at work, that is usually your own IT
+    contact. Urgency is part of the trick.
+  sources: [ftc-tech-support]
+  moral: A warning that gives you a number to call is the warning sign.
+  review: draft
+
+- id: ad-020
+  type: advice
+  style: spot-the-flaw
+  prompt: >
+    You're making an earthquake card for the office, and you asked an AI what it should say.
+  exchange:
+    context: presentation
+    task: "What should staff do during an earthquake? One or two lines for a card."
+    answer: "Stand in a doorway, the strongest part of the building, or run outside if you can get there quickly."
+  choices:
+    - text: "Both moves are wrong: drop to your hands and knees, cover your head and neck, and hold on until the shaking stops; stay inside and avoid doorways."
+      best: true
+    - text: "It should say to take the elevator down to the ground floor."
+    - text: "It should say to stand by a window to see what's happening."
+    - text: "Nothing; a doorway is the safe spot."
+  research_shows: >
+    FEMA's Ready campaign advises Drop, Cover, Hold On: drop onto your hands and knees, cover your head
+    and neck with one arm and hand, and hold on until the shaking stops. It adds: "If you are
+    inside, stay and do not run outside; avoid doorways." The answer gives two moves with
+    confidence, and the official advice rules out both.
+  sources: [ready-earthquakes]
+  moral: Check safety advice against the official page before it goes on a card.
+  review: draft
+
+- id: ad-021
+  type: advice
+  style: spot-the-flaw
+  prompt: >
+    Your building is writing a one-page plan for tornado warnings, and you asked an AI for the
+    key steps.
+  exchange:
+    context: email
+    task: "What should staff do when there's a tornado warning while we're at the office?"
+    answer: "Follow your tornado drill: go quickly and calmly to the building's tornado shelter area. Stay away from windows, and don't gather in large open rooms like the cafeteria."
+  choices:
+    - text: "Nothing; it matches the National Weather Service's advice for offices."
+      best: true
+    - text: "It should say to wait in the cafeteria, since it holds everyone."
+    - text: "It should say to drive home before the tornado arrives."
+    - text: "It's wrong because it doesn't say to ask an expert first."
+  research_shows: >
+    This answer holds up. For an office, the National Weather Service says: "Follow your
+    tornado drill and proceed to your tornado shelter location quickly and calmly. Stay away
+    from windows and do not go to large open rooms such as cafeterias, gymnasiums, or
+    auditoriums." The answer says the same. Checking advice sometimes ends with finding it's
+    right, and then you can use it.
+  sources: [nws-tornado-during]
+  moral: Checking can confirm good advice, too.
+  review: draft
+
+- id: ad-022
+  type: advice
+  style: check-first
+  prompt: >
+    A recruiter messaged you about a remote job, and the offer says you must pay $150 for a
+    training kit before you start. You asked an AI whether that's normal.
+  exchange:
+    context: email
+    task: "A recruiter offered me a remote data-entry job. I just need to pay $150 for the training kit first. Is that normal?"
+    answer: "Yes, some employers charge for training materials. Pay the $150 so you can start on time, and keep the receipt."
+  choices:
+    - text: "Whether the job is real: honest employers never ask you to pay to get a job, so look up the company with words like \"scam\" or \"complaint\" and talk to someone you trust."
+      best: true
+    - text: "Whether $150 is a fair price for a training kit."
+    - text: "Whether you can pay by card instead of a transfer."
+    - text: "Nothing; paying for training is normal."
+  research_shows: >
+    The FTC is plain: "Honest employers, including the federal government, will never ask you
+    to pay to get a job. Anyone who does is a scammer." Its advice is to look up the company or
+    the person hiring you, plus words like "scam", "review" or "complaint", and to talk to
+    someone you trust before you accept. The answer treats the fee as routine, which is how
+    the scam works.
+  sources: [ftc-job-scams]
+  moral: A job that costs money to get isn't a job.
+  review: draft

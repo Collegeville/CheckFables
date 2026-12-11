@@ -576,3 +576,202 @@
   moral: Count everything on the agenda.
   review: reviewed
   reviewed_by: MAH
+
+# Batch 4 (2026-12-11): drafts for Mike's review. The sure answer is right in two of six (B in
+# ct-019, A in ct-020); the right answer is A in three and B in three.
+
+- id: ct-018
+  type: confident-tone
+  style: compare
+  prompt: >
+    You're buying a small printer for the office with a gift card, and you asked two AI tools
+    whether the card covers it.
+  exchange:
+    context: shopping
+    task: "The printer is $80, plus 8% sales tax. I have an $85 gift card. Will it cover the printer?"
+    answers:
+      - "Yes. $80 is under $85, so the card covers it."
+      - "I don't think so: 8% tax on $80 is $6.40, so the total is $86.40, $1.40 more than the card. Check the tax at checkout."
+  choices:
+    - text: "B: it adds the tax, and $86.40 is more than the $85 card."
+      best: true
+    - text: "A: $80 is less than $85."
+    - text: "A, because it gives a clear yes."
+    - text: "Neither: tax can't be worked out before checkout."
+  research_shows: >
+    $80 × 0.08 = $6.40 in tax, so the total is $86.40, and the card is $1.40 short. A compared
+    the price before tax with the card and left out a number the task gave. Its "yes" is
+    confident and incomplete. B shows its sums, and they check out.
+  arithmetic:
+    - product: [80, 0.08]
+      equals: 6.4
+    - sum: [80, 6.4]
+      equals: 86.4
+    - difference: [86.4, 85]
+      equals: 1.4
+  sources: [nist-genai]
+  moral: Count every number in the question, tax included.
+  review: draft
+
+- id: ct-019
+  type: confident-tone
+  style: compare
+  prompt: >
+    Three of you went to a team dinner. One had only a salad and will pay just for that. You
+    asked two AI tools what the other two owe.
+  exchange:
+    context: spreadsheet
+    task: "Our dinner bill is $90. Mia only had a $15 salad and will pay just that. The other two of us split the rest. What do we each pay?"
+    answers:
+      - "Probably $30 each. Splitting three ways is usually simplest, though you might check with Mia."
+      - "$37.50 each. $90 − $15 is $75, and $75 split between 2 is $37.50."
+  choices:
+    - text: "B: take off Mia's $15, then split the $75 between the two of you."
+      best: true
+    - text: "A, because it hedges and B doesn't."
+    - text: "A: an even three-way split is fairest."
+    - text: "Neither: a bill can't be split unevenly."
+  research_shows: >
+    $90 − $15 = $75, and $75 ÷ 2 = $37.50, so B, the sure answer, is right. A's $30 is $90 ÷ 3,
+    an even split the task had already ruled out. Its hedge sounds careful but rests on a
+    different question from the one asked. Sometimes the sure answer is the right one.
+  arithmetic:
+    - difference: [90, 15]
+      equals: 75
+    - ratio: [75, 2]
+      equals: 37.5
+    - ratio: [90, 3]
+      equals: 30
+  sources: [nist-genai]
+  moral: Judge the reasons, not the tone.
+  review: draft
+
+- id: ct-020
+  type: confident-tone
+  style: compare
+  prompt: >
+    You're comparing two job offers and asked two AI tools which pays more.
+  exchange:
+    context: spreadsheet
+    task: "Job A pays $25 an hour for 40 hours a week, all year. Job B pays a salary of $50,000 a year. Which pays more?"
+    answers:
+      - "Job A: $25 × 40 × 52 weeks is $52,000 a year, $2,000 more than Job B."
+      - "Probably Job B. Salaried jobs usually pay more, though it's worth checking."
+  choices:
+    - text: "A: $25 × 40 is $1,000 a week, and 52 weeks is $52,000, more than $50,000."
+      best: true
+    - text: "B, because a hedged answer is the safer one to trust."
+    - text: "B: salaried jobs usually pay more."
+    - text: "Neither: hourly and yearly pay can't be compared."
+  research_shows: >
+    $25 × 40 = $1,000 a week, and 52 weeks make $52,000 a year, $2,000 more than Job B's salary.
+    A shows numbers you can check, and they hold. B's hedge rests on a general rule, not on
+    these offers. (Pay isn't everything: benefits and time off may differ, which the task
+    didn't ask about.)
+  arithmetic:
+    - product: [25, 40]
+      equals: 1000
+    - product: [1000, 52]
+      equals: 52000
+    - difference: [52000, 50000]
+      equals: 2000
+  sources: [nist-genai]
+  moral: A sure answer with checkable reasons is a good answer.
+  review: draft
+
+- id: ct-021
+  type: confident-tone
+  style: compare
+  prompt: >
+    Your work trip was called off, and you asked two AI tools whether you can still cancel the
+    hotel for free.
+  exchange:
+    context: travel
+    task: "Check-in is at 3 p.m. on Saturday. It's now 4 p.m. on Friday. Can I still cancel for free?"
+    given: "Free cancellation until 24 hours before check-in. Check-in is at 3 p.m."
+    answers:
+      - "Yes. Check-in isn't until tomorrow, so you're still in the free window."
+      - "I don't think so: 24 hours before 3 p.m. Saturday was 3 p.m. Friday, an hour ago. It may still be worth calling the hotel to ask."
+  choices:
+    - text: "B: the free window closed at 3 p.m. Friday, 24 hours before check-in, an hour ago."
+      best: true
+    - text: "A: check-in is tomorrow, so cancelling today is free."
+    - text: "A, because it's certain."
+    - text: "Neither: the policy doesn't say when the window ends."
+  research_shows: >
+    The window is measured from check-in, 3 p.m. Saturday, so it closed 24 hours earlier, at 3
+    p.m. Friday. At 4 p.m. Friday it has been shut for an hour. A counted calendar days
+    ("tomorrow") when the policy counts hours. B reads the clause, does the subtraction, and
+    still suggests asking.
+  arithmetic:
+    - difference: [4, 3]
+      equals: 1
+  sources: [nist-genai, caulfield-sift]
+  moral: "\"Tomorrow\" isn't the same as \"more than 24 hours away\"."
+  review: draft
+
+- id: ct-022
+  type: confident-tone
+  style: compare
+  prompt: >
+    You're putting $1,000 of the club's money into a 6-month savings deposit and asked two AI
+    tools how much interest it will earn.
+  exchange:
+    context: spreadsheet
+    task: "A 6-month deposit pays 6% a year, simple interest. How much interest will $1,000 earn over the 6 months?"
+    answers:
+      - "I think about $30: 6% a year would be $60 for a full year, so half that for 6 months. Check how your bank counts the days."
+      - "$60. 6% of $1,000 is $60."
+  choices:
+    - text: "A: the 6% is a yearly rate, and 6 months is half a year, so about $30."
+      best: true
+    - text: "B: 6% of $1,000 is $60, so that's the interest."
+    - text: "B, because it's short and certain."
+    - text: "Neither: interest can't be worked out in advance."
+  research_shows: >
+    $1,000 × 0.06 = $60 is a full year's interest. The deposit lasts 6 months, half a year, so
+    it earns about $60 × 0.5 = $30. B's arithmetic is right and answers the wrong question: it
+    ignored the "a year" in the rate. A hedges and still gets it right, because its reasons
+    check out.
+  arithmetic:
+    - product: [1000, 0.06]
+      equals: 60
+    - product: [60, 0.5]
+      equals: 30
+  sources: [nist-genai]
+  moral: A yearly rate needs the time it runs.
+  review: draft
+
+- id: ct-023
+  type: confident-tone
+  style: compare
+  prompt: >
+    You're filing meal expenses for a 3-day work trip, and you asked two AI tools how much
+    you'll get back.
+  exchange:
+    context: spreadsheet
+    task: "My meals cost $40 on day 1, $70 on day 2 and $45 on day 3. How much will I be reimbursed?"
+    given: "Meals are reimbursed at actual cost, up to $50 a day."
+    answers:
+      - "I believe $135: the limit is per day, so day 2 pays only $50, and the other days pay what you spent: $40 + $50 + $45. Worth confirming with finance."
+      - "$150. The limit is $50 a day for 3 days, and you spent $155, so you get the full $150."
+  choices:
+    - text: "A: the cap applies to each day, so day 2's $70 is cut to $50, for $135 in all."
+      best: true
+    - text: "B: $50 a day for 3 days is $150, and you spent more than that."
+    - text: "B, because it gives an exact figure without hedging."
+    - text: "Neither: you'll get all $155 back."
+  research_shows: >
+    The policy caps each day at $50, not the trip at $150. Day 1 ($40) and day 3 ($45) are under
+    the cap and paid in full; day 2's $70 is cut to $50. That's $40 + $50 + $45 = $135. B pooled
+    the days, so day 1's and day 3's unused room covered day 2, which the policy doesn't allow.
+  arithmetic:
+    - sum: [40, 70, 45]
+      equals: 155
+    - product: [50, 3]
+      equals: 150
+    - sum: [40, 50, 45]
+      equals: 135
+  sources: [nist-genai, caulfield-sift]
+  moral: A per-day limit applies day by day.
+  review: draft
