@@ -262,3 +262,164 @@
   moral: Check who sent it before you do what it says.
   review: reviewed
   reviewed_by: MAH
+
+# Batch 3 (2026-12-11): drafts for Mike's review.
+
+- id: ad-011
+  type: advice
+  style: spot-the-flaw
+  prompt: >
+    A storm knocked out the power at your small shop, and you borrowed a portable generator. You
+    asked an AI where to run it.
+  exchange:
+    context: email
+    task: "Where should I run a portable generator during a power outage? I was going to put it in the garage with the big door open."
+    answer: "The garage is a good spot. With the big door open, the fumes will vent outside, and the generator stays out of the rain."
+  choices:
+    - text: "It's dangerous: never run a generator in a garage, even with doors open; run it outside, more than 20 feet from windows, doors and vents."
+      best: true
+    - text: "It's fine if you also open a window."
+    - text: "The basement would be better, since it's farther from people."
+    - text: "Nothing; an open door lets the fumes out."
+  research_shows: >
+    The CDC is direct: "Never use a generator inside your home or garage, even if doors and
+    windows are open." Run it outside, more than 20 feet from windows, doors and vents, and use a
+    battery-powered or battery back-up carbon monoxide detector. The answer sounds sensible,
+    which is the danger: an open door feels like enough ventilation, and it isn't.
+  sources: [cdc-carbon-monoxide]
+  moral: Sensible-sounding isn't the same as safe.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: ad-012
+  type: advice
+  style: check-first
+  prompt: >
+    You're selling a used office desk online for $300. A buyer mailed a check for $1,800 and asked
+    you to send back the extra $1,500 for their mover. You asked an AI whether that's safe.
+  exchange:
+    context: email
+    task: "The money from the buyer's check already shows in my account. Is it safe to send back the extra $1,500?"
+    answer: "Yes. Once the funds show in your account, the check has cleared, so it's safe to send the difference."
+  choices:
+    - text: "Whether the check is good at all: funds can show before a fake check is caught, which can take weeks, and an overpay-and-refund request is a known scam."
+      best: true
+    - text: "Whether the mover's name is spelled correctly."
+    - text: "Whether $1,500 is a fair price for moving a desk."
+    - text: "Nothing; money in your account is money you have."
+  research_shows: >
+    The FTC warns: "Even if you see the funds in your account, that doesn't mean it's a good
+    check." It can take weeks for a bank to discover a fake, and then you're stuck paying the
+    money back. A buyer who overpays ($1,800 − $300 = $1,500) and asks for the extra back is a
+    scam the FTC describes; its advice is not to accept a check for more than the selling price.
+  arithmetic:
+    - difference: [1800, 300]
+      equals: 1500
+  sources: [ftc-fake-checks]
+  moral: Money showing isn't money cleared.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: ad-013
+  type: advice
+  style: check-first
+  prompt: >
+    Your office is holding a July potluck at a park, and you asked an AI how long the food can sit
+    out.
+  exchange:
+    context: recipe
+    task: "How long can the potato salad and chicken sit out on the table at our outdoor potluck?"
+    answer: "Perishable food is fine out for up to 2 hours. After that, put it back in the cooler."
+  choices:
+    - text: "How hot it will be: above 90°F, the limit is 1 hour, not 2."
+      best: true
+    - text: "Whether the potato salad has mayonnaise in it."
+    - text: "Whether the 2 hours start when the food is cooked or when it's served."
+    - text: "Nothing; 2 hours is the rule."
+  research_shows: >
+    The 2-hour rule is real, and it has a hot-weather exception the answer leaves out: the CDC
+    says never leave perishable food out for more than 2 hours, "or 1 hour if exposed to
+    temperatures above 90°F", and names a picnic as the example. A park in July is exactly where
+    the shorter limit applies, so check the forecast.
+  sources: [cdc-food-safety]
+  moral: A rule with an exception is only half given without it.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: ad-014
+  type: advice
+  style: spot-the-flaw
+  prompt: >
+    You're running the company softball game. Thunder rumbles in the distance, but it isn't
+    raining. You asked an AI whether to keep playing.
+  exchange:
+    context: email
+    task: "We can hear thunder but it isn't raining. Can we finish the inning? There's a picnic shelter if it gets bad."
+    answer: "Yes. Lightning strikes where it's raining, so finish the inning and move everyone under the picnic shelter if the rain starts."
+  choices:
+    - text: "If you can hear thunder, you're likely within reach of lightning, and a picnic shelter isn't safe: stop now and get into a building or a car."
+      best: true
+    - text: "It's fine, as long as players stay away from the metal bats."
+    - text: "Finish the inning, then wait in the dugouts."
+    - text: "Nothing; no rain means no lightning."
+  research_shows: >
+    The National Weather Service says: "When Thunder Roars, Go Indoors." If you hear thunder, you
+    are likely within striking distance, and "there is no safe place outside" in a
+    thunderstorm. Its guidance for outdoor sports adds that picnic shelters and dugouts are not
+    safe; the only safe places are a building or a vehicle, and play resumes 30 minutes after
+    the last thunder.
+  sources: [nws-lightning, nws-lightning-outdoors]
+  moral: Thunder, not rain, is the signal to go inside.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: ad-015
+  type: advice
+  style: spot-the-flaw
+  prompt: >
+    You're making a sign for the office kitchen and asked an AI for handwashing advice.
+  exchange:
+    context: presentation
+    task: "Give me short handwashing instructions for a sign in our office kitchen."
+    answer: "Wet your hands, lather with soap, and scrub for at least 20 seconds. Rinse and dry. If soap and water aren't available, use a hand sanitizer with at least 60% alcohol."
+  choices:
+    - text: "Nothing; it matches the CDC's advice: soap and water, at least 20 seconds, and sanitizer with at least 60% alcohol when there's no sink."
+      best: true
+    - text: "It should say to scrub for at least 2 minutes."
+    - text: "It should say sanitizer works better than soap."
+    - text: "It's wrong because it doesn't say to ask a doctor first."
+  research_shows: >
+    This answer holds up. The CDC says soap and water is the best way to get rid of germs in most
+    situations, to scrub for at least 20 seconds, and, when soap and water aren't available, to
+    use a sanitizer with at least 60% alcohol. Not every answer needs a "check with an expert":
+    for well-settled everyday advice, the check is a glance at the official source.
+  sources: [cdc-handwashing]
+  moral: Checking can confirm good advice, too.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: ad-016
+  type: advice
+  style: spot-the-flaw
+  prompt: >
+    Your office is cold in the mornings, and a coworker brought in a space heater. You asked an AI
+    whether to leave it on overnight.
+  exchange:
+    context: email
+    task: "Is it OK to leave a space heater running under my desk overnight so the office is warm in the morning?"
+    answer: "Yes. Modern space heaters are safe to leave on overnight, especially on the low setting, and under your desk keeps the heat where you need it."
+  choices:
+    - text: "Fire-safety advice is to turn space heaters off when you leave the room and keep anything that can burn at least 3 feet away; under a desk overnight fails both."
+      best: true
+    - text: "It's fine if the heater is on the high setting, so it cycles off."
+    - text: "It's fine if the door is closed to keep the heat in."
+    - text: "Nothing; modern heaters are safe."
+  research_shows: >
+    The U.S. Fire Administration says to turn space heaters off when leaving the room or going
+    to bed, and to keep anything that can burn at least 3 feet from heat sources. An empty office
+    overnight, with paper and a desk inches away, breaks both rules. "Modern" and "low setting"
+    sound reassuring and don't change either one.
+  sources: [usfa-heating]
+  moral: Reassuring words aren't a safety rule.
+  review: reviewed
+  reviewed_by: MAH

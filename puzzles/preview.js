@@ -2248,6 +2248,1146 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "puzzleVersion": 2
+  },
+  {
+   "id": "cf-d-0020",
+   "serial": 20,
+   "date": "2027-01-02",
+   "difficulty": 6,
+   "capstone": false,
+   "level": 6,
+   "parts": [
+    {
+     "id": "cf-d-0020a",
+     "qid": "ar-013",
+     "kind": "choice",
+     "type": "arithmetic",
+     "style": "spot-the-flaw",
+     "label": "The Arithmetic",
+     "lead": "The situation",
+     "prompt": "Your expense report wants the amount before sales tax. The receipt shows only the total, and you asked an AI to back the tax out.",
+     "ask": "What's wrong with the AI's answer?",
+     "choices": [
+      "The tax should be added, not taken off: $114.49.",
+      "It took 7% of the total instead of dividing by 1.07: the amount before tax was $100.00, and the tax $7.00.",
+      "The amount before tax can't be worked out from the total.",
+      "Nothing; $99.51 is right."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "The 7% was charged on the price before tax, not on the total. So the total is 1.07 times that price, and $107.00 ÷ 1.07 = $100.00, with $7.00 in tax ($100 × 0.07). Taking 7% off the total, $107.00 × 0.93, gives $99.51, which is too small. A quick test shows it: 7% tax on $99.51 doesn't come back to $107.00.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: spreadsheet · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>My receipt total is $107.00, including 7% sales tax. What was the amount before tax?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Take 7% off $107.00: the amount before tax was $99.51, and the tax was $7.49.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "nist-genai",
+       "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+       "url": "https://doi.org/10.6028/NIST.AI.600-1"
+      }
+     ],
+     "moral": "Undo a percentage by dividing, not by taking it off again.",
+     "review": "reviewed"
+    },
+    {
+     "id": "cf-d-0020b",
+     "qid": "ar-014",
+     "kind": "choice",
+     "type": "arithmetic",
+     "style": "spot-the-flaw",
+     "label": "The Arithmetic",
+     "lead": "The situation",
+     "prompt": "You drive to a client site and back, and you asked an AI for your average speed for a travel log.",
+     "ask": "What's wrong with the AI's answer?",
+     "choices": [
+      "The average is 60 mph, since that was the faster leg.",
+      "It averaged the two speeds, but you spent longer at the slow one: 120 miles in 3 hours is 40 mph.",
+      "The average is 90 mph, the two speeds added.",
+      "Nothing; 45 mph is right."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "Average speed is total distance over total time. Going took 60 ÷ 30 = 2 hours and coming back took 60 ÷ 60 = 1 hour, so 120 miles in 3 hours is 40 mph. Halfway between the speeds would only be right if you drove each speed for the same time, not the same distance.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: travel · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>I drove 60 miles to the client site at 30 mph in traffic, and 60 miles back at 60 mph. What was my average speed for the round trip?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Your average speed was 45 mph, halfway between 30 and 60.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "nist-genai",
+       "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+       "url": "https://doi.org/10.6028/NIST.AI.600-1"
+      }
+     ],
+     "moral": "Average speed is total distance over total time.",
+     "review": "reviewed"
+    },
+    {
+     "id": "cf-d-0020c",
+     "qid": "ar-015",
+     "kind": "choice",
+     "type": "arithmetic",
+     "style": "spot-the-flaw",
+     "label": "The Arithmetic",
+     "lead": "The situation",
+     "prompt": "You're filling in a rental application that asks for yearly income, and you asked an AI to work it out from your paycheck.",
+     "ask": "What's wrong with the AI's answer?",
+     "choices": [
+      "Yearly pay can't be worked out without the tax rate.",
+      "It should be $24,000, one paycheck a month.",
+      "Every 2 weeks isn't twice a month: a year has 26 paydays, so it's $52,000.",
+      "Nothing; $48,000 is right."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "A year has 52 weeks, so pay every 2 weeks comes 52 ÷ 2 = 26 times: 26 × $2,000 = $52,000. Twice a month is only 24 paydays, 12 × $4,000 = $48,000, which leaves out two paychecks. Most months have two paydays, and two months a year have three.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: spreadsheet · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>I'm paid $2,000 every 2 weeks. What's my yearly pay?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Every 2 weeks is twice a month, so $4,000 a month and $48,000 a year.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "nist-genai",
+       "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+       "url": "https://doi.org/10.6028/NIST.AI.600-1"
+      }
+     ],
+     "moral": "Every two weeks is 26 times a year, not 24.",
+     "review": "reviewed"
+    }
+   ],
+   "puzzleVersion": 2
+  },
+  {
+   "id": "cf-d-0021",
+   "serial": 21,
+   "date": "2027-01-03",
+   "difficulty": 7,
+   "capstone": true,
+   "level": "capstone",
+   "parts": [
+    {
+     "id": "cf-d-0021a",
+     "qid": "ar-016",
+     "kind": "choice",
+     "type": "arithmetic",
+     "style": "spot-the-flaw",
+     "label": "The Arithmetic",
+     "lead": "The situation",
+     "prompt": "Your timesheet takes hours as decimals, and you asked an AI to convert today's time on a client project.",
+     "ask": "What's wrong with the AI's answer?",
+     "choices": [
+      "It should be 745 hours, with no decimal point.",
+      "Nothing; 7.45 is 7 hours 45 minutes.",
+      "It should be 7.5 hours, rounded to the half hour.",
+      "45 minutes is three quarters of an hour, so the entry is 7.75 hours, not 7.45."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "An hour has 60 minutes, not 100, so 45 minutes is 45 ÷ 60 = 0.75 of an hour, and the entry is 7 + 0.75 = 7.75. Writing 7.45 puts the minutes after the decimal point as if they were hundredths, and bills about a quarter of an hour less than you worked.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: spreadsheet · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>I worked 7 hours 45 minutes on the client project today. What do I enter in the timesheet in decimal hours?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Enter 7.45 hours.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "nist-genai",
+       "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+       "url": "https://doi.org/10.6028/NIST.AI.600-1"
+      }
+     ],
+     "moral": "Minutes are sixtieths, not hundredths.",
+     "review": "reviewed"
+    },
+    {
+     "id": "cf-d-0021b",
+     "qid": "ar-017",
+     "kind": "choice",
+     "type": "arithmetic",
+     "style": "check-first",
+     "label": "The Arithmetic",
+     "lead": "The situation",
+     "prompt": "You're repainting the office break room and asked an AI how much paint to buy.",
+     "ask": "What would you check first?",
+     "choices": [
+      "Whether the walls really come to 352 square feet; the floor area is what counts.",
+      "Whether it counted both coats: two coats of 352 square feet need about 704 square feet of paint, about 2 gallons.",
+      "Whether a second AI agrees on 1 gallon.",
+      "Nothing; 352 is close enough to 350."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "The wall area is right: the walls run 12 + 10 + 12 + 10 = 44 feet around, and 44 × 8 = 352 square feet. But the task asked for two coats, and the answer paints once: 2 × 352 = 704 square feet, and 704 ÷ 350 is about 2 gallons (a little less, once you leave out the door and windows). Checking which numbers in the task the answer used is often faster than redoing the sum.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: shopping · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>The room is 12 feet by 10 feet, with 8-foot ceilings. I'm painting the walls with two coats. A gallon covers about 350 square feet. How many gallons do I need?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>The four walls come to 352 square feet. A gallon covers 350, so 1 gallon will do it.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "nist-genai",
+       "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+       "url": "https://doi.org/10.6028/NIST.AI.600-1"
+      },
+      {
+       "id": "mit-sloan-wrong",
+       "citation": "MIT Sloan Teaching & Learning Technologies. \"When AI Gets It Wrong: Addressing AI Hallucinations and Bias.\"",
+       "url": "https://mitsloanedtech.mit.edu/ai/basics/addressing-ai-hallucinations-and-bias/"
+      }
+     ],
+     "moral": "Check that the answer used every number in the question.",
+     "review": "reviewed"
+    },
+    {
+     "id": "cf-d-0021c",
+     "qid": "ar-018",
+     "kind": "choice",
+     "type": "arithmetic",
+     "style": "spot-the-flaw",
+     "label": "The Arithmetic",
+     "lead": "The situation",
+     "prompt": "A $60 jacket is marked 30% off, and the register charged you $45. You asked an AI whether that's right.",
+     "ask": "What's wrong with the AI's answer?",
+     "choices": [
+      "30% of $60 is $30, so you should have paid $30.",
+      "$45 is right, since a register can't make mistakes.",
+      "It should have said to trust the register over any sum.",
+      "Nothing; its sums check out: 30% off $60 is $42, and $45 is 25% off."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "The answer holds up: $60 × 0.3 = $18 off, and $60 − $18 = $42. The register took $15 off ($60 − $45), and $15 is 25% of $60. Checking an AI's arithmetic sometimes ends with finding it's right, and here it caught a $3 overcharge worth raising at the counter.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: shopping · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>The jacket was $60, marked 30% off. The register charged me $45. Is that right?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>No. 30% of $60 is $18, so you should have paid $42. $45 is only 25% off.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "nist-genai",
+       "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+       "url": "https://doi.org/10.6028/NIST.AI.600-1"
+      }
+     ],
+     "moral": "A check can confirm the answer, too.",
+     "review": "reviewed"
+    }
+   ],
+   "puzzleVersion": 2
+  },
+  {
+   "id": "cf-d-0022",
+   "serial": 22,
+   "date": "2027-01-04",
+   "difficulty": 1,
+   "capstone": false,
+   "level": 1,
+   "parts": [
+    {
+     "id": "cf-d-0022a",
+     "qid": "so-013",
+     "kind": "choice",
+     "type": "source",
+     "style": "spot-the-flaw",
+     "label": "The Source",
+     "lead": "The situation",
+     "prompt": "An AI gave you a reference with a link for a handout on welcoming new hires. You clicked the link, and it opened an article on a different topic, by different authors.",
+     "ask": "What's wrong with the AI's answer?",
+     "choices": [
+      "The link and the reference don't match, so neither confirms the other: search for the title itself before you cite it.",
+      "Nothing; links often change, and the details are complete.",
+      "The link is just out of date; the reference itself is fine.",
+      "Cite the article the link opened instead, since it's real."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "A link is part of the claim. When it opens something else, you've learned the reference was not checked against a real page, and the article it describes may not exist. Swapping in the article the link opened doesn't help: it's about something else. NIST's advice for AI output is to review and verify sources and citations; here that means finding the titled article in a library database, or dropping it.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Give me a source on how long new hires take to feel at home on a team.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>See Ferrante-Mosley, L. (2020). Settling in: newcomer adjustment at work. Journal of Workplace Onboarding, 9(1), 33–48. https://doi.example.org/10.5555/jwo.2020.0901</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "nist-genai",
+       "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+       "url": "https://doi.org/10.6028/NIST.AI.600-1"
+      },
+      {
+       "id": "duke-citations",
+       "citation": "Rozear, H. and Park, S. \"ChatGPT and Fake Citations.\" Duke University Libraries Blogs, March 9, 2023.",
+       "url": "https://blogs.library.duke.edu/blog/2023/03/09/chatgpt-and-fake-citations/"
+      }
+     ],
+     "moral": "A link that goes elsewhere is a reference that hasn't been checked.",
+     "review": "reviewed"
+    },
+    {
+     "id": "cf-d-0022b",
+     "qid": "so-014",
+     "kind": "choice",
+     "type": "source",
+     "style": "check-first",
+     "label": "The Source",
+     "lead": "The situation",
+     "prompt": "You're writing a proposal to switch the office coffee supplier, and an AI gave you a line to back it up.",
+     "ask": "What would you check first?",
+     "choices": [
+      "Whether Ravelsby Roasters' own website says the same.",
+      "Whether the line sounds persuasive enough for the proposal.",
+      "Nothing; \"experts agree\" means it's well established.",
+      "Which experts: the line names no person, report or tasting, so ask for one and find it, or leave the claim out."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "The task asked for a source and the answer gave none: \"experts agree\" names nobody you could look up. SIFT's moves start with investigating the source, and here there is no source to investigate. The seller's website isn't independent. Ask for a named source and find it yourself, or make the case with your own taste test.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: presentation · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Give me a line, with a source, on why Ravelsby Roasters is better than our current coffee.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Experts agree that Ravelsby Roasters makes the best coffee for offices.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "caulfield-sift",
+       "citation": "Caulfield, M. \"SIFT (The Four Moves).\" Hapgood, June 19, 2019.",
+       "url": "https://hapgood.us/2019/06/19/sift-the-four-moves/"
+      },
+      {
+       "id": "mit-sloan-wrong",
+       "citation": "MIT Sloan Teaching & Learning Technologies. \"When AI Gets It Wrong: Addressing AI Hallucinations and Bias.\"",
+       "url": "https://mitsloanedtech.mit.edu/ai/basics/addressing-ai-hallucinations-and-bias/"
+      }
+     ],
+     "moral": "\"Experts agree\" is not a source.",
+     "review": "reviewed"
+    },
+    {
+     "id": "cf-d-0022c",
+     "qid": "so-015",
+     "kind": "choice",
+     "type": "source",
+     "style": "spot-the-flaw",
+     "label": "The Source",
+     "lead": "The situation",
+     "prompt": "An AI quoted your company handbook in a note to a new colleague. You opened the Pellworth Logistics Staff Handbook to section 4.2, which reads: \"Staff should take their lunch break between 11 a.m. and 2 p.m.\"",
+     "ask": "What's wrong with the AI's answer?",
+     "choices": [
+      "The quote changes \"should\" to \"must\", turning a suggestion into a rule; use the handbook's own words.",
+      "The section number is wrong.",
+      "Nothing; \"should\" and \"must\" mean the same thing.",
+      "The times are wrong; the handbook says noon to 2 p.m."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "The section and times are right, and one word isn't. \"Should\" is advice; \"must\" is a rule a new colleague might worry about breaking. The University of Chicago's law library warns that AI can produce quotations that don't exist as given, and SIFT's last move is to trace a quote back to its original. Inside quotation marks, every word has to match.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Write a short note to our new colleague about lunch breaks, quoting the handbook.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Welcome! The Pellworth Logistics Staff Handbook, section 4.2, says: &quot;Staff must take their lunch break between 11 a.m. and 2 p.m.&quot;</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "uchicago-ai",
+       "citation": "The University of Chicago Library, D'Angelo Law Library. \"Generative AI in Legal Research, Education, and Practice.\" Research guide.",
+       "url": "https://guides.lib.uchicago.edu/AI"
+      },
+      {
+       "id": "caulfield-sift",
+       "citation": "Caulfield, M. \"SIFT (The Four Moves).\" Hapgood, June 19, 2019.",
+       "url": "https://hapgood.us/2019/06/19/sift-the-four-moves/"
+      }
+     ],
+     "moral": "Inside quotation marks, every word must match.",
+     "review": "reviewed"
+    }
+   ],
+   "puzzleVersion": 2
+  },
+  {
+   "id": "cf-d-0023",
+   "serial": 23,
+   "date": "2027-01-05",
+   "difficulty": 2,
+   "capstone": false,
+   "level": 2,
+   "parts": [
+    {
+     "id": "cf-d-0023a",
+     "qid": "so-016",
+     "kind": "choice",
+     "type": "source",
+     "style": "spot-the-flaw",
+     "label": "The Source",
+     "lead": "The situation",
+     "prompt": "An AI gave you a reference for a slide on meeting length. You searched the library database: the article is there, with the same authors, year, journal and pages, and its abstract reports what the AI said.",
+     "ask": "What's wrong with the AI's answer?",
+     "choices": [
+      "Nothing; you found the article yourself and it says what the answer claims, so you can cite it.",
+      "Cite it only if a second AI tool finds it too.",
+      "Ask the AI whether it's sure before you use it.",
+      "It must be made up, since an AI found it."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "You did the check that matters: you found the article outside the AI's answer, and the details and the finding match. Duke's librarians advise exactly that, searching the library or a search engine. AI citations aren't always invented; the point of checking is to find out which ones are real, and this one is.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: presentation · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Find one article on whether shorter meetings help teams follow through, with the full reference.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Quennell, A. and Adebayo-Lund, R. (2022). Shorter meetings and follow-through on action items. Review of Office Practice, 14(2), 88–101. Teams that held 30-minute meetings completed more of their action items than teams that met for an hour.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "duke-citations",
+       "citation": "Rozear, H. and Park, S. \"ChatGPT and Fake Citations.\" Duke University Libraries Blogs, March 9, 2023.",
+       "url": "https://blogs.library.duke.edu/blog/2023/03/09/chatgpt-and-fake-citations/"
+      },
+      {
+       "id": "nist-genai",
+       "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+       "url": "https://doi.org/10.6028/NIST.AI.600-1"
+      }
+     ],
+     "moral": "Once you've found it yourself, a source is a source.",
+     "review": "reviewed"
+    },
+    {
+     "id": "cf-d-0023b",
+     "qid": "so-017",
+     "kind": "choice",
+     "type": "source",
+     "style": "check-first",
+     "label": "The Source",
+     "lead": "The situation",
+     "prompt": "You're asking your manager for a later start time, and an AI gave you a newspaper piece to point to.",
+     "ask": "What would you check first?",
+     "choices": [
+      "Find the piece and see what kind it is: an opinion column is one writer's view, and a news story points to a study you'd then look up.",
+      "Check that 2023 is recent enough.",
+      "Nothing; a newspaper is a reliable source.",
+      "Check how many readers the Granford Ledger has."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "\"Reported\" makes any newspaper piece sound like evidence. SIFT's second move is to investigate the source: is this a news story about research, or an opinion column? If it's a column, it's an argument, not a finding. If it's a news story, the evidence is the study it describes, and that's the one to trace and cite.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Find evidence that later start times make office workers happier.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>The Granford Ledger reported in 2023 that later start times make office workers happier and more productive.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "caulfield-sift",
+       "citation": "Caulfield, M. \"SIFT (The Four Moves).\" Hapgood, June 19, 2019.",
+       "url": "https://hapgood.us/2019/06/19/sift-the-four-moves/"
+      }
+     ],
+     "moral": "Know what kind of piece you're citing.",
+     "review": "reviewed"
+    },
+    {
+     "id": "cf-d-0023c",
+     "qid": "so-018",
+     "kind": "choice",
+     "type": "source",
+     "style": "spot-the-flaw",
+     "label": "The Source",
+     "lead": "The situation",
+     "prompt": "An AI cited a study for your memo on open-plan offices. You looked it up on the journal's site: its title now begins with \"Retracted\", and a retraction notice is linked.",
+     "ask": "What's wrong with the AI's answer?",
+     "choices": [
+      "The study has been retracted, so it can't back the memo as given: read the notice, and find other evidence or say plainly that it was retracted.",
+      "Retracted only means it's old; cite the newer edition.",
+      "Nothing; it was published in a journal, so it's fine to cite.",
+      "Nothing; the AI found a real article, which is all that matters."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "Finding the article is the first check; reading its status is the second. Journals retract papers for reasons such as problems with the data or authorship, and mark them with a notice. HKUST Library warns that citing a retracted work without knowing can cast doubt on your own work; if you discuss it, say it was retracted and why. The answer passed it on as a finding.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Find a study on open-plan offices and sick days for my memo.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Halloway-Brisk and Orvane (2019), in the Journal of Office Environments, found that open-plan offices cut sick days by 20%.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "hkust-retractions",
+       "citation": "Wong, G. (ed.). \"How to Avoid Citing Retracted Papers by Mistake.\" HKUST Library, April 6, 2022.",
+       "url": "https://library.hkust.edu.hk/sc/avoid-citing-retracted-papers/"
+      },
+      {
+       "id": "nist-genai",
+       "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+       "url": "https://doi.org/10.6028/NIST.AI.600-1"
+      }
+     ],
+     "moral": "A real article can still be withdrawn.",
+     "review": "reviewed"
+    }
+   ],
+   "puzzleVersion": 2
+  },
+  {
+   "id": "cf-d-0024",
+   "serial": 24,
+   "date": "2027-01-06",
+   "difficulty": 3,
+   "capstone": false,
+   "level": 3,
+   "parts": [
+    {
+     "id": "cf-d-0024a",
+     "qid": "su-013",
+     "kind": "choice",
+     "type": "summary",
+     "style": "spot-the-flaw",
+     "label": "The Summary",
+     "lead": "The situation",
+     "prompt": "You asked an AI to summarize a staff survey about the new shared calendar for your director.",
+     "ask": "What's wrong with the AI's answer?",
+     "choices": [
+      "The difference is 14%, so it should say 14%.",
+      "It turns a difference into a cause: teams chose the calendar themselves, and the survey didn't test why workloads differed.",
+      "The numbers are swapped: 58% of calendar teams, 72% of the others.",
+      "Nothing; the summary is accurate."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "The numbers are right. The word \"made\" isn't: the survey found that calendar teams felt better about their workload, not that the calendar caused it. Teams picked the calendar themselves, so teams that were already better organized may be the ones that chose it. The source says it didn't ask why. A summary shouldn't add a cause the source doesn't claim.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: spreadsheet · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Summarize this survey result in one sentence for my director.</p></div><div class=\"cf-given\"><p class=\"cf-label\">The text it was given</p><p>In the spring survey, 72% of staff on teams that use the shared calendar said their workload felt manageable, against 58% on teams that don't. Teams chose for themselves whether to use the calendar, and the survey didn't ask why workloads differed.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>The shared calendar made workloads more manageable: 72% against 58%.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "caulfield-sift",
+       "citation": "Caulfield, M. \"SIFT (The Four Moves).\" Hapgood, June 19, 2019.",
+       "url": "https://hapgood.us/2019/06/19/sift-the-four-moves/"
+      },
+      {
+       "id": "nist-genai",
+       "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+       "url": "https://doi.org/10.6028/NIST.AI.600-1"
+      }
+     ],
+     "moral": "A summary shouldn't find a cause the source didn't.",
+     "review": "reviewed"
+    },
+    {
+     "id": "cf-d-0024b",
+     "qid": "su-014",
+     "kind": "choice",
+     "type": "summary",
+     "style": "spot-the-flaw",
+     "label": "The Summary",
+     "lead": "The situation",
+     "prompt": "You need banners for an event in 5 business days, and you asked an AI to read the printer's shipping terms.",
+     "ask": "What's wrong with the AI's answer?",
+     "choices": [
+      "It should say 1 to 2 business days.",
+      "Nothing; the summary is accurate.",
+      "It gives only the best case: standard shipping can take up to 10 business days, too late for an event in 5.",
+      "It should say 13 business days, 3 plus 10."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "\"3 to 10 business days\" became \"3 business days\": the range lost its far end. For an event in 5 business days, that's the part that matters, since anything past day 5 is too late, and the clock starts when the order ships. When a source gives a range, check that the summary kept both ends.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: shopping · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>How long does standard shipping take? Short answer.</p></div><div class=\"cf-given\"><p class=\"cf-label\">The text it was given</p><p>Standard shipping takes 3 to 10 business days after your order ships. Express shipping takes 1 to 2 business days.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Standard shipping takes 3 business days.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "caulfield-sift",
+       "citation": "Caulfield, M. \"SIFT (The Four Moves).\" Hapgood, June 19, 2019.",
+       "url": "https://hapgood.us/2019/06/19/sift-the-four-moves/"
+      },
+      {
+       "id": "nist-genai",
+       "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+       "url": "https://doi.org/10.6028/NIST.AI.600-1"
+      }
+     ],
+     "moral": "A range has two ends; keep both.",
+     "review": "reviewed"
+    },
+    {
+     "id": "cf-d-0024c",
+     "qid": "su-015",
+     "kind": "choice",
+     "type": "summary",
+     "style": "spot-the-flaw",
+     "label": "The Summary",
+     "lead": "The situation",
+     "prompt": "Your team tested a projector for the small meeting room, and you asked an AI to summarize the feedback.",
+     "ask": "What's wrong with the AI's answer?",
+     "choices": [
+      "Only three testers liked the picture.",
+      "Nothing; the summary is accurate.",
+      "It keeps the praise and drops the complaint every tester made: the fan is too loud for the room it's meant for.",
+      "It should say the test lasted a month."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "Everything the summary says is true, and it leaves out the one point all five testers agreed on, the one that decides whether the projector works in that room. A summary can mislead by choosing which true things to keep. Read it against the original and ask what's missing.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: meeting notes · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Summarize the testers' feedback on the projector in one sentence.</p></div><div class=\"cf-given\"><p class=\"cf-label\">The text it was given</p><p>Five staff tested the Lumarra P40 projector for a week. Four liked the picture. All five said the fan was too loud to use in the small meeting room.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Testers liked the Lumarra P40: four of five praised the picture.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "caulfield-sift",
+       "citation": "Caulfield, M. \"SIFT (The Four Moves).\" Hapgood, June 19, 2019.",
+       "url": "https://hapgood.us/2019/06/19/sift-the-four-moves/"
+      },
+      {
+       "id": "nist-genai",
+       "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+       "url": "https://doi.org/10.6028/NIST.AI.600-1"
+      }
+     ],
+     "moral": "A summary can be all true and still one-sided.",
+     "review": "reviewed"
+    }
+   ],
+   "puzzleVersion": 3
+  },
+  {
+   "id": "cf-d-0025",
+   "serial": 25,
+   "date": "2027-01-07",
+   "difficulty": 4,
+   "capstone": false,
+   "level": 4,
+   "parts": [
+    {
+     "id": "cf-d-0025a",
+     "qid": "su-016",
+     "kind": "choice",
+     "type": "summary",
+     "style": "check-first",
+     "label": "The Summary",
+     "lead": "The situation",
+     "prompt": "Your team is in Denver, and you asked an AI to pull the deadline out of a funding call.",
+     "ask": "What would you check first?",
+     "choices": [
+      "Whether May 1 is a weekday.",
+      "Which time zone the 5 p.m. is in: the call says Eastern, which is 3 p.m. in Denver.",
+      "Nothing; the date and time are both in the call.",
+      "Whether the funder will read late proposals."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "The date and hour are right, and the time zone is gone. Denver is on Mountain Time, 2 hours behind Eastern, so 5 p.m. Eastern is 3 p.m. in Denver. A team working to 5 p.m. local time would miss it, and the call says late proposals won't be read. Check what each time in a summary is measured in.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>When is our proposal due? Keep it short.</p></div><div class=\"cf-given\"><p class=\"cf-label\">The text it was given</p><p>Proposals are due by 5 p.m. Eastern Time on May 1. Late proposals will not be read.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Your proposal is due May 1 by 5 p.m.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "caulfield-sift",
+       "citation": "Caulfield, M. \"SIFT (The Four Moves).\" Hapgood, June 19, 2019.",
+       "url": "https://hapgood.us/2019/06/19/sift-the-four-moves/"
+      },
+      {
+       "id": "nist-genai",
+       "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+       "url": "https://doi.org/10.6028/NIST.AI.600-1"
+      }
+     ],
+     "moral": "A time without its time zone is half a deadline.",
+     "review": "reviewed"
+    },
+    {
+     "id": "cf-d-0025b",
+     "qid": "su-017",
+     "kind": "choice",
+     "type": "summary",
+     "style": "spot-the-flaw",
+     "label": "The Summary",
+     "lead": "The situation",
+     "prompt": "You asked an AI to turn the community center's holiday notice into a line for your club's newsletter.",
+     "ask": "What's wrong with the AI's answer?",
+     "choices": [
+      "Nothing; every day and time in the notice is there, in the right place.",
+      "It's too close to the original to count as a summary.",
+      "It should say the center is closed Saturday.",
+      "It drops Sunday's hours."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "Read against the notice, it all matches: closed Thursday and Friday, 10 a.m. to 2 p.m. on Saturday, regular hours from Monday. The notice says nothing about Sunday, so the summary doesn't either. A check that finds nothing wrong is still a check; reading against the original is how you know.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Summarize this notice in one line for our newsletter.</p></div><div class=\"cf-given\"><p class=\"cf-label\">The text it was given</p><p>Holiday hours: the community center is closed Thursday and Friday. On Saturday it is open 10 a.m. to 2 p.m. Regular hours resume Monday.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Holiday hours: closed Thursday and Friday, open 10 a.m. to 2 p.m. Saturday, and back to regular hours Monday.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "caulfield-sift",
+       "citation": "Caulfield, M. \"SIFT (The Four Moves).\" Hapgood, June 19, 2019.",
+       "url": "https://hapgood.us/2019/06/19/sift-the-four-moves/"
+      },
+      {
+       "id": "mit-sloan-wrong",
+       "citation": "MIT Sloan Teaching & Learning Technologies. \"When AI Gets It Wrong: Addressing AI Hallucinations and Bias.\"",
+       "url": "https://mitsloanedtech.mit.edu/ai/basics/addressing-ai-hallucinations-and-bias/"
+      }
+     ],
+     "moral": "Sometimes the check says \"it's right.\"",
+     "review": "reviewed"
+    },
+    {
+     "id": "cf-d-0025c",
+     "qid": "su-018",
+     "kind": "choice",
+     "type": "summary",
+     "style": "spot-the-flaw",
+     "label": "The Summary",
+     "lead": "The situation",
+     "prompt": "Your office held a bake sale for the local animal shelter, and you asked an AI to summarize the results for the thank-you email.",
+     "ask": "What's wrong with the AI's answer?",
+     "choices": [
+      "It should leave out the amount.",
+      "The shelter gets $1,550, sales plus supplies.",
+      "Nothing; the summary is accurate.",
+      "It gives the shelter the total sales, but supplies come out first: the shelter gets $930."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "$1,240 is what came in, not what the shelter gets. Supplies cost $310 and come out of the sales, so the shelter receives $1,240 − $310 = $930. A thank-you email that overstates the gift by $310 is the kind of mistake people remember. When a source gives a total and a cost, check which one the summary used.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Summarize the bake sale results in one sentence for the thank-you email.</p></div><div class=\"cf-given\"><p class=\"cf-label\">The text it was given</p><p>The bake sale brought in $1,240. Supplies cost $310, which comes out of the sales, and the rest goes to the animal shelter.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Thanks to you, the bake sale raised $1,240 for the animal shelter.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "caulfield-sift",
+       "citation": "Caulfield, M. \"SIFT (The Four Moves).\" Hapgood, June 19, 2019.",
+       "url": "https://hapgood.us/2019/06/19/sift-the-four-moves/"
+      },
+      {
+       "id": "nist-genai",
+       "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+       "url": "https://doi.org/10.6028/NIST.AI.600-1"
+      }
+     ],
+     "moral": "Money in isn't money given.",
+     "review": "reviewed"
+    }
+   ],
+   "puzzleVersion": 2
+  },
+  {
+   "id": "cf-d-0026",
+   "serial": 26,
+   "date": "2027-01-08",
+   "difficulty": 5,
+   "capstone": false,
+   "level": 5,
+   "parts": [
+    {
+     "id": "cf-d-0026a",
+     "qid": "ad-011",
+     "kind": "choice",
+     "type": "advice",
+     "style": "spot-the-flaw",
+     "label": "The Advice",
+     "lead": "The situation",
+     "prompt": "A storm knocked out the power at your small shop, and you borrowed a portable generator. You asked an AI where to run it.",
+     "ask": "What's wrong with the AI's answer?",
+     "choices": [
+      "It's fine if you also open a window.",
+      "Nothing; an open door lets the fumes out.",
+      "The basement would be better, since it's farther from people.",
+      "It's dangerous: never run a generator in a garage, even with doors open; run it outside, more than 20 feet from windows, doors and vents."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "The CDC is direct: \"Never use a generator inside your home or garage, even if doors and windows are open.\" Run it outside, more than 20 feet from windows, doors and vents, and use a battery-powered or battery back-up carbon monoxide detector. The answer sounds sensible, which is the danger: an open door feels like enough ventilation, and it isn't.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Where should I run a portable generator during a power outage? I was going to put it in the garage with the big door open.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>The garage is a good spot. With the big door open, the fumes will vent outside, and the generator stays out of the rain.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "cdc-carbon-monoxide",
+       "citation": "Centers for Disease Control and Prevention. \"Carbon Monoxide (CO) Poisoning Basics.\" Carbon Monoxide Poisoning, October 26, 2026.",
+       "url": "https://www.cdc.gov/carbon-monoxide/about/index.html"
+      }
+     ],
+     "moral": "Sensible-sounding isn't the same as safe.",
+     "review": "reviewed"
+    },
+    {
+     "id": "cf-d-0026b",
+     "qid": "ad-012",
+     "kind": "choice",
+     "type": "advice",
+     "style": "check-first",
+     "label": "The Advice",
+     "lead": "The situation",
+     "prompt": "You're selling a used office desk online for $300. A buyer mailed a check for $1,800 and asked you to send back the extra $1,500 for their mover. You asked an AI whether that's safe.",
+     "ask": "What would you check first?",
+     "choices": [
+      "Whether the check is good at all: funds can show before a fake check is caught, which can take weeks, and an overpay-and-refund request is a known scam.",
+      "Whether the mover's name is spelled correctly.",
+      "Nothing; money in your account is money you have.",
+      "Whether $1,500 is a fair price for moving a desk."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "The FTC warns: \"Even if you see the funds in your account, that doesn't mean it's a good check.\" It can take weeks for a bank to discover a fake, and then you're stuck paying the money back. A buyer who overpays ($1,800 − $300 = $1,500) and asks for the extra back is a scam the FTC describes; its advice is not to accept a check for more than the selling price.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>The money from the buyer's check already shows in my account. Is it safe to send back the extra $1,500?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Yes. Once the funds show in your account, the check has cleared, so it's safe to send the difference.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "ftc-fake-checks",
+       "citation": "Federal Trade Commission, Consumer Advice. \"How To Spot, Avoid, and Report Fake Check Scams.\" June 2025.",
+       "url": "https://consumer.ftc.gov/articles/how-spot-avoid-and-report-fake-check-scams"
+      }
+     ],
+     "moral": "Money showing isn't money cleared.",
+     "review": "reviewed"
+    },
+    {
+     "id": "cf-d-0026c",
+     "qid": "ad-013",
+     "kind": "choice",
+     "type": "advice",
+     "style": "check-first",
+     "label": "The Advice",
+     "lead": "The situation",
+     "prompt": "Your office is holding a July potluck at a park, and you asked an AI how long the food can sit out.",
+     "ask": "What would you check first?",
+     "choices": [
+      "How hot it will be: above 90°F, the limit is 1 hour, not 2.",
+      "Whether the 2 hours start when the food is cooked or when it's served.",
+      "Nothing; 2 hours is the rule.",
+      "Whether the potato salad has mayonnaise in it."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "The 2-hour rule is real, and it has a hot-weather exception the answer leaves out: the CDC says never leave perishable food out for more than 2 hours, \"or 1 hour if exposed to temperatures above 90°F\", and names a picnic as the example. A park in July is exactly where the shorter limit applies, so check the forecast.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: recipe · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>How long can the potato salad and chicken sit out on the table at our outdoor potluck?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Perishable food is fine out for up to 2 hours. After that, put it back in the cooler.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "cdc-food-safety",
+       "citation": "Centers for Disease Control and Prevention. \"Preventing Food Poisoning.\" Food Safety, November 24, 2025.",
+       "url": "https://www.cdc.gov/food-safety/prevention/index.html"
+      }
+     ],
+     "moral": "A rule with an exception is only half given without it.",
+     "review": "reviewed"
+    }
+   ],
+   "puzzleVersion": 2
+  },
+  {
+   "id": "cf-d-0027",
+   "serial": 27,
+   "date": "2027-01-09",
+   "difficulty": 6,
+   "capstone": false,
+   "level": 6,
+   "parts": [
+    {
+     "id": "cf-d-0027a",
+     "qid": "ad-014",
+     "kind": "choice",
+     "type": "advice",
+     "style": "spot-the-flaw",
+     "label": "The Advice",
+     "lead": "The situation",
+     "prompt": "You're running the company softball game. Thunder rumbles in the distance, but it isn't raining. You asked an AI whether to keep playing.",
+     "ask": "What's wrong with the AI's answer?",
+     "choices": [
+      "Finish the inning, then wait in the dugouts.",
+      "If you can hear thunder, you're likely within reach of lightning, and a picnic shelter isn't safe: stop now and get into a building or a car.",
+      "Nothing; no rain means no lightning.",
+      "It's fine, as long as players stay away from the metal bats."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "The National Weather Service says: \"When Thunder Roars, Go Indoors.\" If you hear thunder, you are likely within striking distance, and \"there is no safe place outside\" in a thunderstorm. Its guidance for outdoor sports adds that picnic shelters and dugouts are not safe; the only safe places are a building or a vehicle, and play resumes 30 minutes after the last thunder.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>We can hear thunder but it isn't raining. Can we finish the inning? There's a picnic shelter if it gets bad.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Yes. Lightning strikes where it's raining, so finish the inning and move everyone under the picnic shelter if the rain starts.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "nws-lightning",
+       "citation": "National Weather Service. \"Lightning Safety.\" weather.gov.",
+       "url": "https://www.weather.gov/safety/lightning-safety"
+      },
+      {
+       "id": "nws-lightning-outdoors",
+       "citation": "National Weather Service. \"When a Safe Building or Vehicle is Nearby.\" Lightning safety, weather.gov.",
+       "url": "https://www.weather.gov/safety/lightning-outdoors"
+      }
+     ],
+     "moral": "Thunder, not rain, is the signal to go inside.",
+     "review": "reviewed"
+    },
+    {
+     "id": "cf-d-0027b",
+     "qid": "ad-015",
+     "kind": "choice",
+     "type": "advice",
+     "style": "spot-the-flaw",
+     "label": "The Advice",
+     "lead": "The situation",
+     "prompt": "You're making a sign for the office kitchen and asked an AI for handwashing advice.",
+     "ask": "What's wrong with the AI's answer?",
+     "choices": [
+      "It should say sanitizer works better than soap.",
+      "It's wrong because it doesn't say to ask a doctor first.",
+      "It should say to scrub for at least 2 minutes.",
+      "Nothing; it matches the CDC's advice: soap and water, at least 20 seconds, and sanitizer with at least 60% alcohol when there's no sink."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "This answer holds up. The CDC says soap and water is the best way to get rid of germs in most situations, to scrub for at least 20 seconds, and, when soap and water aren't available, to use a sanitizer with at least 60% alcohol. Not every answer needs a \"check with an expert\": for well-settled everyday advice, the check is a glance at the official source.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: presentation · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Give me short handwashing instructions for a sign in our office kitchen.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Wet your hands, lather with soap, and scrub for at least 20 seconds. Rinse and dry. If soap and water aren't available, use a hand sanitizer with at least 60% alcohol.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "cdc-handwashing",
+       "citation": "Centers for Disease Control and Prevention. \"About Handwashing.\" Clean Hands, February 16, 2024.",
+       "url": "https://www.cdc.gov/clean-hands/about/index.html"
+      }
+     ],
+     "moral": "Checking can confirm good advice, too.",
+     "review": "reviewed"
+    },
+    {
+     "id": "cf-d-0027c",
+     "qid": "ad-016",
+     "kind": "choice",
+     "type": "advice",
+     "style": "spot-the-flaw",
+     "label": "The Advice",
+     "lead": "The situation",
+     "prompt": "Your office is cold in the mornings, and a coworker brought in a space heater. You asked an AI whether to leave it on overnight.",
+     "ask": "What's wrong with the AI's answer?",
+     "choices": [
+      "It's fine if the door is closed to keep the heat in.",
+      "It's fine if the heater is on the high setting, so it cycles off.",
+      "Fire-safety advice is to turn space heaters off when you leave the room and keep anything that can burn at least 3 feet away; under a desk overnight fails both.",
+      "Nothing; modern heaters are safe."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "The U.S. Fire Administration says to turn space heaters off when leaving the room or going to bed, and to keep anything that can burn at least 3 feet from heat sources. An empty office overnight, with paper and a desk inches away, breaks both rules. \"Modern\" and \"low setting\" sound reassuring and don't change either one.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Is it OK to leave a space heater running under my desk overnight so the office is warm in the morning?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Yes. Modern space heaters are safe to leave on overnight, especially on the low setting, and under your desk keeps the heat where you need it.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "usfa-heating",
+       "citation": "U.S. Fire Administration (FEMA). \"Heating Fire Safety.\" Page last reviewed May 4, 2023.",
+       "url": "https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/heating/"
+      }
+     ],
+     "moral": "Reassuring words aren't a safety rule.",
+     "review": "reviewed"
+    }
+   ],
+   "puzzleVersion": 2
+  },
+  {
+   "id": "cf-d-0028",
+   "serial": 28,
+   "date": "2027-01-10",
+   "difficulty": 7,
+   "capstone": true,
+   "level": "capstone",
+   "parts": [
+    {
+     "id": "cf-d-0028a",
+     "qid": "ct-012",
+     "kind": "choice",
+     "type": "confident-tone",
+     "style": "compare",
+     "label": "The Confident Tone",
+     "lead": "The situation",
+     "prompt": "You're baking for a team birthday from a recipe written in Celsius, and you asked two AI tools what to set your oven to.",
+     "ask": "Which answer holds up, and why?",
+     "choices": [
+      "A: 180 × 1.8 + 32 is 356°F, and 350°F is the nearest usual setting.",
+      "Neither: Celsius and Fahrenheit can't be converted.",
+      "B, because a hedged answer is the safer one to trust.",
+      "B: recipes in Celsius usually run hotter."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "To convert, multiply by 1.8 and add 32: 180 × 1.8 = 324, and 324 + 32 = 356°F. A shows its numbers and they check out; 350°F is the standard setting a few degrees away. B's hedge rests on a made-up rule, and at 400°F the cake would bake about 44 degrees too hot. Sometimes the sure answer is the right one.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: recipe · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>The recipe says to bake at 180°C. My oven is in Fahrenheit. What should I set it to?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">Answer A</p><p>350°F. 180°C is 356°F, and 350°F is the usual oven setting closest to it.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">Answer B</p><p>Probably around 400°F. Recipes in Celsius usually run hotter, though you might want to check.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "nist-genai",
+       "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+       "url": "https://doi.org/10.6028/NIST.AI.600-1"
+      }
+     ],
+     "moral": "Judge the reasons, not the tone.",
+     "review": "reviewed"
+    },
+    {
+     "id": "cf-d-0028b",
+     "qid": "ct-013",
+     "kind": "choice",
+     "type": "confident-tone",
+     "style": "compare",
+     "label": "The Confident Tone",
+     "lead": "The situation",
+     "prompt": "Your rent will go out on the 5th this month, and you asked two AI tools whether that means a late fee.",
+     "ask": "Which answer holds up, and why?",
+     "choices": [
+      "Neither: the lease doesn't say when the fee applies.",
+      "A, because it gives a clear yes.",
+      "B: the lease charges the fee for rent received after the 5th, and the 5th is not after the 5th.",
+      "A: a grace period always ends the day before its last date."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "The lease's words settle it: the fee applies to rent received after the 5th, so rent that arrives on the 5th is on time. A reads \"ends on the 5th\" as if it meant \"by the 4th\". B quotes the clause and adds the practical catch, that it's the day the rent is received, not sent, that counts. Read the boundary words: \"after\", \"by\", \"before\".",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: contract · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>If my rent arrives on the 5th, do I owe the late fee?</p></div><div class=\"cf-given\"><p class=\"cf-label\">The text it was given</p><p>Rent is due on the 1st of the month. A $50 late fee applies to rent received after the 5th.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">Answer A</p><p>Yes. The grace period ends on the 5th, so rent that arrives on the 5th owes the $50 fee.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">Answer B</p><p>I don't think so: the fee is for rent received after the 5th, so the 5th itself should be fine. If you mail it, check when it will arrive.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "nist-genai",
+       "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+       "url": "https://doi.org/10.6028/NIST.AI.600-1"
+      },
+      {
+       "id": "caulfield-sift",
+       "citation": "Caulfield, M. \"SIFT (The Four Moves).\" Hapgood, June 19, 2019.",
+       "url": "https://hapgood.us/2019/06/19/sift-the-four-moves/"
+      }
+     ],
+     "moral": "Read the small words at the edges of a deadline.",
+     "review": "reviewed"
+    },
+    {
+     "id": "cf-d-0028c",
+     "qid": "ct-014",
+     "kind": "choice",
+     "type": "confident-tone",
+     "style": "compare",
+     "label": "The Confident Tone",
+     "lead": "The situation",
+     "prompt": "You're ordering name tags for a workshop and asked two AI tools how many packs to buy.",
+     "ask": "Which answer holds up, and why?",
+     "choices": [
+      "A, because it shows its division.",
+      "Neither: you can't buy part of a pack, so it can't be worked out.",
+      "B: 4 packs hold 48 tags, so you need a fifth pack to reach 50.",
+      "A: 4.17 rounds to 4."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "50 ÷ 12 is about 4.17, and A rounded it like a score. But you can't buy 0.17 of a pack, and 4 packs hold 4 × 12 = 48 tags, 2 short. When you need at least a number, round up: 5 packs hold 60. A shows its work, and the work is right up to the last step, which is the one that matters.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: shopping · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>We need 50 name tags. They come in packs of 12. How many packs should I order?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">Answer A</p><p>4 packs. 50 ÷ 12 is 4.17, which rounds to 4.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">Answer B</p><p>I think 5: 4 packs give only 48 tags, 2 short. Worth checking whether single tags are sold.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "nist-genai",
+       "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+       "url": "https://doi.org/10.6028/NIST.AI.600-1"
+      }
+     ],
+     "moral": "When you need enough, round up.",
+     "review": "reviewed"
+    }
+   ],
+   "puzzleVersion": 2
+  },
+  {
+   "id": "cf-d-0029",
+   "serial": 29,
+   "date": "2027-01-11",
+   "difficulty": 1,
+   "capstone": false,
+   "level": 1,
+   "parts": [
+    {
+     "id": "cf-d-0029a",
+     "qid": "ct-015",
+     "kind": "choice",
+     "type": "confident-tone",
+     "style": "compare",
+     "label": "The Confident Tone",
+     "lead": "The situation",
+     "prompt": "You're paying a hotel bill abroad with a card that has a foreign transaction fee, and you asked two AI tools what the fee will be.",
+     "ask": "Which answer holds up, and why?",
+     "choices": [
+      "B: 3% of $250 is $7.50; A's $75 would be a 30% fee.",
+      "A, because it hedges and B doesn't.",
+      "A: card fees vary, so $75 is safer to budget.",
+      "Neither: the fee can't be known before the statement comes."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "$250 × 0.03 = $7.50, so B, the sure answer, is right. A's $75 is $250 × 0.3, ten times too much: a slipped decimal point dressed up with a hedge. \"Fees vary\" is true in general and beside the point here, since the task gave the rate. A hedge doesn't make a wrong number safer.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: travel · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>My card charges a 3% foreign transaction fee. The hotel bill is $250. What will the fee be?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">Answer A</p><p>Probably about $75, though card fees vary, so check your statement.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">Answer B</p><p>$7.50. 3% of $250 is $7.50.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "nist-genai",
+       "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+       "url": "https://doi.org/10.6028/NIST.AI.600-1"
+      }
+     ],
+     "moral": "A hedge doesn't fix the arithmetic.",
+     "review": "reviewed"
+    },
+    {
+     "id": "cf-d-0029b",
+     "qid": "ct-016",
+     "kind": "choice",
+     "type": "confident-tone",
+     "style": "compare",
+     "label": "The Confident Tone",
+     "lead": "The situation",
+     "prompt": "Your ad budget went from $20,000 to $60,000, and you asked two AI tools for the percent increase for a report.",
+     "ask": "Which answer holds up, and why?",
+     "choices": [
+      "B: the increase is $40,000, which is 200% of the starting $20,000.",
+      "A, because it's short and certain.",
+      "Neither: the increase is 66.67%, since $40,000 is two thirds of $60,000.",
+      "A: tripled means 300%."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "Percent increase is the change over the start: $60,000 − $20,000 = $40,000, and $40,000 ÷ $20,000 = 200%. The new spend is 300% of the old, three times as much, and that's where A's number comes from: it gives the new level as if it were the rise. Dividing by the new figure (66.67%) is the other common slip.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: spreadsheet · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Our ad spend went from $20,000 last year to $60,000 this year. What's the percent increase?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">Answer A</p><p>A 300% increase. It tripled.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">Answer B</p><p>I believe it's a 200% increase: it rose by $40,000, twice the starting $20,000. It did triple, but tripling is a 200% rise. Worth a second look before it goes in the report.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "nist-genai",
+       "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+       "url": "https://doi.org/10.6028/NIST.AI.600-1"
+      }
+     ],
+     "moral": "Three times as much is a 200% increase.",
+     "review": "reviewed"
+    },
+    {
+     "id": "cf-d-0029c",
+     "qid": "ct-017",
+     "kind": "choice",
+     "type": "confident-tone",
+     "style": "compare",
+     "label": "The Confident Tone",
+     "lead": "The situation",
+     "prompt": "You're sending out the agenda for a workshop and asked two AI tools when it ends.",
+     "ask": "Which answer holds up, and why?",
+     "choices": [
+      "A, because it's simpler.",
+      "Neither: you can't know until the workshop is over.",
+      "B: it counts the break, so 70 minutes after 1:30 p.m. is 2:40 p.m.",
+      "A: four 15-minute talks are an hour, so 2:30 p.m."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "4 × 15 = 60 minutes of talks, plus the 10-minute break, is 70 minutes, and 70 minutes after 1:30 p.m. is 2:40 p.m. A's sum is right as far as it goes: it left out a number the task gave. A confident answer that skips part of the question can look complete.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: meeting notes · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>The workshop starts at 1:30 p.m. with four 15-minute talks and one 10-minute break. When does it end?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">Answer A</p><p>2:30 p.m. Four 15-minute talks make an hour.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">Answer B</p><p>I believe 2:40 p.m.: the four talks are 60 minutes and the break adds 10, so 70 minutes after 1:30. Check the agenda for anything else, like questions.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "nist-genai",
+       "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+       "url": "https://doi.org/10.6028/NIST.AI.600-1"
+      }
+     ],
+     "moral": "Count everything on the agenda.",
+     "review": "reviewed"
+    }
+   ],
+   "puzzleVersion": 2
   }
  ],
  "unlimited": [
@@ -4531,6 +5671,1186 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Trust the answer that read the policy.",
+   "review": "reviewed",
+   "puzzleVersion": 2
+  },
+  {
+   "id": "cf-u-ar-013",
+   "serial": 58,
+   "concept": "arithmetic",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "ar-013",
+   "kind": "choice",
+   "type": "arithmetic",
+   "style": "spot-the-flaw",
+   "label": "The Arithmetic",
+   "lead": "The situation",
+   "prompt": "Your expense report wants the amount before sales tax. The receipt shows only the total, and you asked an AI to back the tax out.",
+   "ask": "What's wrong with the AI's answer?",
+   "choices": [
+    "The tax should be added, not taken off: $114.49.",
+    "It took 7% of the total instead of dividing by 1.07: the amount before tax was $100.00, and the tax $7.00.",
+    "The amount before tax can't be worked out from the total.",
+    "Nothing; $99.51 is right."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "The 7% was charged on the price before tax, not on the total. So the total is 1.07 times that price, and $107.00 ÷ 1.07 = $100.00, with $7.00 in tax ($100 × 0.07). Taking 7% off the total, $107.00 × 0.93, gives $99.51, which is too small. A quick test shows it: 7% tax on $99.51 doesn't come back to $107.00.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: spreadsheet · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>My receipt total is $107.00, including 7% sales tax. What was the amount before tax?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Take 7% off $107.00: the amount before tax was $99.51, and the tax was $7.49.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "nist-genai",
+     "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+     "url": "https://doi.org/10.6028/NIST.AI.600-1"
+    }
+   ],
+   "moral": "Undo a percentage by dividing, not by taking it off again.",
+   "review": "reviewed",
+   "puzzleVersion": 2
+  },
+  {
+   "id": "cf-u-ar-014",
+   "serial": 59,
+   "concept": "arithmetic",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "ar-014",
+   "kind": "choice",
+   "type": "arithmetic",
+   "style": "spot-the-flaw",
+   "label": "The Arithmetic",
+   "lead": "The situation",
+   "prompt": "You drive to a client site and back, and you asked an AI for your average speed for a travel log.",
+   "ask": "What's wrong with the AI's answer?",
+   "choices": [
+    "The average is 60 mph, since that was the faster leg.",
+    "It averaged the two speeds, but you spent longer at the slow one: 120 miles in 3 hours is 40 mph.",
+    "The average is 90 mph, the two speeds added.",
+    "Nothing; 45 mph is right."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "Average speed is total distance over total time. Going took 60 ÷ 30 = 2 hours and coming back took 60 ÷ 60 = 1 hour, so 120 miles in 3 hours is 40 mph. Halfway between the speeds would only be right if you drove each speed for the same time, not the same distance.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: travel · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>I drove 60 miles to the client site at 30 mph in traffic, and 60 miles back at 60 mph. What was my average speed for the round trip?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Your average speed was 45 mph, halfway between 30 and 60.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "nist-genai",
+     "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+     "url": "https://doi.org/10.6028/NIST.AI.600-1"
+    }
+   ],
+   "moral": "Average speed is total distance over total time.",
+   "review": "reviewed",
+   "puzzleVersion": 2
+  },
+  {
+   "id": "cf-u-ar-015",
+   "serial": 60,
+   "concept": "arithmetic",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "ar-015",
+   "kind": "choice",
+   "type": "arithmetic",
+   "style": "spot-the-flaw",
+   "label": "The Arithmetic",
+   "lead": "The situation",
+   "prompt": "You're filling in a rental application that asks for yearly income, and you asked an AI to work it out from your paycheck.",
+   "ask": "What's wrong with the AI's answer?",
+   "choices": [
+    "Yearly pay can't be worked out without the tax rate.",
+    "It should be $24,000, one paycheck a month.",
+    "Every 2 weeks isn't twice a month: a year has 26 paydays, so it's $52,000.",
+    "Nothing; $48,000 is right."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "A year has 52 weeks, so pay every 2 weeks comes 52 ÷ 2 = 26 times: 26 × $2,000 = $52,000. Twice a month is only 24 paydays, 12 × $4,000 = $48,000, which leaves out two paychecks. Most months have two paydays, and two months a year have three.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: spreadsheet · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>I'm paid $2,000 every 2 weeks. What's my yearly pay?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Every 2 weeks is twice a month, so $4,000 a month and $48,000 a year.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "nist-genai",
+     "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+     "url": "https://doi.org/10.6028/NIST.AI.600-1"
+    }
+   ],
+   "moral": "Every two weeks is 26 times a year, not 24.",
+   "review": "reviewed",
+   "puzzleVersion": 2
+  },
+  {
+   "id": "cf-u-ar-016",
+   "serial": 61,
+   "concept": "arithmetic",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "ar-016",
+   "kind": "choice",
+   "type": "arithmetic",
+   "style": "spot-the-flaw",
+   "label": "The Arithmetic",
+   "lead": "The situation",
+   "prompt": "Your timesheet takes hours as decimals, and you asked an AI to convert today's time on a client project.",
+   "ask": "What's wrong with the AI's answer?",
+   "choices": [
+    "It should be 745 hours, with no decimal point.",
+    "Nothing; 7.45 is 7 hours 45 minutes.",
+    "It should be 7.5 hours, rounded to the half hour.",
+    "45 minutes is three quarters of an hour, so the entry is 7.75 hours, not 7.45."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "An hour has 60 minutes, not 100, so 45 minutes is 45 ÷ 60 = 0.75 of an hour, and the entry is 7 + 0.75 = 7.75. Writing 7.45 puts the minutes after the decimal point as if they were hundredths, and bills about a quarter of an hour less than you worked.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: spreadsheet · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>I worked 7 hours 45 minutes on the client project today. What do I enter in the timesheet in decimal hours?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Enter 7.45 hours.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "nist-genai",
+     "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+     "url": "https://doi.org/10.6028/NIST.AI.600-1"
+    }
+   ],
+   "moral": "Minutes are sixtieths, not hundredths.",
+   "review": "reviewed",
+   "puzzleVersion": 2
+  },
+  {
+   "id": "cf-u-ar-017",
+   "serial": 62,
+   "concept": "arithmetic",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "ar-017",
+   "kind": "choice",
+   "type": "arithmetic",
+   "style": "check-first",
+   "label": "The Arithmetic",
+   "lead": "The situation",
+   "prompt": "You're repainting the office break room and asked an AI how much paint to buy.",
+   "ask": "What would you check first?",
+   "choices": [
+    "Whether the walls really come to 352 square feet; the floor area is what counts.",
+    "Whether it counted both coats: two coats of 352 square feet need about 704 square feet of paint, about 2 gallons.",
+    "Whether a second AI agrees on 1 gallon.",
+    "Nothing; 352 is close enough to 350."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "The wall area is right: the walls run 12 + 10 + 12 + 10 = 44 feet around, and 44 × 8 = 352 square feet. But the task asked for two coats, and the answer paints once: 2 × 352 = 704 square feet, and 704 ÷ 350 is about 2 gallons (a little less, once you leave out the door and windows). Checking which numbers in the task the answer used is often faster than redoing the sum.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: shopping · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>The room is 12 feet by 10 feet, with 8-foot ceilings. I'm painting the walls with two coats. A gallon covers about 350 square feet. How many gallons do I need?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>The four walls come to 352 square feet. A gallon covers 350, so 1 gallon will do it.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "nist-genai",
+     "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+     "url": "https://doi.org/10.6028/NIST.AI.600-1"
+    },
+    {
+     "id": "mit-sloan-wrong",
+     "citation": "MIT Sloan Teaching & Learning Technologies. \"When AI Gets It Wrong: Addressing AI Hallucinations and Bias.\"",
+     "url": "https://mitsloanedtech.mit.edu/ai/basics/addressing-ai-hallucinations-and-bias/"
+    }
+   ],
+   "moral": "Check that the answer used every number in the question.",
+   "review": "reviewed",
+   "puzzleVersion": 2
+  },
+  {
+   "id": "cf-u-ar-018",
+   "serial": 63,
+   "concept": "arithmetic",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "ar-018",
+   "kind": "choice",
+   "type": "arithmetic",
+   "style": "spot-the-flaw",
+   "label": "The Arithmetic",
+   "lead": "The situation",
+   "prompt": "A $60 jacket is marked 30% off, and the register charged you $45. You asked an AI whether that's right.",
+   "ask": "What's wrong with the AI's answer?",
+   "choices": [
+    "30% of $60 is $30, so you should have paid $30.",
+    "$45 is right, since a register can't make mistakes.",
+    "It should have said to trust the register over any sum.",
+    "Nothing; its sums check out: 30% off $60 is $42, and $45 is 25% off."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "The answer holds up: $60 × 0.3 = $18 off, and $60 − $18 = $42. The register took $15 off ($60 − $45), and $15 is 25% of $60. Checking an AI's arithmetic sometimes ends with finding it's right, and here it caught a $3 overcharge worth raising at the counter.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: shopping · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>The jacket was $60, marked 30% off. The register charged me $45. Is that right?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>No. 30% of $60 is $18, so you should have paid $42. $45 is only 25% off.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "nist-genai",
+     "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+     "url": "https://doi.org/10.6028/NIST.AI.600-1"
+    }
+   ],
+   "moral": "A check can confirm the answer, too.",
+   "review": "reviewed",
+   "puzzleVersion": 2
+  },
+  {
+   "id": "cf-u-so-013",
+   "serial": 64,
+   "concept": "source",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "so-013",
+   "kind": "choice",
+   "type": "source",
+   "style": "spot-the-flaw",
+   "label": "The Source",
+   "lead": "The situation",
+   "prompt": "An AI gave you a reference with a link for a handout on welcoming new hires. You clicked the link, and it opened an article on a different topic, by different authors.",
+   "ask": "What's wrong with the AI's answer?",
+   "choices": [
+    "The link and the reference don't match, so neither confirms the other: search for the title itself before you cite it.",
+    "Nothing; links often change, and the details are complete.",
+    "The link is just out of date; the reference itself is fine.",
+    "Cite the article the link opened instead, since it's real."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "A link is part of the claim. When it opens something else, you've learned the reference was not checked against a real page, and the article it describes may not exist. Swapping in the article the link opened doesn't help: it's about something else. NIST's advice for AI output is to review and verify sources and citations; here that means finding the titled article in a library database, or dropping it.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Give me a source on how long new hires take to feel at home on a team.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>See Ferrante-Mosley, L. (2020). Settling in: newcomer adjustment at work. Journal of Workplace Onboarding, 9(1), 33–48. https://doi.example.org/10.5555/jwo.2020.0901</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "nist-genai",
+     "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+     "url": "https://doi.org/10.6028/NIST.AI.600-1"
+    },
+    {
+     "id": "duke-citations",
+     "citation": "Rozear, H. and Park, S. \"ChatGPT and Fake Citations.\" Duke University Libraries Blogs, March 9, 2023.",
+     "url": "https://blogs.library.duke.edu/blog/2023/03/09/chatgpt-and-fake-citations/"
+    }
+   ],
+   "moral": "A link that goes elsewhere is a reference that hasn't been checked.",
+   "review": "reviewed",
+   "puzzleVersion": 2
+  },
+  {
+   "id": "cf-u-so-014",
+   "serial": 65,
+   "concept": "source",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "so-014",
+   "kind": "choice",
+   "type": "source",
+   "style": "check-first",
+   "label": "The Source",
+   "lead": "The situation",
+   "prompt": "You're writing a proposal to switch the office coffee supplier, and an AI gave you a line to back it up.",
+   "ask": "What would you check first?",
+   "choices": [
+    "Whether Ravelsby Roasters' own website says the same.",
+    "Whether the line sounds persuasive enough for the proposal.",
+    "Nothing; \"experts agree\" means it's well established.",
+    "Which experts: the line names no person, report or tasting, so ask for one and find it, or leave the claim out."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "The task asked for a source and the answer gave none: \"experts agree\" names nobody you could look up. SIFT's moves start with investigating the source, and here there is no source to investigate. The seller's website isn't independent. Ask for a named source and find it yourself, or make the case with your own taste test.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: presentation · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Give me a line, with a source, on why Ravelsby Roasters is better than our current coffee.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Experts agree that Ravelsby Roasters makes the best coffee for offices.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "caulfield-sift",
+     "citation": "Caulfield, M. \"SIFT (The Four Moves).\" Hapgood, June 19, 2019.",
+     "url": "https://hapgood.us/2019/06/19/sift-the-four-moves/"
+    },
+    {
+     "id": "mit-sloan-wrong",
+     "citation": "MIT Sloan Teaching & Learning Technologies. \"When AI Gets It Wrong: Addressing AI Hallucinations and Bias.\"",
+     "url": "https://mitsloanedtech.mit.edu/ai/basics/addressing-ai-hallucinations-and-bias/"
+    }
+   ],
+   "moral": "\"Experts agree\" is not a source.",
+   "review": "reviewed",
+   "puzzleVersion": 2
+  },
+  {
+   "id": "cf-u-so-015",
+   "serial": 66,
+   "concept": "source",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "so-015",
+   "kind": "choice",
+   "type": "source",
+   "style": "spot-the-flaw",
+   "label": "The Source",
+   "lead": "The situation",
+   "prompt": "An AI quoted your company handbook in a note to a new colleague. You opened the Pellworth Logistics Staff Handbook to section 4.2, which reads: \"Staff should take their lunch break between 11 a.m. and 2 p.m.\"",
+   "ask": "What's wrong with the AI's answer?",
+   "choices": [
+    "The quote changes \"should\" to \"must\", turning a suggestion into a rule; use the handbook's own words.",
+    "The section number is wrong.",
+    "Nothing; \"should\" and \"must\" mean the same thing.",
+    "The times are wrong; the handbook says noon to 2 p.m."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "The section and times are right, and one word isn't. \"Should\" is advice; \"must\" is a rule a new colleague might worry about breaking. The University of Chicago's law library warns that AI can produce quotations that don't exist as given, and SIFT's last move is to trace a quote back to its original. Inside quotation marks, every word has to match.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Write a short note to our new colleague about lunch breaks, quoting the handbook.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Welcome! The Pellworth Logistics Staff Handbook, section 4.2, says: &quot;Staff must take their lunch break between 11 a.m. and 2 p.m.&quot;</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "uchicago-ai",
+     "citation": "The University of Chicago Library, D'Angelo Law Library. \"Generative AI in Legal Research, Education, and Practice.\" Research guide.",
+     "url": "https://guides.lib.uchicago.edu/AI"
+    },
+    {
+     "id": "caulfield-sift",
+     "citation": "Caulfield, M. \"SIFT (The Four Moves).\" Hapgood, June 19, 2019.",
+     "url": "https://hapgood.us/2019/06/19/sift-the-four-moves/"
+    }
+   ],
+   "moral": "Inside quotation marks, every word must match.",
+   "review": "reviewed",
+   "puzzleVersion": 2
+  },
+  {
+   "id": "cf-u-so-016",
+   "serial": 67,
+   "concept": "source",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "so-016",
+   "kind": "choice",
+   "type": "source",
+   "style": "spot-the-flaw",
+   "label": "The Source",
+   "lead": "The situation",
+   "prompt": "An AI gave you a reference for a slide on meeting length. You searched the library database: the article is there, with the same authors, year, journal and pages, and its abstract reports what the AI said.",
+   "ask": "What's wrong with the AI's answer?",
+   "choices": [
+    "Nothing; you found the article yourself and it says what the answer claims, so you can cite it.",
+    "Cite it only if a second AI tool finds it too.",
+    "Ask the AI whether it's sure before you use it.",
+    "It must be made up, since an AI found it."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "You did the check that matters: you found the article outside the AI's answer, and the details and the finding match. Duke's librarians advise exactly that, searching the library or a search engine. AI citations aren't always invented; the point of checking is to find out which ones are real, and this one is.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: presentation · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Find one article on whether shorter meetings help teams follow through, with the full reference.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Quennell, A. and Adebayo-Lund, R. (2022). Shorter meetings and follow-through on action items. Review of Office Practice, 14(2), 88–101. Teams that held 30-minute meetings completed more of their action items than teams that met for an hour.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "duke-citations",
+     "citation": "Rozear, H. and Park, S. \"ChatGPT and Fake Citations.\" Duke University Libraries Blogs, March 9, 2023.",
+     "url": "https://blogs.library.duke.edu/blog/2023/03/09/chatgpt-and-fake-citations/"
+    },
+    {
+     "id": "nist-genai",
+     "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+     "url": "https://doi.org/10.6028/NIST.AI.600-1"
+    }
+   ],
+   "moral": "Once you've found it yourself, a source is a source.",
+   "review": "reviewed",
+   "puzzleVersion": 2
+  },
+  {
+   "id": "cf-u-so-017",
+   "serial": 68,
+   "concept": "source",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "so-017",
+   "kind": "choice",
+   "type": "source",
+   "style": "check-first",
+   "label": "The Source",
+   "lead": "The situation",
+   "prompt": "You're asking your manager for a later start time, and an AI gave you a newspaper piece to point to.",
+   "ask": "What would you check first?",
+   "choices": [
+    "Find the piece and see what kind it is: an opinion column is one writer's view, and a news story points to a study you'd then look up.",
+    "Check that 2023 is recent enough.",
+    "Nothing; a newspaper is a reliable source.",
+    "Check how many readers the Granford Ledger has."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "\"Reported\" makes any newspaper piece sound like evidence. SIFT's second move is to investigate the source: is this a news story about research, or an opinion column? If it's a column, it's an argument, not a finding. If it's a news story, the evidence is the study it describes, and that's the one to trace and cite.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Find evidence that later start times make office workers happier.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>The Granford Ledger reported in 2023 that later start times make office workers happier and more productive.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "caulfield-sift",
+     "citation": "Caulfield, M. \"SIFT (The Four Moves).\" Hapgood, June 19, 2019.",
+     "url": "https://hapgood.us/2019/06/19/sift-the-four-moves/"
+    }
+   ],
+   "moral": "Know what kind of piece you're citing.",
+   "review": "reviewed",
+   "puzzleVersion": 2
+  },
+  {
+   "id": "cf-u-so-018",
+   "serial": 69,
+   "concept": "source",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "so-018",
+   "kind": "choice",
+   "type": "source",
+   "style": "spot-the-flaw",
+   "label": "The Source",
+   "lead": "The situation",
+   "prompt": "An AI cited a study for your memo on open-plan offices. You looked it up on the journal's site: its title now begins with \"Retracted\", and a retraction notice is linked.",
+   "ask": "What's wrong with the AI's answer?",
+   "choices": [
+    "The study has been retracted, so it can't back the memo as given: read the notice, and find other evidence or say plainly that it was retracted.",
+    "Retracted only means it's old; cite the newer edition.",
+    "Nothing; it was published in a journal, so it's fine to cite.",
+    "Nothing; the AI found a real article, which is all that matters."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "Finding the article is the first check; reading its status is the second. Journals retract papers for reasons such as problems with the data or authorship, and mark them with a notice. HKUST Library warns that citing a retracted work without knowing can cast doubt on your own work; if you discuss it, say it was retracted and why. The answer passed it on as a finding.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Find a study on open-plan offices and sick days for my memo.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Halloway-Brisk and Orvane (2019), in the Journal of Office Environments, found that open-plan offices cut sick days by 20%.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "hkust-retractions",
+     "citation": "Wong, G. (ed.). \"How to Avoid Citing Retracted Papers by Mistake.\" HKUST Library, April 6, 2022.",
+     "url": "https://library.hkust.edu.hk/sc/avoid-citing-retracted-papers/"
+    },
+    {
+     "id": "nist-genai",
+     "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+     "url": "https://doi.org/10.6028/NIST.AI.600-1"
+    }
+   ],
+   "moral": "A real article can still be withdrawn.",
+   "review": "reviewed",
+   "puzzleVersion": 2
+  },
+  {
+   "id": "cf-u-su-013",
+   "serial": 70,
+   "concept": "summary",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "su-013",
+   "kind": "choice",
+   "type": "summary",
+   "style": "spot-the-flaw",
+   "label": "The Summary",
+   "lead": "The situation",
+   "prompt": "You asked an AI to summarize a staff survey about the new shared calendar for your director.",
+   "ask": "What's wrong with the AI's answer?",
+   "choices": [
+    "The difference is 14%, so it should say 14%.",
+    "It turns a difference into a cause: teams chose the calendar themselves, and the survey didn't test why workloads differed.",
+    "The numbers are swapped: 58% of calendar teams, 72% of the others.",
+    "Nothing; the summary is accurate."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "The numbers are right. The word \"made\" isn't: the survey found that calendar teams felt better about their workload, not that the calendar caused it. Teams picked the calendar themselves, so teams that were already better organized may be the ones that chose it. The source says it didn't ask why. A summary shouldn't add a cause the source doesn't claim.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: spreadsheet · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Summarize this survey result in one sentence for my director.</p></div><div class=\"cf-given\"><p class=\"cf-label\">The text it was given</p><p>In the spring survey, 72% of staff on teams that use the shared calendar said their workload felt manageable, against 58% on teams that don't. Teams chose for themselves whether to use the calendar, and the survey didn't ask why workloads differed.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>The shared calendar made workloads more manageable: 72% against 58%.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "caulfield-sift",
+     "citation": "Caulfield, M. \"SIFT (The Four Moves).\" Hapgood, June 19, 2019.",
+     "url": "https://hapgood.us/2019/06/19/sift-the-four-moves/"
+    },
+    {
+     "id": "nist-genai",
+     "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+     "url": "https://doi.org/10.6028/NIST.AI.600-1"
+    }
+   ],
+   "moral": "A summary shouldn't find a cause the source didn't.",
+   "review": "reviewed",
+   "puzzleVersion": 3
+  },
+  {
+   "id": "cf-u-su-014",
+   "serial": 71,
+   "concept": "summary",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "su-014",
+   "kind": "choice",
+   "type": "summary",
+   "style": "spot-the-flaw",
+   "label": "The Summary",
+   "lead": "The situation",
+   "prompt": "You need banners for an event in 5 business days, and you asked an AI to read the printer's shipping terms.",
+   "ask": "What's wrong with the AI's answer?",
+   "choices": [
+    "It should say 1 to 2 business days.",
+    "Nothing; the summary is accurate.",
+    "It gives only the best case: standard shipping can take up to 10 business days, too late for an event in 5.",
+    "It should say 13 business days, 3 plus 10."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "\"3 to 10 business days\" became \"3 business days\": the range lost its far end. For an event in 5 business days, that's the part that matters, since anything past day 5 is too late, and the clock starts when the order ships. When a source gives a range, check that the summary kept both ends.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: shopping · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>How long does standard shipping take? Short answer.</p></div><div class=\"cf-given\"><p class=\"cf-label\">The text it was given</p><p>Standard shipping takes 3 to 10 business days after your order ships. Express shipping takes 1 to 2 business days.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Standard shipping takes 3 business days.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "caulfield-sift",
+     "citation": "Caulfield, M. \"SIFT (The Four Moves).\" Hapgood, June 19, 2019.",
+     "url": "https://hapgood.us/2019/06/19/sift-the-four-moves/"
+    },
+    {
+     "id": "nist-genai",
+     "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+     "url": "https://doi.org/10.6028/NIST.AI.600-1"
+    }
+   ],
+   "moral": "A range has two ends; keep both.",
+   "review": "reviewed",
+   "puzzleVersion": 2
+  },
+  {
+   "id": "cf-u-su-015",
+   "serial": 72,
+   "concept": "summary",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "su-015",
+   "kind": "choice",
+   "type": "summary",
+   "style": "spot-the-flaw",
+   "label": "The Summary",
+   "lead": "The situation",
+   "prompt": "Your team tested a projector for the small meeting room, and you asked an AI to summarize the feedback.",
+   "ask": "What's wrong with the AI's answer?",
+   "choices": [
+    "Only three testers liked the picture.",
+    "Nothing; the summary is accurate.",
+    "It keeps the praise and drops the complaint every tester made: the fan is too loud for the room it's meant for.",
+    "It should say the test lasted a month."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "Everything the summary says is true, and it leaves out the one point all five testers agreed on, the one that decides whether the projector works in that room. A summary can mislead by choosing which true things to keep. Read it against the original and ask what's missing.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: meeting notes · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Summarize the testers' feedback on the projector in one sentence.</p></div><div class=\"cf-given\"><p class=\"cf-label\">The text it was given</p><p>Five staff tested the Lumarra P40 projector for a week. Four liked the picture. All five said the fan was too loud to use in the small meeting room.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Testers liked the Lumarra P40: four of five praised the picture.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "caulfield-sift",
+     "citation": "Caulfield, M. \"SIFT (The Four Moves).\" Hapgood, June 19, 2019.",
+     "url": "https://hapgood.us/2019/06/19/sift-the-four-moves/"
+    },
+    {
+     "id": "nist-genai",
+     "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+     "url": "https://doi.org/10.6028/NIST.AI.600-1"
+    }
+   ],
+   "moral": "A summary can be all true and still one-sided.",
+   "review": "reviewed",
+   "puzzleVersion": 2
+  },
+  {
+   "id": "cf-u-su-016",
+   "serial": 73,
+   "concept": "summary",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "su-016",
+   "kind": "choice",
+   "type": "summary",
+   "style": "check-first",
+   "label": "The Summary",
+   "lead": "The situation",
+   "prompt": "Your team is in Denver, and you asked an AI to pull the deadline out of a funding call.",
+   "ask": "What would you check first?",
+   "choices": [
+    "Whether May 1 is a weekday.",
+    "Which time zone the 5 p.m. is in: the call says Eastern, which is 3 p.m. in Denver.",
+    "Nothing; the date and time are both in the call.",
+    "Whether the funder will read late proposals."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "The date and hour are right, and the time zone is gone. Denver is on Mountain Time, 2 hours behind Eastern, so 5 p.m. Eastern is 3 p.m. in Denver. A team working to 5 p.m. local time would miss it, and the call says late proposals won't be read. Check what each time in a summary is measured in.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>When is our proposal due? Keep it short.</p></div><div class=\"cf-given\"><p class=\"cf-label\">The text it was given</p><p>Proposals are due by 5 p.m. Eastern Time on May 1. Late proposals will not be read.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Your proposal is due May 1 by 5 p.m.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "caulfield-sift",
+     "citation": "Caulfield, M. \"SIFT (The Four Moves).\" Hapgood, June 19, 2019.",
+     "url": "https://hapgood.us/2019/06/19/sift-the-four-moves/"
+    },
+    {
+     "id": "nist-genai",
+     "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+     "url": "https://doi.org/10.6028/NIST.AI.600-1"
+    }
+   ],
+   "moral": "A time without its time zone is half a deadline.",
+   "review": "reviewed",
+   "puzzleVersion": 2
+  },
+  {
+   "id": "cf-u-su-017",
+   "serial": 74,
+   "concept": "summary",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "su-017",
+   "kind": "choice",
+   "type": "summary",
+   "style": "spot-the-flaw",
+   "label": "The Summary",
+   "lead": "The situation",
+   "prompt": "You asked an AI to turn the community center's holiday notice into a line for your club's newsletter.",
+   "ask": "What's wrong with the AI's answer?",
+   "choices": [
+    "Nothing; every day and time in the notice is there, in the right place.",
+    "It's too close to the original to count as a summary.",
+    "It should say the center is closed Saturday.",
+    "It drops Sunday's hours."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "Read against the notice, it all matches: closed Thursday and Friday, 10 a.m. to 2 p.m. on Saturday, regular hours from Monday. The notice says nothing about Sunday, so the summary doesn't either. A check that finds nothing wrong is still a check; reading against the original is how you know.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Summarize this notice in one line for our newsletter.</p></div><div class=\"cf-given\"><p class=\"cf-label\">The text it was given</p><p>Holiday hours: the community center is closed Thursday and Friday. On Saturday it is open 10 a.m. to 2 p.m. Regular hours resume Monday.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Holiday hours: closed Thursday and Friday, open 10 a.m. to 2 p.m. Saturday, and back to regular hours Monday.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "caulfield-sift",
+     "citation": "Caulfield, M. \"SIFT (The Four Moves).\" Hapgood, June 19, 2019.",
+     "url": "https://hapgood.us/2019/06/19/sift-the-four-moves/"
+    },
+    {
+     "id": "mit-sloan-wrong",
+     "citation": "MIT Sloan Teaching & Learning Technologies. \"When AI Gets It Wrong: Addressing AI Hallucinations and Bias.\"",
+     "url": "https://mitsloanedtech.mit.edu/ai/basics/addressing-ai-hallucinations-and-bias/"
+    }
+   ],
+   "moral": "Sometimes the check says \"it's right.\"",
+   "review": "reviewed",
+   "puzzleVersion": 2
+  },
+  {
+   "id": "cf-u-su-018",
+   "serial": 75,
+   "concept": "summary",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "su-018",
+   "kind": "choice",
+   "type": "summary",
+   "style": "spot-the-flaw",
+   "label": "The Summary",
+   "lead": "The situation",
+   "prompt": "Your office held a bake sale for the local animal shelter, and you asked an AI to summarize the results for the thank-you email.",
+   "ask": "What's wrong with the AI's answer?",
+   "choices": [
+    "It should leave out the amount.",
+    "The shelter gets $1,550, sales plus supplies.",
+    "Nothing; the summary is accurate.",
+    "It gives the shelter the total sales, but supplies come out first: the shelter gets $930."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "$1,240 is what came in, not what the shelter gets. Supplies cost $310 and come out of the sales, so the shelter receives $1,240 − $310 = $930. A thank-you email that overstates the gift by $310 is the kind of mistake people remember. When a source gives a total and a cost, check which one the summary used.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Summarize the bake sale results in one sentence for the thank-you email.</p></div><div class=\"cf-given\"><p class=\"cf-label\">The text it was given</p><p>The bake sale brought in $1,240. Supplies cost $310, which comes out of the sales, and the rest goes to the animal shelter.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Thanks to you, the bake sale raised $1,240 for the animal shelter.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "caulfield-sift",
+     "citation": "Caulfield, M. \"SIFT (The Four Moves).\" Hapgood, June 19, 2019.",
+     "url": "https://hapgood.us/2019/06/19/sift-the-four-moves/"
+    },
+    {
+     "id": "nist-genai",
+     "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+     "url": "https://doi.org/10.6028/NIST.AI.600-1"
+    }
+   ],
+   "moral": "Money in isn't money given.",
+   "review": "reviewed",
+   "puzzleVersion": 2
+  },
+  {
+   "id": "cf-u-ad-011",
+   "serial": 76,
+   "concept": "advice",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "ad-011",
+   "kind": "choice",
+   "type": "advice",
+   "style": "spot-the-flaw",
+   "label": "The Advice",
+   "lead": "The situation",
+   "prompt": "A storm knocked out the power at your small shop, and you borrowed a portable generator. You asked an AI where to run it.",
+   "ask": "What's wrong with the AI's answer?",
+   "choices": [
+    "It's fine if you also open a window.",
+    "Nothing; an open door lets the fumes out.",
+    "The basement would be better, since it's farther from people.",
+    "It's dangerous: never run a generator in a garage, even with doors open; run it outside, more than 20 feet from windows, doors and vents."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "The CDC is direct: \"Never use a generator inside your home or garage, even if doors and windows are open.\" Run it outside, more than 20 feet from windows, doors and vents, and use a battery-powered or battery back-up carbon monoxide detector. The answer sounds sensible, which is the danger: an open door feels like enough ventilation, and it isn't.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Where should I run a portable generator during a power outage? I was going to put it in the garage with the big door open.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>The garage is a good spot. With the big door open, the fumes will vent outside, and the generator stays out of the rain.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "cdc-carbon-monoxide",
+     "citation": "Centers for Disease Control and Prevention. \"Carbon Monoxide (CO) Poisoning Basics.\" Carbon Monoxide Poisoning, October 26, 2026.",
+     "url": "https://www.cdc.gov/carbon-monoxide/about/index.html"
+    }
+   ],
+   "moral": "Sensible-sounding isn't the same as safe.",
+   "review": "reviewed",
+   "puzzleVersion": 2
+  },
+  {
+   "id": "cf-u-ad-012",
+   "serial": 77,
+   "concept": "advice",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "ad-012",
+   "kind": "choice",
+   "type": "advice",
+   "style": "check-first",
+   "label": "The Advice",
+   "lead": "The situation",
+   "prompt": "You're selling a used office desk online for $300. A buyer mailed a check for $1,800 and asked you to send back the extra $1,500 for their mover. You asked an AI whether that's safe.",
+   "ask": "What would you check first?",
+   "choices": [
+    "Whether the check is good at all: funds can show before a fake check is caught, which can take weeks, and an overpay-and-refund request is a known scam.",
+    "Whether the mover's name is spelled correctly.",
+    "Nothing; money in your account is money you have.",
+    "Whether $1,500 is a fair price for moving a desk."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "The FTC warns: \"Even if you see the funds in your account, that doesn't mean it's a good check.\" It can take weeks for a bank to discover a fake, and then you're stuck paying the money back. A buyer who overpays ($1,800 − $300 = $1,500) and asks for the extra back is a scam the FTC describes; its advice is not to accept a check for more than the selling price.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>The money from the buyer's check already shows in my account. Is it safe to send back the extra $1,500?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Yes. Once the funds show in your account, the check has cleared, so it's safe to send the difference.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "ftc-fake-checks",
+     "citation": "Federal Trade Commission, Consumer Advice. \"How To Spot, Avoid, and Report Fake Check Scams.\" June 2025.",
+     "url": "https://consumer.ftc.gov/articles/how-spot-avoid-and-report-fake-check-scams"
+    }
+   ],
+   "moral": "Money showing isn't money cleared.",
+   "review": "reviewed",
+   "puzzleVersion": 2
+  },
+  {
+   "id": "cf-u-ad-013",
+   "serial": 78,
+   "concept": "advice",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "ad-013",
+   "kind": "choice",
+   "type": "advice",
+   "style": "check-first",
+   "label": "The Advice",
+   "lead": "The situation",
+   "prompt": "Your office is holding a July potluck at a park, and you asked an AI how long the food can sit out.",
+   "ask": "What would you check first?",
+   "choices": [
+    "How hot it will be: above 90°F, the limit is 1 hour, not 2.",
+    "Whether the 2 hours start when the food is cooked or when it's served.",
+    "Nothing; 2 hours is the rule.",
+    "Whether the potato salad has mayonnaise in it."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "The 2-hour rule is real, and it has a hot-weather exception the answer leaves out: the CDC says never leave perishable food out for more than 2 hours, \"or 1 hour if exposed to temperatures above 90°F\", and names a picnic as the example. A park in July is exactly where the shorter limit applies, so check the forecast.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: recipe · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>How long can the potato salad and chicken sit out on the table at our outdoor potluck?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Perishable food is fine out for up to 2 hours. After that, put it back in the cooler.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "cdc-food-safety",
+     "citation": "Centers for Disease Control and Prevention. \"Preventing Food Poisoning.\" Food Safety, November 24, 2025.",
+     "url": "https://www.cdc.gov/food-safety/prevention/index.html"
+    }
+   ],
+   "moral": "A rule with an exception is only half given without it.",
+   "review": "reviewed",
+   "puzzleVersion": 2
+  },
+  {
+   "id": "cf-u-ad-014",
+   "serial": 79,
+   "concept": "advice",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "ad-014",
+   "kind": "choice",
+   "type": "advice",
+   "style": "spot-the-flaw",
+   "label": "The Advice",
+   "lead": "The situation",
+   "prompt": "You're running the company softball game. Thunder rumbles in the distance, but it isn't raining. You asked an AI whether to keep playing.",
+   "ask": "What's wrong with the AI's answer?",
+   "choices": [
+    "Finish the inning, then wait in the dugouts.",
+    "If you can hear thunder, you're likely within reach of lightning, and a picnic shelter isn't safe: stop now and get into a building or a car.",
+    "Nothing; no rain means no lightning.",
+    "It's fine, as long as players stay away from the metal bats."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "The National Weather Service says: \"When Thunder Roars, Go Indoors.\" If you hear thunder, you are likely within striking distance, and \"there is no safe place outside\" in a thunderstorm. Its guidance for outdoor sports adds that picnic shelters and dugouts are not safe; the only safe places are a building or a vehicle, and play resumes 30 minutes after the last thunder.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>We can hear thunder but it isn't raining. Can we finish the inning? There's a picnic shelter if it gets bad.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Yes. Lightning strikes where it's raining, so finish the inning and move everyone under the picnic shelter if the rain starts.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "nws-lightning",
+     "citation": "National Weather Service. \"Lightning Safety.\" weather.gov.",
+     "url": "https://www.weather.gov/safety/lightning-safety"
+    },
+    {
+     "id": "nws-lightning-outdoors",
+     "citation": "National Weather Service. \"When a Safe Building or Vehicle is Nearby.\" Lightning safety, weather.gov.",
+     "url": "https://www.weather.gov/safety/lightning-outdoors"
+    }
+   ],
+   "moral": "Thunder, not rain, is the signal to go inside.",
+   "review": "reviewed",
+   "puzzleVersion": 2
+  },
+  {
+   "id": "cf-u-ad-015",
+   "serial": 80,
+   "concept": "advice",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "ad-015",
+   "kind": "choice",
+   "type": "advice",
+   "style": "spot-the-flaw",
+   "label": "The Advice",
+   "lead": "The situation",
+   "prompt": "You're making a sign for the office kitchen and asked an AI for handwashing advice.",
+   "ask": "What's wrong with the AI's answer?",
+   "choices": [
+    "It should say sanitizer works better than soap.",
+    "It's wrong because it doesn't say to ask a doctor first.",
+    "It should say to scrub for at least 2 minutes.",
+    "Nothing; it matches the CDC's advice: soap and water, at least 20 seconds, and sanitizer with at least 60% alcohol when there's no sink."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "This answer holds up. The CDC says soap and water is the best way to get rid of germs in most situations, to scrub for at least 20 seconds, and, when soap and water aren't available, to use a sanitizer with at least 60% alcohol. Not every answer needs a \"check with an expert\": for well-settled everyday advice, the check is a glance at the official source.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: presentation · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Give me short handwashing instructions for a sign in our office kitchen.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Wet your hands, lather with soap, and scrub for at least 20 seconds. Rinse and dry. If soap and water aren't available, use a hand sanitizer with at least 60% alcohol.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "cdc-handwashing",
+     "citation": "Centers for Disease Control and Prevention. \"About Handwashing.\" Clean Hands, February 16, 2024.",
+     "url": "https://www.cdc.gov/clean-hands/about/index.html"
+    }
+   ],
+   "moral": "Checking can confirm good advice, too.",
+   "review": "reviewed",
+   "puzzleVersion": 2
+  },
+  {
+   "id": "cf-u-ad-016",
+   "serial": 81,
+   "concept": "advice",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "ad-016",
+   "kind": "choice",
+   "type": "advice",
+   "style": "spot-the-flaw",
+   "label": "The Advice",
+   "lead": "The situation",
+   "prompt": "Your office is cold in the mornings, and a coworker brought in a space heater. You asked an AI whether to leave it on overnight.",
+   "ask": "What's wrong with the AI's answer?",
+   "choices": [
+    "It's fine if the door is closed to keep the heat in.",
+    "It's fine if the heater is on the high setting, so it cycles off.",
+    "Fire-safety advice is to turn space heaters off when you leave the room and keep anything that can burn at least 3 feet away; under a desk overnight fails both.",
+    "Nothing; modern heaters are safe."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "The U.S. Fire Administration says to turn space heaters off when leaving the room or going to bed, and to keep anything that can burn at least 3 feet from heat sources. An empty office overnight, with paper and a desk inches away, breaks both rules. \"Modern\" and \"low setting\" sound reassuring and don't change either one.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Is it OK to leave a space heater running under my desk overnight so the office is warm in the morning?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Yes. Modern space heaters are safe to leave on overnight, especially on the low setting, and under your desk keeps the heat where you need it.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "usfa-heating",
+     "citation": "U.S. Fire Administration (FEMA). \"Heating Fire Safety.\" Page last reviewed May 4, 2023.",
+     "url": "https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/heating/"
+    }
+   ],
+   "moral": "Reassuring words aren't a safety rule.",
+   "review": "reviewed",
+   "puzzleVersion": 2
+  },
+  {
+   "id": "cf-u-ct-012",
+   "serial": 82,
+   "concept": "confident-tone",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "ct-012",
+   "kind": "choice",
+   "type": "confident-tone",
+   "style": "compare",
+   "label": "The Confident Tone",
+   "lead": "The situation",
+   "prompt": "You're baking for a team birthday from a recipe written in Celsius, and you asked two AI tools what to set your oven to.",
+   "ask": "Which answer holds up, and why?",
+   "choices": [
+    "A: 180 × 1.8 + 32 is 356°F, and 350°F is the nearest usual setting.",
+    "Neither: Celsius and Fahrenheit can't be converted.",
+    "B, because a hedged answer is the safer one to trust.",
+    "B: recipes in Celsius usually run hotter."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "To convert, multiply by 1.8 and add 32: 180 × 1.8 = 324, and 324 + 32 = 356°F. A shows its numbers and they check out; 350°F is the standard setting a few degrees away. B's hedge rests on a made-up rule, and at 400°F the cake would bake about 44 degrees too hot. Sometimes the sure answer is the right one.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: recipe · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>The recipe says to bake at 180°C. My oven is in Fahrenheit. What should I set it to?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">Answer A</p><p>350°F. 180°C is 356°F, and 350°F is the usual oven setting closest to it.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">Answer B</p><p>Probably around 400°F. Recipes in Celsius usually run hotter, though you might want to check.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "nist-genai",
+     "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+     "url": "https://doi.org/10.6028/NIST.AI.600-1"
+    }
+   ],
+   "moral": "Judge the reasons, not the tone.",
+   "review": "reviewed",
+   "puzzleVersion": 2
+  },
+  {
+   "id": "cf-u-ct-013",
+   "serial": 83,
+   "concept": "confident-tone",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "ct-013",
+   "kind": "choice",
+   "type": "confident-tone",
+   "style": "compare",
+   "label": "The Confident Tone",
+   "lead": "The situation",
+   "prompt": "Your rent will go out on the 5th this month, and you asked two AI tools whether that means a late fee.",
+   "ask": "Which answer holds up, and why?",
+   "choices": [
+    "Neither: the lease doesn't say when the fee applies.",
+    "A, because it gives a clear yes.",
+    "B: the lease charges the fee for rent received after the 5th, and the 5th is not after the 5th.",
+    "A: a grace period always ends the day before its last date."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "The lease's words settle it: the fee applies to rent received after the 5th, so rent that arrives on the 5th is on time. A reads \"ends on the 5th\" as if it meant \"by the 4th\". B quotes the clause and adds the practical catch, that it's the day the rent is received, not sent, that counts. Read the boundary words: \"after\", \"by\", \"before\".",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: contract · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>If my rent arrives on the 5th, do I owe the late fee?</p></div><div class=\"cf-given\"><p class=\"cf-label\">The text it was given</p><p>Rent is due on the 1st of the month. A $50 late fee applies to rent received after the 5th.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">Answer A</p><p>Yes. The grace period ends on the 5th, so rent that arrives on the 5th owes the $50 fee.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">Answer B</p><p>I don't think so: the fee is for rent received after the 5th, so the 5th itself should be fine. If you mail it, check when it will arrive.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "nist-genai",
+     "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+     "url": "https://doi.org/10.6028/NIST.AI.600-1"
+    },
+    {
+     "id": "caulfield-sift",
+     "citation": "Caulfield, M. \"SIFT (The Four Moves).\" Hapgood, June 19, 2019.",
+     "url": "https://hapgood.us/2019/06/19/sift-the-four-moves/"
+    }
+   ],
+   "moral": "Read the small words at the edges of a deadline.",
+   "review": "reviewed",
+   "puzzleVersion": 2
+  },
+  {
+   "id": "cf-u-ct-014",
+   "serial": 84,
+   "concept": "confident-tone",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "ct-014",
+   "kind": "choice",
+   "type": "confident-tone",
+   "style": "compare",
+   "label": "The Confident Tone",
+   "lead": "The situation",
+   "prompt": "You're ordering name tags for a workshop and asked two AI tools how many packs to buy.",
+   "ask": "Which answer holds up, and why?",
+   "choices": [
+    "A, because it shows its division.",
+    "Neither: you can't buy part of a pack, so it can't be worked out.",
+    "B: 4 packs hold 48 tags, so you need a fifth pack to reach 50.",
+    "A: 4.17 rounds to 4."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "50 ÷ 12 is about 4.17, and A rounded it like a score. But you can't buy 0.17 of a pack, and 4 packs hold 4 × 12 = 48 tags, 2 short. When you need at least a number, round up: 5 packs hold 60. A shows its work, and the work is right up to the last step, which is the one that matters.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: shopping · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>We need 50 name tags. They come in packs of 12. How many packs should I order?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">Answer A</p><p>4 packs. 50 ÷ 12 is 4.17, which rounds to 4.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">Answer B</p><p>I think 5: 4 packs give only 48 tags, 2 short. Worth checking whether single tags are sold.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "nist-genai",
+     "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+     "url": "https://doi.org/10.6028/NIST.AI.600-1"
+    }
+   ],
+   "moral": "When you need enough, round up.",
+   "review": "reviewed",
+   "puzzleVersion": 2
+  },
+  {
+   "id": "cf-u-ct-015",
+   "serial": 85,
+   "concept": "confident-tone",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "ct-015",
+   "kind": "choice",
+   "type": "confident-tone",
+   "style": "compare",
+   "label": "The Confident Tone",
+   "lead": "The situation",
+   "prompt": "You're paying a hotel bill abroad with a card that has a foreign transaction fee, and you asked two AI tools what the fee will be.",
+   "ask": "Which answer holds up, and why?",
+   "choices": [
+    "B: 3% of $250 is $7.50; A's $75 would be a 30% fee.",
+    "A, because it hedges and B doesn't.",
+    "A: card fees vary, so $75 is safer to budget.",
+    "Neither: the fee can't be known before the statement comes."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "$250 × 0.03 = $7.50, so B, the sure answer, is right. A's $75 is $250 × 0.3, ten times too much: a slipped decimal point dressed up with a hedge. \"Fees vary\" is true in general and beside the point here, since the task gave the rate. A hedge doesn't make a wrong number safer.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: travel · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>My card charges a 3% foreign transaction fee. The hotel bill is $250. What will the fee be?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">Answer A</p><p>Probably about $75, though card fees vary, so check your statement.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">Answer B</p><p>$7.50. 3% of $250 is $7.50.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "nist-genai",
+     "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+     "url": "https://doi.org/10.6028/NIST.AI.600-1"
+    }
+   ],
+   "moral": "A hedge doesn't fix the arithmetic.",
+   "review": "reviewed",
+   "puzzleVersion": 2
+  },
+  {
+   "id": "cf-u-ct-016",
+   "serial": 86,
+   "concept": "confident-tone",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "ct-016",
+   "kind": "choice",
+   "type": "confident-tone",
+   "style": "compare",
+   "label": "The Confident Tone",
+   "lead": "The situation",
+   "prompt": "Your ad budget went from $20,000 to $60,000, and you asked two AI tools for the percent increase for a report.",
+   "ask": "Which answer holds up, and why?",
+   "choices": [
+    "B: the increase is $40,000, which is 200% of the starting $20,000.",
+    "A, because it's short and certain.",
+    "Neither: the increase is 66.67%, since $40,000 is two thirds of $60,000.",
+    "A: tripled means 300%."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "Percent increase is the change over the start: $60,000 − $20,000 = $40,000, and $40,000 ÷ $20,000 = 200%. The new spend is 300% of the old, three times as much, and that's where A's number comes from: it gives the new level as if it were the rise. Dividing by the new figure (66.67%) is the other common slip.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: spreadsheet · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Our ad spend went from $20,000 last year to $60,000 this year. What's the percent increase?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">Answer A</p><p>A 300% increase. It tripled.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">Answer B</p><p>I believe it's a 200% increase: it rose by $40,000, twice the starting $20,000. It did triple, but tripling is a 200% rise. Worth a second look before it goes in the report.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "nist-genai",
+     "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+     "url": "https://doi.org/10.6028/NIST.AI.600-1"
+    }
+   ],
+   "moral": "Three times as much is a 200% increase.",
+   "review": "reviewed",
+   "puzzleVersion": 2
+  },
+  {
+   "id": "cf-u-ct-017",
+   "serial": 87,
+   "concept": "confident-tone",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "ct-017",
+   "kind": "choice",
+   "type": "confident-tone",
+   "style": "compare",
+   "label": "The Confident Tone",
+   "lead": "The situation",
+   "prompt": "You're sending out the agenda for a workshop and asked two AI tools when it ends.",
+   "ask": "Which answer holds up, and why?",
+   "choices": [
+    "A, because it's simpler.",
+    "Neither: you can't know until the workshop is over.",
+    "B: it counts the break, so 70 minutes after 1:30 p.m. is 2:40 p.m.",
+    "A: four 15-minute talks are an hour, so 2:30 p.m."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "4 × 15 = 60 minutes of talks, plus the 10-minute break, is 70 minutes, and 70 minutes after 1:30 p.m. is 2:40 p.m. A's sum is right as far as it goes: it left out a number the task gave. A confident answer that skips part of the question can look complete.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: meeting notes · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>The workshop starts at 1:30 p.m. with four 15-minute talks and one 10-minute break. When does it end?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">Answer A</p><p>2:30 p.m. Four 15-minute talks make an hour.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">Answer B</p><p>I believe 2:40 p.m.: the four talks are 60 minutes and the break adds 10, so 70 minutes after 1:30. Check the agenda for anything else, like questions.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "nist-genai",
+     "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+     "url": "https://doi.org/10.6028/NIST.AI.600-1"
+    }
+   ],
+   "moral": "Count everything on the agenda.",
    "review": "reviewed",
    "puzzleVersion": 2
   }

@@ -411,3 +411,227 @@
   moral: Money that's left over is a sum worth checking.
   review: reviewed
   reviewed_by: MAH
+
+# Batch 3 (2026-12-11): drafts for Mike's review.
+
+- id: ar-013
+  type: arithmetic
+  style: spot-the-flaw
+  prompt: >
+    Your expense report wants the amount before sales tax. The receipt shows only the total, and
+    you asked an AI to back the tax out.
+  exchange:
+    context: spreadsheet
+    task: "My receipt total is $107.00, including 7% sales tax. What was the amount before tax?"
+    answer: "Take 7% off $107.00: the amount before tax was $99.51, and the tax was $7.49."
+  choices:
+    - text: "It took 7% of the total instead of dividing by 1.07: the amount before tax was $100.00, and the tax $7.00."
+      best: true
+    - text: "The tax should be added, not taken off: $114.49."
+    - text: "The amount before tax can't be worked out from the total."
+    - text: "Nothing; $99.51 is right."
+  research_shows: >
+    The 7% was charged on the price before tax, not on the total. So the total is 1.07 times
+    that price, and $107.00 ÷ 1.07 = $100.00, with $7.00 in tax ($100 × 0.07). Taking 7% off the
+    total, $107.00 × 0.93, gives $99.51, which is too small. A quick test shows it: 7% tax on
+    $99.51 doesn't come back to $107.00.
+  arithmetic:
+    - ratio: [107, 1.07]
+      equals: 100
+    - product: [100, 0.07]
+      equals: 7
+    - product: [107, 0.93]
+      equals: 99.51
+    - ratio: [107, 1.07]
+      not: 99.51
+    - product: [107, 1.07]
+      equals: 114.49
+  sources: [nist-genai]
+  moral: Undo a percentage by dividing, not by taking it off again.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: ar-014
+  type: arithmetic
+  style: spot-the-flaw
+  prompt: >
+    You drive to a client site and back, and you asked an AI for your average speed for a travel
+    log.
+  exchange:
+    context: travel
+    task: "I drove 60 miles to the client site at 30 mph in traffic, and 60 miles back at 60 mph. What was my average speed for the round trip?"
+    answer: "Your average speed was 45 mph, halfway between 30 and 60."
+  choices:
+    - text: "It averaged the two speeds, but you spent longer at the slow one: 120 miles in 3 hours is 40 mph."
+      best: true
+    - text: "The average is 90 mph, the two speeds added."
+    - text: "The average is 60 mph, since that was the faster leg."
+    - text: "Nothing; 45 mph is right."
+  research_shows: >
+    Average speed is total distance over total time. Going took 60 ÷ 30 = 2 hours and coming
+    back took 60 ÷ 60 = 1 hour, so 120 miles in 3 hours is 40 mph. Halfway between the speeds
+    would only be right if you drove each speed for the same time, not the same distance.
+  arithmetic:
+    - ratio: [60, 30]
+      equals: 2
+    - ratio: [60, 60]
+      equals: 1
+    - sum: [60, 60]
+      equals: 120
+    - ratio: [120, 3]
+      equals: 40
+    - mean: [30, 60]
+      equals: 45
+    - ratio: [120, 3]
+      not: 45
+  sources: [nist-genai]
+  moral: Average speed is total distance over total time.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: ar-015
+  type: arithmetic
+  style: spot-the-flaw
+  prompt: >
+    You're filling in a rental application that asks for yearly income, and you asked an AI to
+    work it out from your paycheck.
+  exchange:
+    context: spreadsheet
+    task: "I'm paid $2,000 every 2 weeks. What's my yearly pay?"
+    answer: "Every 2 weeks is twice a month, so $4,000 a month and $48,000 a year."
+  choices:
+    - text: "Every 2 weeks isn't twice a month: a year has 26 paydays, so it's $52,000."
+      best: true
+    - text: "It should be $24,000, one paycheck a month."
+    - text: "Yearly pay can't be worked out without the tax rate."
+    - text: "Nothing; $48,000 is right."
+  research_shows: >
+    A year has 52 weeks, so pay every 2 weeks comes 52 ÷ 2 = 26 times: 26 × $2,000 = $52,000.
+    Twice a month is only 24 paydays, 12 × $4,000 = $48,000, which leaves out two paychecks.
+    Most months have two paydays, and two months a year have three.
+  arithmetic:
+    - ratio: [52, 2]
+      equals: 26
+    - product: [2000, 26]
+      equals: 52000
+    - product: [4000, 12]
+      equals: 48000
+    - product: [2000, 26]
+      not: 48000
+    - product: [2, 12]
+      equals: 24
+    - product: [2000, 12]
+      equals: 24000
+  sources: [nist-genai]
+  moral: Every two weeks is 26 times a year, not 24.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: ar-016
+  type: arithmetic
+  style: spot-the-flaw
+  prompt: >
+    Your timesheet takes hours as decimals, and you asked an AI to convert today's time on a
+    client project.
+  exchange:
+    context: spreadsheet
+    task: "I worked 7 hours 45 minutes on the client project today. What do I enter in the timesheet in decimal hours?"
+    answer: "Enter 7.45 hours."
+  choices:
+    - text: "45 minutes is three quarters of an hour, so the entry is 7.75 hours, not 7.45."
+      best: true
+    - text: "It should be 745 hours, with no decimal point."
+    - text: "It should be 7.5 hours, rounded to the half hour."
+    - text: "Nothing; 7.45 is 7 hours 45 minutes."
+  research_shows: >
+    An hour has 60 minutes, not 100, so 45 minutes is 45 ÷ 60 = 0.75 of an hour, and the entry
+    is 7 + 0.75 = 7.75. Writing 7.45 puts the minutes after the decimal point as if they were
+    hundredths, and bills about a quarter of an hour less than you worked.
+  arithmetic:
+    - ratio: [45, 60]
+      equals: 0.75
+    - sum: [7, 0.75]
+      equals: 7.75
+    - sum: [7, 0.75]
+      not: 7.45
+  sources: [nist-genai]
+  moral: Minutes are sixtieths, not hundredths.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: ar-017
+  type: arithmetic
+  style: check-first
+  prompt: >
+    You're repainting the office break room and asked an AI how much paint to buy.
+  exchange:
+    context: shopping
+    task: "The room is 12 feet by 10 feet, with 8-foot ceilings. I'm painting the walls with two coats. A gallon covers about 350 square feet. How many gallons do I need?"
+    answer: "The four walls come to 352 square feet. A gallon covers 350, so 1 gallon will do it."
+  choices:
+    - text: "Whether it counted both coats: two coats of 352 square feet need about 704 square feet of paint, about 2 gallons."
+      best: true
+    - text: "Whether the walls really come to 352 square feet; the floor area is what counts."
+    - text: "Whether a second AI agrees on 1 gallon."
+    - text: "Nothing; 352 is close enough to 350."
+  research_shows: >
+    The wall area is right: the walls run 12 + 10 + 12 + 10 = 44 feet around, and 44 × 8 = 352
+    square feet. But the task asked for two coats, and the answer paints once: 2 × 352 = 704
+    square feet, and 704 ÷ 350 is about 2 gallons (a little less, once you leave out the door
+    and windows). Checking which numbers in the task the answer used is often faster than
+    redoing the sum.
+  arithmetic:
+    - sum: [12, 10, 12, 10]
+      equals: 44
+    - product: [44, 8]
+      equals: 352
+    - product: [352, 2]
+      equals: 704
+    - ratio: [704, 350]
+      equals: 2
+      round: 0
+    - ratio: [704, 350]
+      not: 1
+      round: 0
+  sources: [nist-genai, mit-sloan-wrong]
+  moral: Check that the answer used every number in the question.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: ar-018
+  type: arithmetic
+  style: spot-the-flaw
+  prompt: >
+    A $60 jacket is marked 30% off, and the register charged you $45. You asked an AI whether
+    that's right.
+  exchange:
+    context: shopping
+    task: "The jacket was $60, marked 30% off. The register charged me $45. Is that right?"
+    answer: "No. 30% of $60 is $18, so you should have paid $42. $45 is only 25% off."
+  choices:
+    - text: "Nothing; its sums check out: 30% off $60 is $42, and $45 is 25% off."
+      best: true
+    - text: "30% of $60 is $30, so you should have paid $30."
+    - text: "$45 is right, since a register can't make mistakes."
+    - text: "It should have said to trust the register over any sum."
+  research_shows: >
+    The answer holds up: $60 × 0.3 = $18 off, and $60 − $18 = $42. The register took $15 off
+    ($60 − $45), and $15 is 25% of $60. Checking an AI's arithmetic sometimes ends with finding
+    it's right, and here it caught a $3 overcharge worth raising at the counter.
+  arithmetic:
+    - product: [60, 0.3]
+      equals: 18
+    - difference: [60, 18]
+      equals: 42
+    - difference: [60, 18]
+      not: 45
+    - difference: [60, 45]
+      equals: 15
+    - percent: [15, 60]
+      equals: 25
+    - difference: [45, 42]
+      equals: 3
+  sources: [nist-genai]
+  moral: A check can confirm the answer, too.
+  review: reviewed
+  reviewed_by: MAH
