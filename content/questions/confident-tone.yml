@@ -200,7 +200,8 @@
       is: true
   sources: [nist-genai]
   moral: A sure answer with checkable reasons is a good answer.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ct-007
   type: confident-tone
@@ -231,7 +232,8 @@
       equals: 16
   sources: [nist-genai]
   moral: Ahead means your clock is behind.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ct-008
   type: confident-tone
@@ -266,7 +268,8 @@
       equals: 24
   sources: [nist-genai, caulfield-sift]
   moral: Two terms in a clause, two things to check.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ct-009
   type: confident-tone
@@ -300,7 +303,8 @@
       equals: -25
   sources: [nist-genai]
   moral: Up and down by the same percent don't cancel.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ct-010
   type: confident-tone
@@ -330,7 +334,8 @@
       equals: 2
   sources: [nist-genai]
   moral: Months aren't all the same length.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ct-011
   type: confident-tone
@@ -359,4 +364,5 @@
       equals: 3
   sources: [nist-genai, caulfield-sift]
   moral: Trust the answer that read the policy.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH

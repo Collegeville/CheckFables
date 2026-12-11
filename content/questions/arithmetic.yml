@@ -236,7 +236,8 @@
       equals: 10
   sources: [nist-genai]
   moral: Check every step, including the easy one.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ar-008
   type: arithmetic
@@ -271,7 +272,8 @@
       is: true
   sources: [nist-genai]
   moral: An average lies between the smallest and the largest.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ar-009
   type: arithmetic
@@ -303,7 +305,8 @@
       equals: 645
   sources: [nist-genai]
   moral: Count the nights, not the dates.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ar-010
   type: arithmetic
@@ -339,7 +342,8 @@
       equals: 25
   sources: [nist-sp811, nist-genai]
   moral: Near a limit, do the conversion yourself.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ar-011
   type: arithmetic
@@ -371,7 +375,8 @@
       equals: 5
   sources: [nist-genai]
   moral: A change in a percentage is measured in points.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ar-012
   type: arithmetic
@@ -404,4 +409,5 @@
       equals: 1000
   sources: [nist-genai, mit-sloan-wrong]
   moral: Money that's left over is a sum worth checking.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH

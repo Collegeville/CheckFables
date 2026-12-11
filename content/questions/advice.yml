@@ -131,7 +131,8 @@
   note: The example is the UK's advice as checked on 2026-12-11; entry rules change, so check before you book.
   sources: [govuk-thailand-entry]
   moral: The country you enter decides what "valid" means.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ad-006
   type: advice
@@ -155,7 +156,8 @@
     serve to others, the familiar rule isn't the safe one.
   sources: [cdc-food-safety]
   moral: Familiar isn't the same as safe; use the thermometer.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ad-007
   type: advice
@@ -180,7 +182,8 @@
     report that goes to a client, ask permission or someone who handles these questions.
   sources: [copyright-fair-use-faq]
   moral: A neat number can stand in for a rule that doesn't exist.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ad-008
   type: advice
@@ -205,7 +208,8 @@
     ends with finding that it's right.
   sources: [ftc-phishing]
   moral: Good advice tells you how to check, not just what to do.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ad-009
   type: advice
@@ -230,7 +234,8 @@
     answers "how" when the question it should have raised is "is this real?"
   sources: [ftc-gift-cards]
   moral: The most useful answer sometimes questions the task.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ad-010
   type: advice
@@ -255,4 +260,5 @@
     trust the link.
   sources: [ftc-phishing]
   moral: Check who sent it before you do what it says.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH

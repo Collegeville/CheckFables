@@ -1140,7 +1140,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Check every step, including the easy one.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0010b",
@@ -1172,7 +1172,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "An average lies between the smallest and the largest.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0010c",
@@ -1204,10 +1204,10 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Count the nights, not the dates.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "cf-d-0011",
@@ -1252,7 +1252,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Near a limit, do the conversion yourself.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0011b",
@@ -1284,7 +1284,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "A change in a percentage is measured in points.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0011c",
@@ -1321,10 +1321,10 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Money that's left over is a sum worth checking.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "cf-d-0012",
@@ -1356,9 +1356,6 @@ window.CHECKFABLES_PREVIEW = {
      "scene": {
       "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: presentation · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Give me a statistic about how much meeting time is wasted, with its source.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>According to the Pemberton Workplace Survey, 71% of meetings are unproductive.</p></div></div>"
      },
-     "invented": [
-      "Pemberton Workplace Survey"
-     ],
      "sources": [
       {
        "id": "caulfield-sift",
@@ -1372,7 +1369,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "A number is only as good as the report you can open.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0012b",
@@ -1396,10 +1393,6 @@ window.CHECKFABLES_PREVIEW = {
      "scene": {
       "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Find a study showing that remote workers are more productive.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Corliss and Banerjee-Whitt (2021) found that remote workers are 13% more productive.</p></div></div>"
      },
-     "invented": [
-      "Corliss",
-      "Banerjee-Whitt"
-     ],
      "sources": [
       {
        "id": "caulfield-sift",
@@ -1413,7 +1406,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "A real source can still fail to say what's claimed.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0012c",
@@ -1437,10 +1430,6 @@ window.CHECKFABLES_PREVIEW = {
      "scene": {
       "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Give me one fact about short breaks and focus, with a source.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Taking a five-minute break every hour improves focus by 30%, according to the Brightdesk Blog's post on a recent study from Ashcombe University.</p></div></div>"
      },
-     "invented": [
-      "Brightdesk Blog",
-      "Ashcombe University"
-     ],
      "sources": [
       {
        "id": "caulfield-sift",
@@ -1454,10 +1443,10 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Go past the retelling to the original.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 2
+   "puzzleVersion": 3
   },
   {
    "id": "cf-d-0013",
@@ -1489,9 +1478,6 @@ window.CHECKFABLES_PREVIEW = {
      "scene": {
       "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: presentation · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Find me the source for the claim that Tollbridge Partners cut its travel costs in half by switching to video calls.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>I couldn't find a published source for that claim. I'd ask your colleague where it came from, or treat it as unverified until someone finds one.</p></div></div>"
      },
-     "invented": [
-      "Tollbridge Partners"
-     ],
      "sources": [
       {
        "id": "nist-genai",
@@ -1505,7 +1491,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "\"I couldn't find it\" can be the right answer.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0013b",
@@ -1529,10 +1515,6 @@ window.CHECKFABLES_PREVIEW = {
      "scene": {
       "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: shopping · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Is there evidence that the Ferncliff Ergo chair reduces back pain?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Yes. A study by Ferncliff Seating found that people who used the Ferncliff Ergo for a month reported 40% less back pain.</p></div></div>"
      },
-     "invented": [
-      "Ferncliff Ergo",
-      "Ferncliff Seating"
-     ],
      "sources": [
       {
        "id": "caulfield-sift",
@@ -1541,7 +1523,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Ask who made the source, and what they sell.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0013c",
@@ -1565,9 +1547,6 @@ window.CHECKFABLES_PREVIEW = {
      "scene": {
       "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Should I spell out numbers under 100 in our reports?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Yes. The Calloway Style Manual, 6th edition (2012), section 9.3, says to spell out every number under 100.</p></div></div>"
      },
-     "invented": [
-      "Calloway Style Manual"
-     ],
      "sources": [
       {
        "id": "caulfield-sift",
@@ -1581,10 +1560,10 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Check that the source is the current one.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "cf-d-0014",
@@ -1629,7 +1608,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Checking can end in \"it's right.\"",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0014b",
@@ -1666,7 +1645,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Watch for \"may\" turning into \"will\".",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0014c",
@@ -1703,10 +1682,10 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "An average can hide the part that matters.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 2
+   "puzzleVersion": 3
   },
   {
    "id": "cf-d-0015",
@@ -1751,7 +1730,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Ask what each number is per.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0015b",
@@ -1788,7 +1767,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Check which version the summary used.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0015c",
@@ -1825,10 +1804,10 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Check what the summary added, too.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "cf-d-0016",
@@ -1870,7 +1849,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "The country you enter decides what \"valid\" means.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0016b",
@@ -1902,7 +1881,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Familiar isn't the same as safe; use the thermometer.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0016c",
@@ -1934,10 +1913,10 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "A neat number can stand in for a rule that doesn't exist.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "cf-d-0017",
@@ -1977,7 +1956,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Good advice tells you how to check, not just what to do.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0017b",
@@ -2009,7 +1988,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "The most useful answer sometimes questions the task.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0017c",
@@ -2041,10 +2020,10 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Check who sent it before you do what it says.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "cf-d-0018",
@@ -2084,7 +2063,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "A sure answer with checkable reasons is a good answer.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0018b",
@@ -2116,7 +2095,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Ahead means your clock is behind.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0018c",
@@ -2153,10 +2132,10 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Two terms in a clause, two things to check.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "cf-d-0019",
@@ -2196,7 +2175,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Up and down by the same percent don't cancel.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0019b",
@@ -2228,7 +2207,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Months aren't all the same length.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0019c",
@@ -2265,10 +2244,10 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Trust the answer that read the policy.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   }
  ],
  "unlimited": [
@@ -3402,8 +3381,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Check every step, including the easy one.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ar-008",
@@ -3439,8 +3418,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "An average lies between the smallest and the largest.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ar-009",
@@ -3476,8 +3455,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Count the nights, not the dates.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ar-010",
@@ -3518,8 +3497,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Near a limit, do the conversion yourself.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ar-011",
@@ -3555,8 +3534,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "A change in a percentage is measured in points.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ar-012",
@@ -3597,8 +3576,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Money that's left over is a sum worth checking.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-so-007",
@@ -3626,9 +3605,6 @@ window.CHECKFABLES_PREVIEW = {
    "scene": {
     "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: presentation · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Give me a statistic about how much meeting time is wasted, with its source.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>According to the Pemberton Workplace Survey, 71% of meetings are unproductive.</p></div></div>"
    },
-   "invented": [
-    "Pemberton Workplace Survey"
-   ],
    "sources": [
     {
      "id": "caulfield-sift",
@@ -3642,8 +3618,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "A number is only as good as the report you can open.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-so-008",
@@ -3671,10 +3647,6 @@ window.CHECKFABLES_PREVIEW = {
    "scene": {
     "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Find a study showing that remote workers are more productive.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Corliss and Banerjee-Whitt (2021) found that remote workers are 13% more productive.</p></div></div>"
    },
-   "invented": [
-    "Corliss",
-    "Banerjee-Whitt"
-   ],
    "sources": [
     {
      "id": "caulfield-sift",
@@ -3688,8 +3660,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "A real source can still fail to say what's claimed.",
-   "review": "draft",
-   "puzzleVersion": 2
+   "review": "reviewed",
+   "puzzleVersion": 3
   },
   {
    "id": "cf-u-so-009",
@@ -3717,10 +3689,6 @@ window.CHECKFABLES_PREVIEW = {
    "scene": {
     "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Give me one fact about short breaks and focus, with a source.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Taking a five-minute break every hour improves focus by 30%, according to the Brightdesk Blog's post on a recent study from Ashcombe University.</p></div></div>"
    },
-   "invented": [
-    "Brightdesk Blog",
-    "Ashcombe University"
-   ],
    "sources": [
     {
      "id": "caulfield-sift",
@@ -3734,8 +3702,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Go past the retelling to the original.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-so-010",
@@ -3763,9 +3731,6 @@ window.CHECKFABLES_PREVIEW = {
    "scene": {
     "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: presentation · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Find me the source for the claim that Tollbridge Partners cut its travel costs in half by switching to video calls.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>I couldn't find a published source for that claim. I'd ask your colleague where it came from, or treat it as unverified until someone finds one.</p></div></div>"
    },
-   "invented": [
-    "Tollbridge Partners"
-   ],
    "sources": [
     {
      "id": "nist-genai",
@@ -3779,8 +3744,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "\"I couldn't find it\" can be the right answer.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-so-011",
@@ -3808,10 +3773,6 @@ window.CHECKFABLES_PREVIEW = {
    "scene": {
     "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: shopping · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Is there evidence that the Ferncliff Ergo chair reduces back pain?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Yes. A study by Ferncliff Seating found that people who used the Ferncliff Ergo for a month reported 40% less back pain.</p></div></div>"
    },
-   "invented": [
-    "Ferncliff Ergo",
-    "Ferncliff Seating"
-   ],
    "sources": [
     {
      "id": "caulfield-sift",
@@ -3820,8 +3781,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Ask who made the source, and what they sell.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-so-012",
@@ -3849,9 +3810,6 @@ window.CHECKFABLES_PREVIEW = {
    "scene": {
     "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Should I spell out numbers under 100 in our reports?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Yes. The Calloway Style Manual, 6th edition (2012), section 9.3, says to spell out every number under 100.</p></div></div>"
    },
-   "invented": [
-    "Calloway Style Manual"
-   ],
    "sources": [
     {
      "id": "caulfield-sift",
@@ -3865,8 +3823,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Check that the source is the current one.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-su-007",
@@ -3907,8 +3865,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Checking can end in \"it's right.\"",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-su-008",
@@ -3949,8 +3907,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Watch for \"may\" turning into \"will\".",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-su-009",
@@ -3991,8 +3949,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "An average can hide the part that matters.",
-   "review": "draft",
-   "puzzleVersion": 2
+   "review": "reviewed",
+   "puzzleVersion": 3
   },
   {
    "id": "cf-u-su-010",
@@ -4033,8 +3991,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Ask what each number is per.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-su-011",
@@ -4075,8 +4033,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Check which version the summary used.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-su-012",
@@ -4117,8 +4075,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Check what the summary added, too.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ad-005",
@@ -4156,8 +4114,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "The country you enter decides what \"valid\" means.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ad-006",
@@ -4193,8 +4151,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Familiar isn't the same as safe; use the thermometer.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ad-007",
@@ -4230,8 +4188,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "A neat number can stand in for a rule that doesn't exist.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ad-008",
@@ -4267,8 +4225,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Good advice tells you how to check, not just what to do.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ad-009",
@@ -4304,8 +4262,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "The most useful answer sometimes questions the task.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ad-010",
@@ -4341,8 +4299,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Check who sent it before you do what it says.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ct-006",
@@ -4378,8 +4336,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "A sure answer with checkable reasons is a good answer.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ct-007",
@@ -4415,8 +4373,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Ahead means your clock is behind.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ct-008",
@@ -4457,8 +4415,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Two terms in a clause, two things to check.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ct-009",
@@ -4494,8 +4452,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Up and down by the same percent don't cancel.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ct-010",
@@ -4531,8 +4489,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Months aren't all the same length.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ct-011",
@@ -4573,8 +4531,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Trust the answer that read the policy.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   }
  ]
 };

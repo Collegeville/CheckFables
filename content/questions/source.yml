@@ -191,7 +191,8 @@
   invented: [Pemberton Workplace Survey]
   sources: [caulfield-sift, nist-genai]
   moral: A number is only as good as the report you can open.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: so-008
   type: source
@@ -218,7 +219,8 @@
   invented: [Corliss, Banerjee-Whitt]
   sources: [caulfield-sift, nist-genai]
   moral: A real source can still fail to say what's claimed.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: so-009
   type: source
@@ -243,7 +245,8 @@
   invented: [Brightdesk Blog, Ashcombe University]
   sources: [caulfield-sift, mit-sloan-wrong]
   moral: Go past the retelling to the original.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: so-010
   type: source
@@ -269,7 +272,8 @@
   invented: [Tollbridge Partners]
   sources: [nist-genai, duke-citations]
   moral: "\"I couldn't find it\" can be the right answer."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: so-011
   type: source
@@ -294,7 +298,8 @@
   invented: [Ferncliff Ergo, Ferncliff Seating]
   sources: [caulfield-sift]
   moral: Ask who made the source, and what they sell.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: so-012
   type: source
@@ -320,4 +325,5 @@
   invented: [Calloway Style Manual]
   sources: [caulfield-sift, mit-sloan-wrong]
   moral: Check that the source is the current one.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH

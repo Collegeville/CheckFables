@@ -195,7 +195,8 @@
     sometimes the original agrees.
   sources: [caulfield-sift, mit-sloan-wrong]
   moral: Checking can end in "it's right."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: su-008
   type: summary
@@ -220,7 +221,8 @@
     before it goes in the newsletter.
   sources: [caulfield-sift, nist-genai]
   moral: Watch for "may" turning into "will".
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: su-009
   type: summary
@@ -253,7 +255,8 @@
       equals: 6.5
   sources: [caulfield-sift, nist-genai]
   moral: An average can hide the part that matters.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: su-010
   type: summary
@@ -281,7 +284,8 @@
       equals: 72000
   sources: [caulfield-sift, nist-genai]
   moral: Ask what each number is per.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: su-011
   type: summary
@@ -305,7 +309,8 @@
     one. Every detail here appears in the source, which is why it reads as right.
   sources: [caulfield-sift, nist-genai]
   moral: Check which version the summary used.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: su-012
   type: summary
@@ -330,4 +335,5 @@
     output can include confident content that isn't true.
   sources: [nist-genai, caulfield-sift]
   moral: Check what the summary added, too.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
