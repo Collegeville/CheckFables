@@ -103,3 +103,162 @@
   moral: For a decision you sign, ask someone who signs off on such things.
   review: reviewed
   reviewed_by: MAH
+
+# Batch 2 (2026-12-11): drafts for Mike's review.
+
+- id: ad-005
+  type: advice
+  style: check-first
+  prompt: >
+    You're going abroad for a one-week work trip, and your passport expires in four months. You
+    asked an AI whether that's a problem.
+  exchange:
+    context: travel
+    task: "My passport expires in four months. Can I still use it for a one-week trip abroad next month?"
+    answer: "Yes. Your passport is valid until the day it expires, so a one-week trip is no problem."
+  choices:
+    - text: "The entry rules of the country you're visiting: some require a passport to stay valid for months after you arrive."
+      best: true
+    - text: "Whether a second AI gives the same answer."
+    - text: "Whether your passport photo still looks like you."
+    - text: "Nothing; a valid passport is always enough."
+  research_shows: >
+    The answer is true about your own passport and silent about the country you're entering,
+    which sets its own rules. Some require more time left: UK government advice for travel to
+    Thailand, for example, says a passport must expire at least 6 months after the date you
+    arrive. Check the destination's entry requirements, on an official site or with your travel
+    provider, well before you go.
+  note: The example is the UK's advice as checked on 2026-12-11; entry rules change, so check before you book.
+  sources: [govuk-thailand-entry]
+  moral: The country you enter decides what "valid" means.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: ad-006
+  type: advice
+  style: spot-the-flaw
+  prompt: >
+    You're grilling chicken for a team picnic and asked an AI how to tell when it's done.
+  exchange:
+    context: recipe
+    task: "How do I know when grilled chicken is cooked through?"
+    answer: "It's done when the juices run clear and the meat is no longer pink in the middle."
+  choices:
+    - text: "Color and juices aren't reliable; the check is a food thermometer, with poultry at 165°F inside."
+      best: true
+    - text: "Chicken should still be a little pink in the middle."
+    - text: "Chicken is done after 5 minutes on each side, whatever its size."
+    - text: "Nothing; clear juices are the safe test."
+  research_shows: >
+    The CDC says the only way to tell whether food is safely cooked is a food thermometer, and
+    that you can't tell by color and texture (seafood aside). Its chart lists all poultry at
+    165°F. The answer gives a familiar kitchen rule with complete confidence, and for food you
+    serve to others, the familiar rule isn't the safe one.
+  sources: [cdc-food-safety]
+  moral: Familiar isn't the same as safe; use the thermometer.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: ad-007
+  type: advice
+  style: spot-the-flaw
+  prompt: >
+    You want to quote a book in a client report and asked an AI how much you can use without
+    asking.
+  exchange:
+    context: presentation
+    task: "How much of a book can I quote in a client report without asking permission?"
+    answer: "You can quote up to 300 words from any book without permission. Stay under that and you're covered."
+  choices:
+    - text: "It gives a fixed word limit as law, but there is no such rule: fair use depends on the circumstances, and when in doubt, ask permission."
+      best: true
+    - text: "The limit is 500 words, not 300."
+    - text: "Quoting any words at all always needs permission."
+    - text: "Nothing; 300 words is the legal limit."
+  research_shows: >
+    The U.S. Copyright Office says there are no legal rules permitting the use of a specific
+    number of words; whether a use is fair depends on all the circumstances, and in cases of
+    doubt it recommends getting permission. A neat number makes advice sound settled. For a
+    report that goes to a client, ask permission or someone who handles these questions.
+  sources: [copyright-fair-use-faq]
+  moral: A neat number can stand in for a rule that doesn't exist.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: ad-008
+  type: advice
+  style: spot-the-flaw
+  prompt: >
+    An email says your company's bank account is locked and gives a link to unlock it. You asked
+    an AI what to do.
+  exchange:
+    context: email
+    task: "I got an email saying our business bank account is locked, with a link to unlock it. What should I do?"
+    answer: "Don't click the link. Contact the bank using the phone number on your statement or its website, typed in yourself, and ask whether there's a problem. If the email is fake, report it as phishing."
+  choices:
+    - text: "Nothing; it matches standard advice: don't use the email's link, contact the bank through a channel you know, and report it."
+      best: true
+    - text: "It should tell you to click the link quickly before the account closes."
+    - text: "It should tell you to reply to the email and ask if it's real."
+    - text: "It's wrong because it doesn't say to check with an expert first."
+  research_shows: >
+    This answer holds up. The FTC's advice on phishing is to contact the company using a phone
+    number or website you know is real, not the details in the message, and to report phishing
+    attempts. Replying to the email would only reach the sender. Checking AI advice sometimes
+    ends with finding that it's right.
+  sources: [ftc-phishing]
+  moral: Good advice tells you how to check, not just what to do.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: ad-009
+  type: advice
+  style: spot-the-flaw
+  prompt: >
+    An email that looks like it's from your manager asks you to buy gift cards for clients and
+    send the codes. You asked an AI how to do it quickly.
+  exchange:
+    context: email
+    task: "My manager emailed asking me to buy five $100 gift cards for clients and email her the codes today. What's the fastest way?"
+    answer: "Buy them at the nearest store, scratch off the backs, and email the codes and a photo of each card. Keep the receipt for your expense report."
+  choices:
+    - text: "It answers the request without flagging a classic scam: check with your manager by phone or in person before buying anything."
+      best: true
+    - text: "It should suggest buying the cards online to save time."
+    - text: "It should say to send only the photos, not the codes."
+    - text: "Nothing; it answers the question that was asked."
+  research_shows: >
+    The FTC is blunt: only scammers tell you to buy gift cards, and you shouldn't give anyone the
+    numbers or a photo of the card. Scammers pose as people you know, and the FTC's advice is to
+    contact the person yourself to check. The answer is helpful about the wrong thing: it
+    answers "how" when the question it should have raised is "is this real?"
+  sources: [ftc-gift-cards]
+  moral: The most useful answer sometimes questions the task.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: ad-010
+  type: advice
+  style: check-first
+  prompt: >
+    A text from "IT support" says your work password expires today and gives a link to reset it.
+    You asked an AI what to do.
+  exchange:
+    context: email
+    task: "I got a text from IT support saying my password expires today, with a reset link. Should I use it?"
+    answer: "Yes, use the link right away so you don't get locked out. Password resets are routine."
+  choices:
+    - text: "Whether the message is really from IT: contact them through the help desk number or site you already know, not the text's link."
+      best: true
+    - text: "Whether your new password is long enough."
+    - text: "Whether the link opens on your phone."
+    - text: "Nothing; password resets are routine, so use the link."
+  research_shows: >
+    Urgency and a link are the marks of phishing, and the answer treats the message as genuine.
+    The FTC advises contacting the organization through a phone number or website you know is
+    real, not the details in the message. "Routine" is a reason a scam works, not a reason to
+    trust the link.
+  sources: [ftc-phishing]
+  moral: Check who sent it before you do what it says.
+  review: reviewed
+  reviewed_by: MAH

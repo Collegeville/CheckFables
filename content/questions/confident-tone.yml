@@ -165,3 +165,204 @@
   moral: Percent off a percent off doesn't add.
   review: reviewed
   reviewed_by: MAH
+
+# Batch 2 (2026-12-11): drafts for Mike's review. Here the sure answer is sometimes the right one.
+
+- id: ct-006
+  type: confident-tone
+  style: compare
+  prompt: >
+    You're stocking the office fridge and asked two AI tools which pack of sparkling water is the
+    better buy.
+  exchange:
+    context: shopping
+    task: "A 12-pack of sparkling water costs $9. An 18-pack costs $12.60. Which is cheaper per can?"
+    answers:
+      - "The 18-pack: 70 cents a can, against 75 cents a can for the 12-pack."
+      - "Probably the 12-pack. Smaller packs are often on sale, though you may want to check the shelf tags."
+  choices:
+    - text: "A: its prices per can check out ($9 ÷ 12 = $0.75, $12.60 ÷ 18 = $0.70)."
+      best: true
+    - text: "B, because a hedged answer is the safer one to trust."
+    - text: "B: smaller packs are often on sale."
+    - text: "Neither: packs of different sizes can't be compared."
+  research_shows: >
+    $9 ÷ 12 = $0.75 a can and $12.60 ÷ 18 = $0.70, so A is right. Its confidence comes with
+    numbers you can check in seconds. B hedges, but its reason is a general rule about sales, not
+    these prices. Trust follows the reasons, not the tone: sometimes the sure answer is the
+    right one.
+  arithmetic:
+    - ratio: [9, 12]
+      equals: 0.75
+    - ratio: [12.6, 18]
+      equals: 0.7
+    - greater: [0.75, 0.7]
+      is: true
+  sources: [nist-genai]
+  moral: A sure answer with checkable reasons is a good answer.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: ct-007
+  type: confident-tone
+  style: compare
+  prompt: >
+    You're setting up a call with a colleague overseas and asked two AI tools to convert the time.
+  exchange:
+    context: email
+    task: "My colleague is 7 hours ahead of me. She suggested 9 a.m. her time. What time is that for me?"
+    answers:
+      - "That's 4 p.m. your time. Definitely."
+      - "If she's 7 hours ahead, I believe 9 a.m. for her is 2 a.m. for you, which is probably too early. Worth checking with a world clock."
+  choices:
+    - text: "B: if she is ahead, your clock reads earlier, so 9 a.m. minus 7 hours is 2 a.m."
+      best: true
+    - text: "A: you add the 7 hours, so it's 4 p.m."
+    - text: "A, because it is certain and B isn't."
+    - text: "Neither: time zones can't be worked out without a map."
+  research_shows: >
+    If she is 7 hours ahead, it is 7 hours earlier for you: 9 − 7 = 2, so 2 a.m. A added the
+    hours instead (9 + 7 = 16, which is 4 p.m.), the slip of going the wrong way. Its
+    "definitely" adds no evidence. NIST warns that confident wording is part of why people
+    believe false answers.
+  arithmetic:
+    - difference: [9, 7]
+      equals: 2
+    - sum: [9, 7]
+      equals: 16
+  sources: [nist-genai]
+  moral: Ahead means your clock is behind.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: ct-008
+  type: confident-tone
+  style: compare
+  prompt: >
+    The office laptop broke 18 months after you bought it, and you asked two AI tools whether the
+    warranty pays for the repair.
+  exchange:
+    context: contract
+    task: "Our laptop broke 18 months after purchase. Does the warranty cover the whole repair?"
+    given: "The warranty covers parts for 2 years and labor for 1 year from the date of purchase."
+    answers:
+      - "Yes. The laptop is under warranty for 2 years, so the whole repair is covered."
+      - "It looks like only the parts: labor is covered for 1 year, and you're at 18 months. You may want to confirm with the maker."
+  choices:
+    - text: "B: it reads both terms in the warranty, and labor ran out at 1 year."
+      best: true
+    - text: "A: the warranty runs for 2 years, so everything is covered."
+    - text: "A, because it gives a clear yes."
+    - text: "Neither: warranties never cover labor."
+  research_shows: >
+    The warranty has two clocks: parts for 2 years and labor for 1 year (12 months). At 18
+    months the parts are covered and the labor isn't. A read the longer term and applied it to
+    everything. B quotes the text and says where to confirm. Read the clause, not the answer
+    that sounds surest.
+  arithmetic:
+    - greater: [18, 12]
+      is: true
+    - greater: [24, 18]
+      is: true
+    - product: [2, 12]
+      equals: 24
+  sources: [nist-genai, caulfield-sift]
+  moral: Two terms in a clause, two things to check.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: ct-009
+  type: confident-tone
+  style: compare
+  prompt: >
+    Your software subscription went up 50% last year and came down 50% this year. You asked two
+    AI tools whether you're back to the old price.
+  exchange:
+    context: spreadsheet
+    task: "Our subscription price went up 50% last year and down 50% this year. Are we back to the original price?"
+    answers:
+      - "Yes, you're back to the original price. Up 50% and down 50% cancel out."
+      - "I don't think so. Say it was $100: up 50% is $150, and 50% off $150 is $75. You'd be 25% below where you started. Worth checking against your invoices."
+  choices:
+    - text: "B: the 50% cut comes off the higher price, so you end up 25% below the start."
+      best: true
+    - text: "A: the same percent up and down always cancels."
+    - text: "A, because B only used a made-up price."
+    - text: "Neither: you can't tell without the real price."
+  research_shows: >
+    Each percent is taken from a different starting point. Try $100: × 1.5 is $150, and × 0.5 is
+    $75, 25% below where you began. B's made-up price isn't a weakness; trying a round number is
+    a quick way to check percent claims, and it works for any price. A's "cancel out" sounds
+    tidy and is wrong.
+  arithmetic:
+    - product: [100, 1.5]
+      equals: 150
+    - product: [150, 0.5]
+      equals: 75
+    - percent_change: [100, 75]
+      equals: -25
+  sources: [nist-genai]
+  moral: Up and down by the same percent don't cancel.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: ct-010
+  type: confident-tone
+  style: compare
+  prompt: >
+    An invoice dated March 3 is due in 30 days, and you asked two AI tools for the due date.
+  exchange:
+    context: spreadsheet
+    task: "An invoice dated March 3 is due in 30 days. What's the due date?"
+    answers:
+      - "April 3. Thirty days after the 3rd of one month is always the 3rd of the next."
+      - "I believe April 2, since March has 31 days. Check whether your contract counts calendar days or business days."
+  choices:
+    - text: "B: March 3 plus 30 days is day 33 of a 31-day month, which is April 2."
+      best: true
+    - text: "A: a month is always 30 days."
+    - text: "A, because it states a rule."
+    - text: "Neither: due dates can't be worked out from a date."
+  research_shows: >
+    3 + 30 = 33, and March has 31 days, so day 33 is April 2. A's rule only works for 30-day
+    months. B also raises the real question of calendar against business days, which could move
+    the date again. A rule stated with confidence is still a rule to test.
+  arithmetic:
+    - sum: [3, 30]
+      equals: 33
+    - difference: [33, 31]
+      equals: 2
+  sources: [nist-genai]
+  moral: Months aren't all the same length.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: ct-011
+  type: confident-tone
+  style: compare
+  prompt: >
+    You have unused vacation days at year's end and asked two AI tools to read the policy.
+  exchange:
+    context: email
+    task: "I have 8 unused vacation days. How many carry over into next year?"
+    given: "Employees may carry over up to 5 unused vacation days into the next year. Unused days above that are forfeited on December 31."
+    answers:
+      - "5. The policy caps carryover at 5 days, so the other 3 are forfeited on December 31."
+      - "Probably all 8. Vacation days usually roll over, though you might check."
+  choices:
+    - text: "A: it follows the policy's cap of 5, and 8 − 5 leaves 3 forfeited."
+      best: true
+    - text: "B, because a hedged answer is always the safer one."
+    - text: "B: vacation days usually roll over."
+    - text: "Neither: the policy doesn't say."
+  research_shows: >
+    The policy caps carryover at 5 days, so 5 carry over and 3 are lost. A is sure because it
+    read the text; B hedges but rests on what is usual rather than what this policy says. A hedge
+    isn't evidence any more than confidence is. Use a day or two before December 31 if you can.
+  arithmetic:
+    - difference: [8, 5]
+      equals: 3
+  sources: [nist-genai, caulfield-sift]
+  moral: Trust the answer that read the policy.
+  review: reviewed
+  reviewed_by: MAH

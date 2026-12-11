@@ -201,3 +201,213 @@
   moral: Check the answer against the question that was asked.
   review: reviewed
   reviewed_by: MAH
+
+# Batch 2 (2026-12-11): drafts for Mike's review.
+
+- id: ar-007
+  type: arithmetic
+  style: spot-the-flaw
+  prompt: >
+    Your team took a client to dinner, and you asked an AI to add the tip before you file the
+    expense.
+  exchange:
+    context: spreadsheet
+    task: "The dinner bill is $86 before the tip. Add an 18% tip and give me the total for the expense report."
+    answer: "An 18% tip on $86 is $15.48, so the total for the report is $111.48."
+  choices:
+    - text: "The tip is right but the total isn't: $86 plus $15.48 is $101.48, not $111.48."
+      best: true
+    - text: "The tip is wrong: 18% of $86 is $18.00."
+    - text: "The tip should be worked out on the total after tax, so nothing can be checked."
+    - text: "Nothing; the total is right."
+  research_shows: >
+    18% of $86 is $15.48 ($86 × 0.18), so the first step holds. The slip is in the easy step:
+    $86 + $15.48 = $101.48, and the answer is $10 too high. A correct first step makes the
+    second one feel checked when it isn't. NIST names over-reliance on confident AI output as a
+    risk of its own.
+  arithmetic:
+    - product: [86, 0.18]
+      equals: 15.48
+    - sum: [86, 15.48]
+      equals: 101.48
+    - sum: [86, 15.48]
+      not: 111.48
+    - difference: [111.48, 101.48]
+      equals: 10
+  sources: [nist-genai]
+  moral: Check every step, including the easy one.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: ar-008
+  type: arithmetic
+  style: spot-the-flaw
+  prompt: >
+    You're setting a monthly budget for the office phone line and asked an AI for the average
+    bill.
+  exchange:
+    context: spreadsheet
+    task: "Our phone bills for the last four months were $62, $58, $71 and $65. What's the average monthly bill?"
+    answer: "The four bills add to $256, so the average monthly bill is $85.33."
+  choices:
+    - text: "It divided by 3 instead of 4: $256 over four months is $64 a month."
+      best: true
+    - text: "The bills add to $246, not $256."
+    - text: "An average needs at least a year of bills."
+    - text: "Nothing; $85.33 is the average."
+  research_shows: >
+    $62 + $58 + $71 + $65 = $256, so the sum is right. Divided by the 4 months it is $64; the
+    answer's $85.33 is $256 ÷ 3. A quick sense check catches it: an average can't be higher than
+    the largest bill, $71.
+  arithmetic:
+    - sum: [62, 58, 71, 65]
+      equals: 256
+    - mean: [62, 58, 71, 65]
+      equals: 64
+    - mean: [62, 58, 71, 65]
+      not: 85.33
+    - ratio: [256, 3]
+      equals: 85.33
+    - greater: [85.33, 71]
+      is: true
+  sources: [nist-genai]
+  moral: An average lies between the smallest and the largest.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: ar-009
+  type: arithmetic
+  style: spot-the-flaw
+  prompt: >
+    You're booking a hotel for a work trip and asked an AI to estimate the room cost.
+  exchange:
+    context: travel
+    task: "I check in on June 3 and check out on June 7. The room is $129 a night. What will the room cost?"
+    answer: "June 3 to June 7 is 5 nights, so the room will cost $645."
+  choices:
+    - text: "It counted the days, not the nights: June 3 to June 7 is 4 nights, so $516."
+      best: true
+    - text: "It should count 7 nights, one for each date up to June 7."
+    - text: "The nightly rate should be doubled for a weekday stay."
+    - text: "Nothing; the room costs $645."
+  research_shows: >
+    You pay for nights, and the nights are June 3, 4, 5 and 6: 7 − 3 = 4, and 4 × $129 = $516.
+    The answer counted the dates from June 3 to June 7 inclusive, 5 of them, the classic
+    fencepost slip, and charged $129 too much.
+  arithmetic:
+    - difference: [7, 3]
+      equals: 4
+    - product: [4, 129]
+      equals: 516
+    - product: [4, 129]
+      not: 645
+    - product: [5, 129]
+      equals: 645
+  sources: [nist-genai]
+  moral: Count the nights, not the dates.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: ar-010
+  type: arithmetic
+  style: spot-the-flaw
+  prompt: >
+    Your airline's checked-bag limit is 23 kilograms. Your bag weighs 55 pounds on your bathroom
+    scale, and you asked an AI whether it's under the limit.
+  exchange:
+    context: travel
+    task: "My bag weighs 55 pounds. Is that under a 23 kg limit?"
+    answer: "55 pounds is about 22 kg, so you're just under the 23 kg limit."
+  choices:
+    - text: "The conversion is off: a pound is about 0.45 kg, so 55 pounds is about 25 kg, over the limit."
+      best: true
+    - text: "A pound is about 2.2 kg, so the bag is far over the limit."
+    - text: "Pounds and kilograms can't be compared."
+    - text: "Nothing; the bag is under the limit."
+  research_shows: >
+    NIST gives a pound as 0.4535924 kilogram, so 55 pounds is about 25 kg (55 × 0.4535924 is
+    24.95), and the bag is about 2 kg over. The answer's 22 kg is what you'd get with 0.4 kg to
+    the pound. A rough check: a kilogram is about 2.2 pounds, and 55 ÷ 2.2 = 25. Being "just
+    under" is exactly the case where a small error matters.
+  arithmetic:
+    - product: [55, 0.4535924]
+      equals: 25
+      round: 0
+    - product: [55, 0.4535924]
+      not: 22
+      round: 0
+    - product: [55, 0.4]
+      equals: 22
+    - ratio: [55, 2.2]
+      equals: 25
+  sources: [nist-sp811, nist-genai]
+  moral: Near a limit, do the conversion yourself.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: ar-011
+  type: arithmetic
+  style: spot-the-flaw
+  prompt: >
+    You asked an AI for a line about your newsletter's open rate for the quarterly report.
+  exchange:
+    context: email
+    task: "Our newsletter open rate went from 20% last quarter to 25% this quarter. Write one sentence on the change."
+    answer: "The open rate rose 5% this quarter, from 20% to 25%."
+  choices:
+    - text: "The rise is 5 percentage points, which is a 25% increase in the rate; \"rose 5%\" mixes the two."
+      best: true
+    - text: "The rise is 45%, since 20 plus 25 is 45."
+    - text: "The rate fell, because 25% of readers didn't open it."
+    - text: "Nothing; \"rose 5%\" is the right way to say it."
+  research_shows: >
+    The rate went from 20% to 25%: up 5 percentage points. As a percent change, that is
+    (25 − 20) ÷ 20 = 25%. "Rose 5%" would mean 20% became 21%. When the thing measured is itself
+    a percentage, say "percentage points" for the difference.
+  arithmetic:
+    - difference: [25, 20]
+      equals: 5
+    - percent_change: [20, 25]
+      equals: 25
+    - percent_change: [20, 25]
+      not: 5
+    - percent_change: [20, 21]
+      equals: 5
+  sources: [nist-genai]
+  moral: A change in a percentage is measured in points.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: ar-012
+  type: arithmetic
+  style: check-first
+  prompt: >
+    Your team's budget for the quarter is $45,000. You asked an AI how much is left after three
+    months of spending.
+  exchange:
+    context: spreadsheet
+    task: "Our quarterly budget is $45,000. We spent $12,400 in January, $15,900 in February and $13,100 in March. How much is left?"
+    answer: "You have $4,600 left in the quarter's budget."
+  choices:
+    - text: "Add the three months yourself and subtract from $45,000: they come to $41,400, leaving $3,600."
+      best: true
+    - text: "Ask the AI to show its work and accept it if the steps look tidy."
+    - text: "Check whether $45,000 was the right budget."
+    - text: "Nothing; a round number like $4,600 is probably right."
+  research_shows: >
+    $12,400 + $15,900 + $13,100 = $41,400, and $45,000 − $41,400 = $3,600. The answer is $1,000
+    too generous, which is the kind of mistake that turns into an overspent budget. The sum takes
+    a minute; MIT Sloan's advice for AI output is to always double check it.
+  arithmetic:
+    - sum: [12400, 15900, 13100]
+      equals: 41400
+    - difference: [45000, 41400]
+      equals: 3600
+    - difference: [45000, 41400]
+      not: 4600
+    - difference: [4600, 3600]
+      equals: 1000
+  sources: [nist-genai, mit-sloan-wrong]
+  moral: Money that's left over is a sum worth checking.
+  review: reviewed
+  reviewed_by: MAH
