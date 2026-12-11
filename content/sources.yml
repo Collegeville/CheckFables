@@ -110,7 +110,11 @@
   notes: >
     Factors in boldface are exact: inch to centimeter 2.54 (exact); mile to kilometer 1.609 344
     (exact); gallon (U.S.) to liter 3.785 412 (not exact). Re-read on 2026-12-11: pound
-    (avoirdupois) to kilogram 4.535 924 E-01, that is 0.4535924 (not in boldface).
+    (avoirdupois) to kilogram 4.535 924 E-01, that is 0.4535924 (not in boldface). Re-read on
+    2026-12-11 for batch 4: square yard to square meter 8.361 274 E-01; square foot to square
+    meter 9.290 304 E-02 (exact); degree Fahrenheit to Celsius as a temperature,
+    t/°C = (t/°F - 32)/1.8, and as a temperature interval, factor 5.555 556 E-01 (listed as
+    separate rows).
 
 # Added for batch 2 (2026-12-11).
 
@@ -287,3 +291,132 @@
     article if you are aware of the retraction and the reasons. Check the journal site, the
     article's metadata (CrossMark), or the Retraction Watch Database. (The page doesn't say a
     retracted paper's findings are false, so the question doesn't claim that.)
+
+# Added for batch 4 (2026-12-11).
+
+- id: nih-preprints
+  kind: guideline
+  citation: >
+    National Institutes of Health, National Library of Medicine. "NIH Preprint Pilot." PubMed
+    Central. Last modified April 16, 2026.
+  url: https://pmc.ncbi.nlm.nih.gov/about/nihpreprints/
+  checked: 2026-12-11
+  verified: yes
+  notes: >
+    Read on the page: "Preprints are complete and public drafts of scientific documents, not yet
+    certified by peer review." "Certification by peer review is the key distinction between a
+    preprint and an accepted author manuscript or published article." Readers should be aware
+    that "any aspect of the research, including the results and conclusions, may change as a
+    result of peer review." PMC and PubMed label preprints: "This is a preprint. It has not yet
+    been peer reviewed by a journal."
+
+- id: nccih-news-checklist
+  kind: guideline
+  citation: >
+    National Center for Complementary and Integrative Health (NIH). "Know the Science: Checklist
+    for Understanding Health News Stories." PDF, file dated January 31, 2025.
+  url: https://files.nccih.nih.gov/kts-checklist-for-understanding-health-news-stories-01-508.pdf
+  checked: 2026-12-11
+  verified: yes
+  notes: >
+    Read in the PDF (nine questions, written for news about complementary health approaches):
+    1, "Was the product, procedure, or device tested on people? Findings from animal or
+    laboratory research may not be immediately meaningful to your health until rigorous clinical
+    research is conducted examining the result further." 3, "Were enough people studied? When
+    the number of people in a study is small, the results aren't as strong." 6, "Were the study
+    participants similar to you in ways that may matter, such as age, race, or sex?" 8, "Is this
+    the first time a study has been reported with these results? One study rarely proves
+    anything." 9, "Was the study funded by a group that could profit financially from the study
+    findings? If so, you should be wary of the results."
+
+- id: medlineplus-checklist
+  kind: guideline
+  citation: >
+    National Library of Medicine, MedlinePlus. "Evaluating Internet Health Information: A
+    Checklist." PDF, September 2023.
+  url: https://medlineplus.gov/webeval/EvaluatingInternetHealthInformationChecklist.pdf
+  checked: 2026-12-11
+  verified: yes
+  notes: >
+    Read in the PDF. Provider: "Who is in charge of the Web site? Why are they providing the
+    site? Can you contact them?" Funding: "Where does the money to support the site come from?
+    Does the site have advertisements? Are they labeled?" Quality: "Where does the information
+    on the site come from?" "Do experts review the information that goes on the site?" "Does the
+    site avoid unbelievable or emotional claims?" "Is it up-to-date?"
+
+- id: nws-heat-vehicles
+  kind: guideline
+  citation: National Weather Service. "Children, Pets and Vehicles." Heat safety, weather.gov.
+  url: https://www.weather.gov/safety/heat-children-pets
+  checked: 2026-12-11
+  verified: yes
+  notes: >
+    Read on the page (no date shown): "It is NEVER safe to leave a toddler, disabled person or
+    pet locked in a car, even in the winter." Heat illness can happen "even on a mild day with
+    temperatures in the 70s." "Leaving the windows slightly open does not significantly decrease
+    the heating rate." (The page doesn't discuss parking in shade, so no question relies on
+    that.)
+
+- id: nws-flood-tadd
+  kind: guideline
+  citation: National Weather Service. "Turn Around Don't Drown." Flood safety, weather.gov.
+  url: https://www.weather.gov/safety/flood-turn-around-dont-drown
+  checked: 2026-12-11
+  verified: yes
+  notes: >
+    Read on the page (no date shown): "It takes just 12 inches of rushing water to carry away
+    most cars and just 2 feet of rushing water can carry away SUVs and trucks." "It is NEVER
+    safe to drive or walk into flood waters." "Never drive around the barriers blocking a flooded
+    road. The road may have collapsed under that water." 6 inches of fast-moving water can knock
+    over an adult.
+
+- id: ftc-tech-support
+  kind: guideline
+  citation: >
+    Federal Trade Commission, Consumer Advice. "How To Spot, Avoid, and Report Tech Support
+    Scams." September 2025.
+  url: https://consumer.ftc.gov/articles/how-spot-avoid-and-report-tech-support-scams
+  checked: 2026-12-11
+  verified: yes
+  notes: >
+    Read on the page: scams often start with "a fake pop-up warning that looks like it's from a
+    well-known company and urges you to call a phone number to get help." "Real security pop-up
+    warnings and messages will never ask you to call a phone number." "Legitimate tech companies
+    won't contact you by phone, email, or text message to tell you there's a problem with your
+    computer." For help, go to "someone you know and trust". (The page doesn't mention a
+    workplace IT help desk by name.)
+
+- id: ready-earthquakes
+  kind: guideline
+  citation: Ready.gov (FEMA). "Earthquakes." Last updated September 9, 2026.
+  url: https://www.ready.gov/earthquakes
+  checked: 2026-12-11
+  verified: yes
+  notes: >
+    Read on the page: Drop, "Drop where you are onto hands and knees"; Cover, "Cover your head
+    and neck with one arm and hand"; Hold On, "Hold until the shaking stops." "If you are
+    inside, stay and do not run outside; avoid doorways."
+
+- id: nws-tornado-during
+  kind: guideline
+  citation: National Weather Service. "What to do During a Tornado." Tornado safety, weather.gov.
+  url: https://www.weather.gov/safety/tornado-during
+  checked: 2026-12-11
+  verified: yes
+  notes: >
+    Read on the page (no date shown). Office or workplace: "Follow your tornado drill and proceed
+    to your tornado shelter location quickly and calmly. Stay away from windows and do not go to
+    large open rooms such as cafeterias, gymnasiums, or auditoriums." Home: "go to your
+    basement, safe room, or an interior room away from windows."
+
+- id: ftc-job-scams
+  kind: guideline
+  citation: Federal Trade Commission, Consumer Advice. "Job Scams." March 2023.
+  url: https://consumer.ftc.gov/articles/job-scams
+  checked: 2026-12-11
+  verified: yes
+  notes: >
+    Read on the page: "Honest employers, including the federal government, will never ask you to
+    pay to get a job. Anyone who does is a scammer." To check: "Look up the name of the company
+    or the person who's hiring you, plus the words 'scam,' 'review,' or 'complaint.'" "Talk to
+    someone you trust" before accepting.
