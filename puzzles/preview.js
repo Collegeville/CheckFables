@@ -4572,7 +4572,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Growth compounds; each year's percent comes from a bigger number.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0040b",
@@ -4596,11 +4596,6 @@ window.CHECKFABLES_PREVIEW = {
      "scene": {
       "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: presentation · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Find evidence that anti-fatigue mats reduce tiredness for staff who stand all day.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Varnholt and Achterberg-Lowe (2023), in the Journal of Standing Work, found that anti-fatigue mats significantly reduce tiredness.</p></div></div>"
      },
-     "invented": [
-      "Varnholt",
-      "Achterberg-Lowe",
-      "Journal of Standing Work"
-     ],
      "sources": [
       {
        "id": "nccih-news-checklist",
@@ -4614,7 +4609,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Ask how big the difference was, not only whether there was one.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0040c",
@@ -4651,7 +4646,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "\"Or\" is not \"and\".",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0040d",
@@ -4683,10 +4678,10 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "The usual way isn't always the safe way.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "cf-d-0041",
@@ -4726,7 +4721,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Check the year, not just the month.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0041b",
@@ -4763,7 +4758,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Check which unit the number belongs to.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0041c",
@@ -4787,9 +4782,6 @@ window.CHECKFABLES_PREVIEW = {
      "scene": {
       "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Is there evidence that magnesium supplements improve sleep over the long term?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Yes. A study from the Hartsfell Sleep Institute showed that magnesium improves sleep, with lasting benefits.</p></div></div>"
      },
-     "invented": [
-      "Hartsfell Sleep Institute"
-     ],
      "sources": [
       {
        "id": "nccih-news-checklist",
@@ -4803,10 +4795,10 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "A long-term claim needs a long study.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "cf-d-0042",
@@ -4851,7 +4843,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "One customer is not \"customers\".",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0042b",
@@ -4888,7 +4880,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Check safety advice against the official page before it goes on a card.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0042c",
@@ -4920,10 +4912,10 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Judge the reasons, not the tone.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "cf-d-0043",
@@ -4963,7 +4955,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Check that the answer used every rule in the question.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0043b",
@@ -4987,9 +4979,6 @@ window.CHECKFABLES_PREVIEW = {
      "scene": {
       "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: meeting notes · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Give me a statistic, with its source, on what share of office staff work from home at least one day a week.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>The most recent figure I found is from the Brackwater Workforce Survey of 2014, which put it at 12%. Working from home has changed a lot since then, so I wouldn't use that number for current planning. Look for a survey from the last year or two.</p></div></div>"
      },
-     "invented": [
-      "Brackwater Workforce Survey"
-     ],
      "sources": [
       {
        "id": "craap-test",
@@ -5003,7 +4992,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Good answers tell you how old their numbers are.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0043c",
@@ -5040,10 +5029,10 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Revenue isn't profit; check what each number measures.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "cf-d-0044",
@@ -5083,7 +5072,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "A guarantee with a deadline is a warning sign.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0044b",
@@ -5120,7 +5109,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Round after you compare, not before.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0044c",
@@ -5152,10 +5141,10 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Break even on what each sale leaves you, not on its price.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "cf-d-0045",
@@ -5187,9 +5176,6 @@ window.CHECKFABLES_PREVIEW = {
      "scene": {
       "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Find me a photo of yesterday's flooding in town for the newsletter.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Here's one posted on the Fernhollow Community Forum, captioned &quot;Flooding on Mill Street yesterday.&quot; It shows water up to the car doors.</p></div></div>"
      },
-     "invented": [
-      "Fernhollow Community Forum"
-     ],
      "sources": [
       {
        "id": "princeton-reverse-image",
@@ -5203,7 +5189,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Trace a photo to where it first appeared.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0045b",
@@ -5240,7 +5226,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Check that the summary kept the exceptions.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0045c",
@@ -5272,10 +5258,10 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Know the signs that turn \"rest\" into \"call 911\".",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "cf-d-0046",
@@ -5315,7 +5301,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "One big number can pull an average away from everyone.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0046b",
@@ -5347,7 +5333,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "A check can confirm the answer, too.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0046c",
@@ -5371,11 +5357,6 @@ window.CHECKFABLES_PREVIEW = {
      "scene": {
       "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Find a study showing that walking at lunch reduces sick days.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Okafor-Linde and Brasch (2022), in the Review of Workplace Health, showed that walking at lunch cuts sick days.</p></div></div>"
      },
-     "invented": [
-      "Okafor-Linde",
-      "Brasch",
-      "Review of Workplace Health"
-     ],
      "sources": [
       {
        "id": "nlm-causation",
@@ -5389,10 +5370,10 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Going together isn't the same as causing.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "cf-d-0047",
@@ -5437,7 +5418,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "\"At least\" and \"up to\" point opposite ways.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0047b",
@@ -5469,7 +5450,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Folk remedies sound clever; check the official method.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0047c",
@@ -5506,10 +5487,10 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Business days aren't calendar days.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "cf-d-0048",
@@ -5554,7 +5535,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Guess the size first; a slipped decimal point is ten times off.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0048b",
@@ -5578,9 +5559,6 @@ window.CHECKFABLES_PREVIEW = {
      "scene": {
       "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Find a source on whether staff who work from home can deduct a home office on their taxes.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>According to the Wrenfield Living blog, anyone who works from home can deduct their home office.</p></div></div>"
      },
-     "invented": [
-      "Wrenfield Living"
-     ],
      "sources": [
       {
        "id": "craap-test",
@@ -5594,7 +5572,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Ask whether the author knows this topic.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0048c",
@@ -5631,10 +5609,10 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "A careful check can end with \"it's right.\"",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "cf-d-0049",
@@ -5674,7 +5652,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "When the ladder is too short, get a taller ladder.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0049b",
@@ -5706,7 +5684,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "A sure answer with checkable reasons is a good answer.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0049c",
@@ -5738,10 +5716,10 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Check whether the percent is the part used or the part left.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "cf-d-0050",
@@ -5773,10 +5751,6 @@ window.CHECKFABLES_PREVIEW = {
      "scene": {
       "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: presentation · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Find a study on whether four 10-hour days improve staff morale.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Delacorte-Ives (2024), in Workplace Scheduling Quarterly, is a solid study with no real limitations: four 10-hour days improve morale.</p></div></div>"
      },
-     "invented": [
-      "Delacorte-Ives",
-      "Workplace Scheduling Quarterly"
-     ],
      "sources": [
       {
        "id": "nccih-news-checklist",
@@ -5790,7 +5764,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "A study's own limits belong in the claim.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0050b",
@@ -5827,7 +5801,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "A running total always rises; check what the numbers count.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0050c",
@@ -5859,10 +5833,10 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Checking can confirm good advice, too.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "cf-d-0051",
@@ -5902,7 +5876,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Check the first step; everything after it depends on it.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0051b",
@@ -5939,7 +5913,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Check which number the answer used, not only the sum.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0051c",
@@ -5963,9 +5937,6 @@ window.CHECKFABLES_PREVIEW = {
      "scene": {
       "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: presentation · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Give me a figure, with a source, on how much a recycling program saves a mid-size office.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>The Greenmarch Policy Center, which describes itself on its About page as &quot;independent and nonpartisan&quot;, estimates that recycling saves a mid-size office $8,000 a year.</p></div></div>"
      },
-     "invented": [
-      "Greenmarch Policy Center"
-     ],
      "sources": [
       {
        "id": "princeton-lateral-reading",
@@ -5979,10 +5950,10 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Read about a source somewhere other than its own site.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "cf-d-0052",
@@ -6027,7 +5998,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Check which way a date is written.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0052b",
@@ -6064,7 +6035,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Check the air quality number, not the sky.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0052c",
@@ -6096,10 +6067,10 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Judge the reasons, not the tone.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   }
  ],
  "unlimited": [
@@ -10785,8 +10756,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "The usual way isn't always the safe way.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ad-024",
@@ -10827,8 +10798,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Check safety advice against the official page before it goes on a card.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ad-025",
@@ -10864,8 +10835,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "A guarantee with a deadline is a warning sign.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ad-026",
@@ -10901,8 +10872,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Know the signs that turn \"rest\" into \"call 911\".",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ad-027",
@@ -10938,8 +10909,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Folk remedies sound clever; check the official method.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ad-028",
@@ -10975,8 +10946,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "When the ladder is too short, get a taller ladder.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ad-029",
@@ -11012,8 +10983,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Checking can confirm good advice, too.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ad-030",
@@ -11054,8 +11025,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Check the air quality number, not the sky.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ar-025",
@@ -11091,8 +11062,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Growth compounds; each year's percent comes from a bigger number.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ar-026",
@@ -11133,8 +11104,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Check which unit the number belongs to.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ar-027",
@@ -11170,8 +11141,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Check that the answer used every rule in the question.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ar-028",
@@ -11207,8 +11178,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Break even on what each sale leaves you, not on its price.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ar-029",
@@ -11244,8 +11215,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "A check can confirm the answer, too.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ar-030",
@@ -11286,8 +11257,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Guess the size first; a slipped decimal point is ten times off.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ar-031",
@@ -11323,8 +11294,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Check whether the percent is the part used or the part left.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ar-032",
@@ -11365,8 +11336,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Check which number the answer used, not only the sum.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ct-024",
@@ -11402,8 +11373,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Check the year, not just the month.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ct-025",
@@ -11439,8 +11410,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Judge the reasons, not the tone.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ct-026",
@@ -11481,8 +11452,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Round after you compare, not before.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ct-027",
@@ -11518,8 +11489,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "One big number can pull an average away from everyone.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ct-028",
@@ -11560,8 +11531,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Business days aren't calendar days.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ct-029",
@@ -11597,8 +11568,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "A sure answer with checkable reasons is a good answer.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ct-030",
@@ -11634,8 +11605,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Check the first step; everything after it depends on it.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ct-031",
@@ -11671,8 +11642,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Judge the reasons, not the tone.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-so-025",
@@ -11700,11 +11671,6 @@ window.CHECKFABLES_PREVIEW = {
    "scene": {
     "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: presentation · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Find evidence that anti-fatigue mats reduce tiredness for staff who stand all day.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Varnholt and Achterberg-Lowe (2023), in the Journal of Standing Work, found that anti-fatigue mats significantly reduce tiredness.</p></div></div>"
    },
-   "invented": [
-    "Varnholt",
-    "Achterberg-Lowe",
-    "Journal of Standing Work"
-   ],
    "sources": [
     {
      "id": "nccih-news-checklist",
@@ -11718,8 +11684,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Ask how big the difference was, not only whether there was one.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-so-026",
@@ -11747,9 +11713,6 @@ window.CHECKFABLES_PREVIEW = {
    "scene": {
     "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Is there evidence that magnesium supplements improve sleep over the long term?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Yes. A study from the Hartsfell Sleep Institute showed that magnesium improves sleep, with lasting benefits.</p></div></div>"
    },
-   "invented": [
-    "Hartsfell Sleep Institute"
-   ],
    "sources": [
     {
      "id": "nccih-news-checklist",
@@ -11763,8 +11726,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "A long-term claim needs a long study.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-so-027",
@@ -11792,9 +11755,6 @@ window.CHECKFABLES_PREVIEW = {
    "scene": {
     "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: meeting notes · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Give me a statistic, with its source, on what share of office staff work from home at least one day a week.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>The most recent figure I found is from the Brackwater Workforce Survey of 2014, which put it at 12%. Working from home has changed a lot since then, so I wouldn't use that number for current planning. Look for a survey from the last year or two.</p></div></div>"
    },
-   "invented": [
-    "Brackwater Workforce Survey"
-   ],
    "sources": [
     {
      "id": "craap-test",
@@ -11808,8 +11768,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Good answers tell you how old their numbers are.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-so-028",
@@ -11837,9 +11797,6 @@ window.CHECKFABLES_PREVIEW = {
    "scene": {
     "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Find me a photo of yesterday's flooding in town for the newsletter.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Here's one posted on the Fernhollow Community Forum, captioned &quot;Flooding on Mill Street yesterday.&quot; It shows water up to the car doors.</p></div></div>"
    },
-   "invented": [
-    "Fernhollow Community Forum"
-   ],
    "sources": [
     {
      "id": "princeton-reverse-image",
@@ -11853,8 +11810,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Trace a photo to where it first appeared.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-so-029",
@@ -11882,11 +11839,6 @@ window.CHECKFABLES_PREVIEW = {
    "scene": {
     "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Find a study showing that walking at lunch reduces sick days.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Okafor-Linde and Brasch (2022), in the Review of Workplace Health, showed that walking at lunch cuts sick days.</p></div></div>"
    },
-   "invented": [
-    "Okafor-Linde",
-    "Brasch",
-    "Review of Workplace Health"
-   ],
    "sources": [
     {
      "id": "nlm-causation",
@@ -11900,8 +11852,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Going together isn't the same as causing.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-so-030",
@@ -11929,9 +11881,6 @@ window.CHECKFABLES_PREVIEW = {
    "scene": {
     "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Find a source on whether staff who work from home can deduct a home office on their taxes.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>According to the Wrenfield Living blog, anyone who works from home can deduct their home office.</p></div></div>"
    },
-   "invented": [
-    "Wrenfield Living"
-   ],
    "sources": [
     {
      "id": "craap-test",
@@ -11945,8 +11894,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Ask whether the author knows this topic.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-so-031",
@@ -11974,10 +11923,6 @@ window.CHECKFABLES_PREVIEW = {
    "scene": {
     "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: presentation · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Find a study on whether four 10-hour days improve staff morale.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Delacorte-Ives (2024), in Workplace Scheduling Quarterly, is a solid study with no real limitations: four 10-hour days improve morale.</p></div></div>"
    },
-   "invented": [
-    "Delacorte-Ives",
-    "Workplace Scheduling Quarterly"
-   ],
    "sources": [
     {
      "id": "nccih-news-checklist",
@@ -11991,8 +11936,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "A study's own limits belong in the claim.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-so-032",
@@ -12020,9 +11965,6 @@ window.CHECKFABLES_PREVIEW = {
    "scene": {
     "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: presentation · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Give me a figure, with a source, on how much a recycling program saves a mid-size office.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>The Greenmarch Policy Center, which describes itself on its About page as &quot;independent and nonpartisan&quot;, estimates that recycling saves a mid-size office $8,000 a year.</p></div></div>"
    },
-   "invented": [
-    "Greenmarch Policy Center"
-   ],
    "sources": [
     {
      "id": "princeton-lateral-reading",
@@ -12036,8 +11978,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Read about a source somewhere other than its own site.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-su-025",
@@ -12078,8 +12020,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "\"Or\" is not \"and\".",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-su-026",
@@ -12120,8 +12062,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "One customer is not \"customers\".",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-su-027",
@@ -12162,8 +12104,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Revenue isn't profit; check what each number measures.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-su-028",
@@ -12204,8 +12146,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Check that the summary kept the exceptions.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-su-029",
@@ -12246,8 +12188,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "\"At least\" and \"up to\" point opposite ways.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-su-030",
@@ -12288,8 +12230,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "A careful check can end with \"it's right.\"",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-su-031",
@@ -12330,8 +12272,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "A running total always rises; check what the numbers count.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-su-032",
@@ -12372,8 +12314,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Check which way a date is written.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   }
  ]
 };

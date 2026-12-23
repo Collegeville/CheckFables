@@ -707,7 +707,8 @@
     the three. Small joining words decide what a policy covers.
   sources: [caulfield-sift, nist-genai]
   moral: "\"Or\" is not \"and\"."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: su-026
   type: summary
@@ -732,7 +733,8 @@
     thinks. Check who said it before a summary speaks for a crowd.
   sources: [caulfield-sift, nist-genai]
   moral: One customer is not "customers".
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: su-027
   type: summary
@@ -768,7 +770,8 @@
       equals: -20
   sources: [caulfield-sift, nist-genai]
   moral: Revenue isn't profit; check what each number measures.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: su-028
   type: summary
@@ -794,7 +797,8 @@
     tend to drop them first.
   sources: [caulfield-sift, nist-genai]
   moral: Check that the summary kept the exceptions.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: su-029
   type: summary
@@ -819,7 +823,8 @@
     around a threshold as carefully as the number.
   sources: [caulfield-sift, nist-genai]
   moral: "\"At least\" and \"up to\" point opposite ways."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: su-030
   type: summary
@@ -843,7 +848,8 @@
     a summary means reading it against the original, and sometimes the two agree.
   sources: [caulfield-sift, mit-sloan-wrong]
   moral: A careful check can end with "it's right."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: su-031
   type: summary
@@ -875,7 +881,8 @@
       is: true
   sources: [caulfield-sift, nist-genai]
   moral: A running total always rises; check what the numbers count.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: su-032
   type: summary
@@ -901,4 +908,5 @@
     could be read two ways, check which way the writer meant it.
   sources: [caulfield-sift, nist-genai]
   moral: Check which way a date is written.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH

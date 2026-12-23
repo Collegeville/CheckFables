@@ -696,7 +696,8 @@
   invented: [Varnholt, Achterberg-Lowe, Journal of Standing Work]
   sources: [nccih-news-checklist, caulfield-sift]
   moral: Ask how big the difference was, not only whether there was one.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: so-026
   type: source
@@ -723,7 +724,8 @@
   invented: [Hartsfell Sleep Institute]
   sources: [nccih-news-checklist, caulfield-sift]
   moral: A long-term claim needs a long study.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: so-027
   type: source
@@ -748,7 +750,8 @@
   invented: [Brackwater Workforce Survey]
   sources: [craap-test, caulfield-sift]
   moral: Good answers tell you how old their numbers are.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: so-028
   type: source
@@ -774,7 +777,8 @@
   invented: [Fernhollow Community Forum]
   sources: [princeton-reverse-image, caulfield-sift]
   moral: Trace a photo to where it first appeared.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: so-029
   type: source
@@ -801,7 +805,8 @@
   invented: [Okafor-Linde, Brasch, Review of Workplace Health]
   sources: [nlm-causation, caulfield-sift]
   moral: Going together isn't the same as causing.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: so-030
   type: source
@@ -829,7 +834,8 @@
   invented: [Wrenfield Living]
   sources: [craap-test, caulfield-sift]
   moral: Ask whether the author knows this topic.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: so-031
   type: source
@@ -857,7 +863,8 @@
   invented: [Delacorte-Ives, Workplace Scheduling Quarterly]
   sources: [nccih-news-checklist, nist-genai]
   moral: A study's own limits belong in the claim.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: so-032
   type: source
@@ -884,4 +891,5 @@
   invented: [Greenmarch Policy Center]
   sources: [princeton-lateral-reading, caulfield-sift]
   moral: Read about a source somewhere other than its own site.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH

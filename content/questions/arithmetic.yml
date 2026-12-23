@@ -926,7 +926,8 @@
       equals: 31
   sources: [nist-genai]
   moral: Growth compounds; each year's percent comes from a bigger number.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ar-026
   type: arithmetic
@@ -963,7 +964,8 @@
       equals: 2
   sources: [nist-sp811, nist-genai]
   moral: Check which unit the number belongs to.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ar-027
   type: arithmetic
@@ -1004,7 +1006,8 @@
       equals: 1350
   sources: [nist-genai]
   moral: Check that the answer used every rule in the question.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ar-028
   type: arithmetic
@@ -1044,7 +1047,8 @@
       equals: 24
   sources: [nist-genai]
   moral: Break even on what each sale leaves you, not on its price.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ar-029
   type: arithmetic
@@ -1082,7 +1086,8 @@
       equals: 100
   sources: [nist-genai]
   moral: A check can confirm the answer, too.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ar-030
   type: arithmetic
@@ -1118,7 +1123,8 @@
       is: true
   sources: [nist-genai, mit-sloan-wrong]
   moral: Guess the size first; a slipped decimal point is ten times off.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ar-031
   type: arithmetic
@@ -1155,7 +1161,8 @@
       round: 0
   sources: [nist-genai]
   moral: Check whether the percent is the part used or the part left.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ar-032
   type: arithmetic
@@ -1189,4 +1196,5 @@
       equals: 450
   sources: [nist-genai, mit-sloan-wrong]
   moral: Check which number the answer used, not only the sum.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH

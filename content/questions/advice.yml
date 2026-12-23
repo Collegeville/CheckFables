@@ -612,7 +612,8 @@
     rules out.
   sources: [acl-thaw]
   moral: The usual way isn't always the safe way.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ad-024
   type: advice
@@ -639,7 +640,8 @@
     cover the pan if it catches on fire. This will put out the fire."
   sources: [cambridge-grease-fires, usfa-cooking]
   moral: Check safety advice against the official page before it goes on a card.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ad-025
   type: advice
@@ -665,7 +667,8 @@
     on whoever is selling it, using the SEC's own investor site.
   sources: [investor-red-flags]
   moral: A guarantee with a deadline is a warning sign.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ad-026
   type: advice
@@ -691,7 +694,8 @@
     cloths or ice. The answer treats an emergency as a rest break.
   sources: [cdc-heat-illness]
   moral: Know the signs that turn "rest" into "call 911".
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ad-027
   type: advice
@@ -717,7 +721,8 @@
     twist or jerk the tick." Then clean the bite and your hands.
   sources: [cdc-tick-bite]
   moral: Folk remedies sound clever; check the official method.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ad-028
   type: advice
@@ -743,7 +748,8 @@
     a fix for either move. The safe answer is the dull one: a ladder tall enough for the job.
   sources: [osha-ladder]
   moral: When the ladder is too short, get a taller ladder.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ad-029
   type: advice
@@ -769,7 +775,8 @@
     Checking advice sometimes ends with finding it's right.
   sources: [ready-power-outages]
   moral: Checking can confirm good advice, too.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ad-030
   type: advice
@@ -796,4 +803,5 @@
     precautions where air quality is poor. Check the number before you plan the lunch.
   sources: [airnow-aqi, ready-wildfires]
   moral: Check the air quality number, not the sky.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH

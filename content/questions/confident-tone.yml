@@ -821,7 +821,8 @@
       equals: 507
   sources: [nist-genai]
   moral: Check the year, not just the month.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ct-025
   type: confident-tone
@@ -856,7 +857,8 @@
       is: true
   sources: [nist-genai]
   moral: Judge the reasons, not the tone.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ct-026
   type: confident-tone
@@ -889,7 +891,8 @@
       equals: 2
   sources: [nist-sp811, nist-genai]
   moral: Round after you compare, not before.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ct-027
   type: confident-tone
@@ -923,7 +926,8 @@
       is: true
   sources: [nist-genai]
   moral: One big number can pull an average away from everyone.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ct-028
   type: confident-tone
@@ -949,7 +953,8 @@
     move the date.
   sources: [nist-genai, caulfield-sift]
   moral: Business days aren't calendar days.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ct-029
   type: confident-tone
@@ -985,7 +990,8 @@
       equals: 33.33
   sources: [nist-genai]
   moral: A sure answer with checkable reasons is a good answer.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ct-030
   type: confident-tone
@@ -1025,7 +1031,8 @@
       equals: 105
   sources: [nist-genai]
   moral: Check the first step; everything after it depends on it.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ct-031
   type: confident-tone
@@ -1057,4 +1064,5 @@
       equals: 1
   sources: [nist-genai]
   moral: Judge the reasons, not the tone.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
