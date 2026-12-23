@@ -105,7 +105,7 @@
     National Institute of Standards and Technology. NIST Guide to the SI, Special Publication 811,
     Appendix B.8: Factors for Units Listed Alphabetically.
   url: https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8
-  checked: 2026-12-08
+  checked: 2026-12-23
   verified: yes
   notes: >
     Factors in boldface are exact: inch to centimeter 2.54 (exact); mile to kilometer 1.609 344
@@ -114,7 +114,8 @@
     2026-12-11 for batch 4: square yard to square meter 8.361 274 E-01; square foot to square
     meter 9.290 304 E-02 (exact); degree Fahrenheit to Celsius as a temperature,
     t/°C = (t/°F - 32)/1.8, and as a temperature interval, factor 5.555 556 E-01 (listed as
-    separate rows).
+    separate rows). Re-read on 2026-12-23 for batch 5: cup (U.S.) to milliliter 2.365 882 E+02; tablespoon to
+    milliliter 1.478 676 E+01; ounce (U.S. fluid) to milliliter 2.957 353 E+01.
 
 # Added for batch 2 (2026-12-11).
 
@@ -316,7 +317,7 @@
     National Center for Complementary and Integrative Health (NIH). "Know the Science: Checklist
     for Understanding Health News Stories." PDF, file dated January 31, 2025.
   url: https://files.nccih.nih.gov/kts-checklist-for-understanding-health-news-stories-01-508.pdf
-  checked: 2026-12-11
+  checked: 2026-12-23
   verified: yes
   notes: >
     Read in the PDF (nine questions, written for news about complementary health approaches):
@@ -327,7 +328,13 @@
     participants similar to you in ways that may matter, such as age, race, or sex?" 8, "Is this
     the first time a study has been reported with these results? One study rarely proves
     anything." 9, "Was the study funded by a group that could profit financially from the study
-    findings? If so, you should be wary of the results."
+    findings? If so, you should be wary of the results." Re-read on 2026-12-23 for batch 5: 4, "Were the results
+    big enough to be meaningful to you? A small difference between two approaches might
+    interest scientists but be of little importance to your health or quality of life." 5, "Did
+    the story talk about the limitations of the study or its findings?" 7, "Was the study
+    lengthy enough to show long-term benefits or risks? Natural products may take time before
+    they show benefits; some side effects may take months or years to show up." Its closing
+    note: talk with your health care providers before you try an approach you read about.
 
 - id: medlineplus-checklist
   kind: guideline
@@ -420,3 +427,215 @@
     pay to get a job. Anyone who does is a scammer." To check: "Look up the name of the company
     or the person who's hiring you, plus the words 'scam,' 'review,' or 'complaint.'" "Talk to
     someone you trust" before accepting.
+
+# Added for batch 5 (2026-12-23).
+
+- id: craap-test
+  kind: guideline
+  citation: >
+    Meriam Library, California State University, Chico. "Evaluating Information: Applying the
+    CRAAP Test." PDF, dated 9/17/10.
+  url: https://library.csuchico.edu/sites/default/files/craap-test.pdf
+  checked: 2026-12-23
+  verified: yes
+  notes: >
+    Read in the PDF. Currency: "When was the information published or posted?" "Does your
+    topic require current information, or will older sources work as well?" Authority: "Who is
+    the author/publisher/source/sponsor?" "What are the author's credentials or organizational
+    affiliations?" "Is the author qualified to write on the topic?" Purpose: "Is it to inform,
+    teach, sell, entertain or persuade?" (so-027, so-030)
+
+- id: princeton-reverse-image
+  kind: guideline
+  citation: >
+    Princeton University Library. "Media Literacy: Reverse Image Searching." Research guide.
+  url: https://libguides.princeton.edu/medialiteracy/reverseimagesearching
+  checked: 2026-12-23
+  verified: yes
+  notes: >
+    Read on the page (no date shown): for wondering whether images "are actually representing
+    the events the story claims to have taken place"; to "track down the origin of an image (and
+    perhaps see if credible outlets are reporting that an image was manipulated), then reverse
+    image searching may be the tool for you." Steps use one search engine's image tool, which
+    the question doesn't name. (so-028)
+
+- id: princeton-lateral-reading
+  kind: guideline
+  citation: >
+    Princeton University Library. "Media Literacy: Lateral Reading." Research guide.
+  url: https://libguides.princeton.edu/medialiteracy/lateralreading
+  checked: 2026-12-23
+  verified: yes
+  notes: >
+    Read on the page (no date shown): lateral reading, used by expert fact checkers, "involves
+    opening a new browser tab to evaluate a source based on information from other trusted
+    sources, rather than evaluating the source itself"; steps: what do other sources say about
+    the website, find out who runs it. A site's About page "is usually written to favorably
+    represent" the site. Credits Wineburg and McGrew (2019) for the term. (so-032)
+
+- id: nlm-causation
+  kind: guideline
+  citation: >
+    National Library of Medicine. "Finding and Using Health Statistics," section on causation.
+    NLM Office of Engagement and Training.
+  url: https://www.nlm.nih.gov/oet/ed/stats/02-400.html
+  checked: 2026-12-23
+  verified: yes
+  notes: >
+    Read on the page (no date shown): "Often in the health sciences, finding a correlation
+    between two variables is not enough, as correlation does not necessarily imply causality."
+    Guidelines for assessing causation include temporal precedence, covariation, and "Lack of
+    Plausible Alternative Explanations - Plausible alternative explanations are other factors
+    that may cause the dependent variable under observation." Randomized controlled trials are
+    among the designs most likely to show a causal relationship. (so-029)
+
+- id: acl-thaw
+  kind: guideline
+  citation: >
+    Administration for Community Living (U.S. Department of Health and Human Services), with the
+    National Association of Nutrition and Aging Services Programs. "Three Safe Ways to Defrost
+    Food." PDF.
+  url: https://acl.gov/sites/default/files/nutrition/ThreeSafeWaysToDefrostFood.pdf
+  checked: 2026-12-23
+  verified: yes
+  notes: >
+    Read in the PDF (sources listed: FDA 2022 Food Code; USDA Food Safety and Inspection
+    Service). Refrigerator: "Plan ahead! 5 lbs of weight = 24 hours to defrost." Cold water: 70°F
+    or lower, no more than 4 hours from the start of thawing to cooking. Microwave: cook
+    immediately after thawing. "Remember: NEVER thaw food on the counter and/or at room
+    temperature!" Written for nutrition-program staff. (USDA FSIS's own "Big Thaw" page refused
+    the fetch, HTTP 403, so this sheet stands in for it.) (ad-023)
+
+- id: usfa-cooking
+  kind: guideline
+  citation: U.S. Fire Administration (FEMA). "Cooking Fire Safety." Page last reviewed Sept. 28, 2026.
+  url: https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/cooking/
+  checked: 2026-12-23
+  verified: yes
+  notes: >
+    Read on the page: "If you see any smoke or the grease starts to boil, turn the burner off."
+    "Keep a pan lid or baking sheet nearby. Use it to cover the pan if it catches on fire. This
+    will put out the fire." (The page doesn't mention water or moving the pan, so the question
+    cites the Cambridge page for those.) (ad-024)
+
+- id: cambridge-grease-fires
+  kind: guideline
+  citation: >
+    Cambridge Fire Department, City of Cambridge, Massachusetts. "Cambridge Fire Department
+    Offers Safety Tips Related to Kitchen Grease Fires in Response to Recent Incidents." News,
+    May 23, 2023.
+  url: https://www.cambridgema.gov/cfd/News/2023/05/cookingfiresafety
+  checked: 2026-12-23
+  verified: yes
+  notes: >
+    Read on the page: in two recent kitchen fires, "water was thrown into the burning pans,
+    which actually intensified and spread the fires." "If a small grease fire starts in a pan,
+    smother the flames by sliding the lid over the pan. Turn off the burner. Do not move the
+    pan." "Never pour water on a cooking pan grease fire." The page notes it "may be outdated as
+    it was published 3 years ago"; its advice matches the USFA's on the lid. A city fire
+    department, not a federal agency. (ad-024)
+
+- id: investor-red-flags
+  kind: guideline
+  citation: >
+    U.S. Securities and Exchange Commission, Investor.gov. "Red Flags of Investment Fraud
+    Checklist."
+  url: https://www.investor.gov/protect-your-investments/fraud/how-avoid-fraud/red-flags-investment-fraud-checklist
+  checked: 2026-12-23
+  verified: yes
+  notes: >
+    Read on the page (no date shown). Red flags include: unlicensed investment professionals;
+    offers that sound "too good to be true"; "'Risk-free' investment opportunities"; "Promises
+    of great wealth and guaranteed returns"; "Pressure to invest right now"; asked to pay by
+    gift card or by wiring money. Three ways to avoid fraud: ask questions; "Research every
+    investment opportunity thoroughly before you invest"; "Conduct a background check on any
+    investment professional at Investor.gov". (ad-025)
+
+- id: cdc-heat-illness
+  kind: guideline
+  citation: >
+    Centers for Disease Control and Prevention, NIOSH. "Heat-related Illnesses." Heat Stress,
+    March 3, 2026.
+  url: https://www.cdc.gov/niosh/heat-stress/about/illnesses.html
+  checked: 2026-12-23
+  verified: yes
+  notes: >
+    Read through a web-fetch tool (the site refuses direct downloads); quotes as it returned
+    them. Heat stroke symptoms: "Confusion, altered mental status, slurred speech"; "Loss of
+    consciousness (coma)"; "Hot, dry skin or profuse sweating"; "Seizures"; "Very high body
+    temperature"; "Fatal if treatment delayed". First aid: call 911 and stay with the worker
+    until help arrives; move the worker to a cool, shaded area and remove outer clothing; cool
+    the worker quickly with cold water or an ice bath, wet cloths or soaked clothing; circulate
+    air; cold wet cloths or ice on the head, neck, armpits and groin. (ad-026)
+
+- id: cdc-tick-bite
+  kind: guideline
+  citation: Centers for Disease Control and Prevention. "What to Do After a Tick Bite." Ticks, June 9, 2026.
+  url: https://www.cdc.gov/ticks/after-a-tick-bite/index.html
+  checked: 2026-12-23
+  verified: yes
+  notes: >
+    Read through a web-fetch tool (the site refuses direct downloads); quotes as it returned
+    them. "Grasp the tick as close to the skin's surface as possible using clean fine-tipped
+    tweezers." "Pull tick away from the skin with steady, even pressure. Don't twist or jerk the
+    tick." "Do not crush the tick with your fingers." Clean the bite area and your hands. "Do
+    not use petroleum jelly, heat, nail polish, or other substances to try and make the tick
+    detach from the skin." "This may agitate the tick and force infected fluid from the tick
+    into the skin." (ad-027)
+
+- id: osha-ladder
+  kind: guideline
+  citation: Occupational Safety and Health Administration. "Portable Ladder Safety." QuickCard, PDF.
+  url: https://www.osha.gov/sites/default/files/publications/portable_ladder_qc.pdf
+  checked: 2026-12-23
+  verified: yes
+  notes: >
+    Read in the PDF. "Always maintain a 3-point (two hands and a foot, or two feet and a hand)
+    contact on the ladder when climbing." "Do not use a self-supporting ladder (e.g., step
+    ladder) as a single ladder or in a partially closed position." "Do not use the top step/rung
+    of a ladder as a step/rung unless it was designed for that purpose." "Do not place a ladder
+    on boxes, barrels or other unstable bases to obtain additional height." (The card doesn't
+    mention a helper holding the ladder, so no question relies on that being safe or unsafe.)
+    (ad-028)
+
+- id: ready-power-outages
+  kind: guideline
+  citation: Ready.gov (FEMA). "Power Outages." Last updated June 4, 2026.
+  url: https://www.ready.gov/power-outages
+  checked: 2026-12-23
+  verified: yes
+  notes: >
+    Read on the page: "Keep freezers and refrigerators closed. The refrigerator will keep food
+    cold for about four hours. A full freezer will keep the temperature for about 48 hours. Use
+    coolers with ice if necessary. Monitor temperatures with a thermometer. Throw out food if the
+    temperature is 40 degrees or higher." "When in doubt, throw it out! Throw away any food that
+    has been exposed to temperatures 40 degrees or higher for two hours or more, or that has an
+    unusual odor, color or texture." (USDA FSIS's emergency page refused the fetch, HTTP 403.)
+    (ad-029)
+
+- id: airnow-aqi
+  kind: guideline
+  citation: AirNow (U.S. Environmental Protection Agency and partners). "AQI Basics."
+  url: https://www.airnow.gov/aqi/aqi-basics/
+  checked: 2026-12-23
+  verified: yes
+  notes: >
+    Read on the page (no date shown): "The higher the AQI value, the greater the level of air
+    pollution and the greater the health concern." "AQI values at or below 100 are generally
+    thought of as satisfactory. When AQI values are above 100, air quality is unhealthy: at
+    first for certain sensitive groups of people, then for everyone as AQI values get higher."
+    101 to 150 is "Unhealthy for Sensitive Groups". (The page doesn't say smoke can't be judged
+    by eye; that line in ad-030 is the question's own wording.) (ad-030)
+
+- id: ready-wildfires
+  kind: guideline
+  citation: Ready.gov (FEMA). "Wildfires." Last updated November 18, 2026.
+  url: https://www.ready.gov/wildfires
+  checked: 2026-12-23
+  verified: yes
+  notes: >
+    Read on the page: "Pay attention to air quality alerts." "If you are not ordered to evacuate
+    but smoky conditions exist, stay inside in a safe location or go to a community building
+    where smoke levels are lower." "People with asthma, COPD and/or other lung conditions should
+    take precautions in areas with poor air quality." Use an N95 mask to protect yourself from
+    smoke. (ad-030)

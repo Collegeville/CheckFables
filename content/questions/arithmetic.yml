@@ -886,3 +886,315 @@
   moral: A yearly deal is worth one multiplication.
   review: reviewed
   reviewed_by: MAH
+
+# Batch 5 (2026-12-23): drafts for Mike's review.
+
+- id: ar-025
+  type: arithmetic
+  style: spot-the-flaw
+  prompt: >
+    Your club's membership has been growing about 10% a year, and you asked an AI to project it
+    for the board.
+  exchange:
+    context: spreadsheet
+    task: "We have 1,000 members, and membership grows 10% a year. How many members will we have in 3 years?"
+    answer: "10% a year for 3 years is 30%, so you'll have 1,300 members."
+  choices:
+    - text: "Each year's 10% comes from the year before's bigger number: 1,100, then 1,210, then 1,331, not 1,300."
+      best: true
+    - text: "It's 3,000: another 1,000 members each year."
+    - text: "Growth can't be projected more than a year ahead."
+    - text: "Nothing; 1,300 is right."
+  research_shows: >
+    Growth of 10% a year multiplies by 1.1 each year, and each year starts from where the last
+    one ended: 1,000 × 1.1 = 1,100, then 1,100 × 1.1 = 1,210, then 1,210 × 1.1 = 1,331. Adding
+    the three 10%s gives 30% and 1,000 × 1.3 = 1,300, which counts each year's growth on the
+    starting 1,000 only. The gap is 31 members here, and it widens every year the projection
+    runs.
+  arithmetic:
+    - product: [1000, 1.1]
+      equals: 1100
+    - product: [1100, 1.1]
+      equals: 1210
+    - product: [1210, 1.1]
+      equals: 1331
+    - product: [1210, 1.1]
+      not: 1300
+    - product: [1000, 1.3]
+      equals: 1300
+    - difference: [1331, 1300]
+      equals: 31
+  sources: [nist-genai]
+  moral: Growth compounds; each year's percent comes from a bigger number.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: ar-026
+  type: arithmetic
+  style: spot-the-flaw
+  prompt: >
+    You're making salad dressing for the team lunch, and the only measuring spoon you can find
+    is a tablespoon. You asked an AI to convert the recipe's oil.
+  exchange:
+    context: recipe
+    task: "The recipe needs 1/4 cup of olive oil. I only have a tablespoon. How many tablespoons is that?"
+    answer: "1/4 cup is 2 tablespoons."
+  choices:
+    - text: "A cup is 16 tablespoons, so a quarter cup is 4 tablespoons, not 2; 2 is the number of fluid ounces."
+      best: true
+    - text: "A quarter cup is 8 tablespoons."
+    - text: "Cups and tablespoons can't be converted."
+    - text: "Nothing; 2 tablespoons is right."
+  research_shows: >
+    NIST lists a U.S. cup as 236.5882 milliliters and a tablespoon as 14.78676, so a cup is
+    236.5882 ÷ 14.78676 = 16 tablespoons, and a quarter cup is 16 ÷ 4 = 4. The answer's 2 is
+    the number of fluid ounces in a quarter cup: NIST's fluid ounce is 29.57353 milliliters, so
+    a cup is 8 fluid ounces and a quarter cup is 2. The two units are easy to mix up, and the
+    dressing would get half its oil.
+  arithmetic:
+    - ratio: [236.5882, 14.78676]
+      equals: 16
+    - ratio: [16, 4]
+      equals: 4
+    - ratio: [16, 4]
+      not: 2
+    - ratio: [236.5882, 29.57353]
+      equals: 8
+    - ratio: [8, 4]
+      equals: 2
+  sources: [nist-sp811, nist-genai]
+  moral: Check which unit the number belongs to.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: ar-027
+  type: arithmetic
+  style: spot-the-flaw
+  prompt: >
+    You worked late most of this week, and you asked an AI what your paycheck should show.
+  exchange:
+    context: spreadsheet
+    task: "I'm paid $20 an hour, with time and a half for hours over 40 in a week. I worked 45 hours this week. What should I be paid?"
+    answer: "45 hours at $20 an hour is $900."
+  choices:
+    - text: "It left out the overtime the task described: 40 hours at $20 is $800, and 5 hours at $30 is $150, so $950."
+      best: true
+    - text: "All 45 hours should be paid at $30, so $1,350."
+    - text: "Time and a half means $21.50 an hour for the extra hours."
+    - text: "Nothing; $900 is right."
+  research_shows: >
+    The first 40 hours pay 40 × $20 = $800. The other 45 − 40 = 5 hours are paid at time and a
+    half, $20 × 1.5 = $30, so 5 × $30 = $150, and the week comes to $950. The answer's
+    45 × $20 = $900 is right as a product and ignores the rule the task gave. Paying all 45 hours
+    at $30 ($1,350) goes wrong the other way.
+  arithmetic:
+    - product: [40, 20]
+      equals: 800
+    - difference: [45, 40]
+      equals: 5
+    - product: [20, 1.5]
+      equals: 30
+    - product: [5, 30]
+      equals: 150
+    - sum: [800, 150]
+      equals: 950
+    - sum: [800, 150]
+      not: 900
+    - product: [45, 20]
+      equals: 900
+    - product: [45, 30]
+      equals: 1350
+  sources: [nist-genai]
+  moral: Check that the answer used every rule in the question.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: ar-028
+  type: arithmetic
+  style: spot-the-flaw
+  prompt: >
+    You're running a paid workshop and asked an AI how many tickets you must sell to cover the
+    room.
+  exchange:
+    context: spreadsheet
+    task: "The room costs $600. Tickets are $20, and each attendee's lunch costs us $5. How many tickets do we need to sell to break even?"
+    answer: "$600 ÷ $20 is 30, so you need to sell 30 tickets."
+  choices:
+    - text: "It forgot the lunch: each ticket brings in only $15 after the $5 lunch, so you need 40 tickets."
+      best: true
+    - text: "It should divide by $25, the ticket plus the lunch: 24 tickets."
+    - text: "You need 600 tickets, one for each dollar of the room."
+    - text: "Nothing; 30 tickets is right."
+  research_shows: >
+    Each ticket brings in $20 but costs $5 in lunch, so it leaves $20 − $5 = $15 toward the room.
+    $600 ÷ $15 = 40 tickets. At 30 tickets you'd have only 30 × $15 = $450 for a $600 room.
+    Adding the lunch to the price ($20 + $5 = $25, so 24 tickets) goes the wrong way: the lunch
+    is a cost, not income.
+  arithmetic:
+    - difference: [20, 5]
+      equals: 15
+    - ratio: [600, 15]
+      equals: 40
+    - ratio: [600, 15]
+      not: 30
+    - ratio: [600, 20]
+      equals: 30
+    - product: [30, 15]
+      equals: 450
+    - sum: [20, 5]
+      equals: 25
+    - ratio: [600, 25]
+      equals: 24
+  sources: [nist-genai]
+  moral: Break even on what each sale leaves you, not on its price.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: ar-029
+  type: arithmetic
+  style: spot-the-flaw
+  prompt: >
+    You're renting a car for a one-day, 300-mile round trip to a trade show, and two rental
+    companies have different rates. You asked an AI which is cheaper.
+  exchange:
+    context: travel
+    task: "Company A charges $45 a day plus $0.30 a mile. Company B charges $75 a day with unlimited miles. It's one day and 300 miles. Which is cheaper?"
+    answer: "Company B. At Company A, the 300 miles cost $90 on top of the $45 day rate, $135 in all, against $75 at Company B. Company A would only be cheaper on trips under 100 miles."
+  choices:
+    - text: "Nothing; its sums check out: $135 at Company A and $75 at Company B."
+      best: true
+    - text: "Company A is cheaper, since $45 is less than $75."
+    - text: "Company A costs $45.30, the day rate plus the mileage rate."
+    - text: "The two rates can't be compared."
+  research_shows: >
+    The answer holds up. At Company A, 300 × $0.30 = $90 in mileage, plus $45 is $135, which is
+    $60 more than Company B's $75. Its "under 100 miles" checks out too: Company B costs
+    $75 − $45 = $30 more a day, and $30 ÷ $0.30 = 100 miles. Checking sometimes ends with
+    "it's right."
+  arithmetic:
+    - product: [300, 0.3]
+      equals: 90
+    - sum: [45, 90]
+      equals: 135
+    - sum: [45, 90]
+      not: 75
+    - difference: [135, 75]
+      equals: 60
+    - difference: [75, 45]
+      equals: 30
+    - ratio: [30, 0.3]
+      equals: 100
+  sources: [nist-genai]
+  moral: A check can confirm the answer, too.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: ar-030
+  type: arithmetic
+  style: check-first
+  prompt: >
+    You drove your own car to client sites this month, and you asked an AI to work out your
+    mileage claim.
+  exchange:
+    context: spreadsheet
+    task: "I drove 240 miles for work this month. Mileage is reimbursed at $0.70 a mile. What do I claim?"
+    answer: "Claim $16.80 for the 240 miles."
+  choices:
+    - text: "Do a quick sense check: 70 cents a mile for 240 miles is well over $100. It's 240 × $0.70 = $168."
+      best: true
+    - text: "Ask the AI to show its steps."
+    - text: "Look up whether $0.70 a mile is the current rate."
+    - text: "Nothing; a figure to the cent must be exact."
+  research_shows: >
+    240 × $0.70 = $168. The answer's $16.80 is what 7 cents a mile would pay (240 × $0.07): a
+    decimal point one place off, and ten times too little. A rough check catches it before any
+    exact sum: 240 miles at well over half a dollar each has to come to more than $100. MIT
+    Sloan's advice for AI output is to always double check it.
+  arithmetic:
+    - product: [240, 0.7]
+      equals: 168
+    - product: [240, 0.7]
+      not: 16.8
+    - product: [240, 0.07]
+      equals: 16.8
+    - ratio: [168, 16.8]
+      equals: 10
+    - greater: [168, 100]
+      is: true
+  sources: [nist-genai, mit-sloan-wrong]
+  moral: Guess the size first; a slipped decimal point is ten times off.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: ar-031
+  type: arithmetic
+  style: spot-the-flaw
+  prompt: >
+    Your team has spent part of its training budget, and you asked an AI for a line in the
+    monthly update.
+  exchange:
+    context: spreadsheet
+    task: "Our training budget is $24,000, and we've spent $18,000. What percent of the budget is left?"
+    answer: "75% of the training budget is left."
+  choices:
+    - text: "75% is what's been spent: $18,000 of $24,000. What's left is $6,000, which is 25%."
+      best: true
+    - text: "It's 33% left: $6,000 out of the $18,000 spent."
+    - text: "What's left is $6,000, and an amount can't be a percent."
+    - text: "Nothing; 75% is left."
+  research_shows: >
+    $18,000 ÷ $24,000 = 75%, and that is the part spent. What's left is $24,000 − $18,000 =
+    $6,000, and $6,000 ÷ $24,000 = 25%. Dividing $6,000 by the $18,000 spent (about 33%) uses
+    the wrong whole. An update that says three quarters of the budget is left when only a
+    quarter is could lead to overspending.
+  arithmetic:
+    - percent: [18000, 24000]
+      equals: 75
+    - difference: [24000, 18000]
+      equals: 6000
+    - percent: [6000, 24000]
+      equals: 25
+    - percent: [6000, 24000]
+      not: 75
+    - percent: [6000, 18000]
+      equals: 33
+      round: 0
+  sources: [nist-genai]
+  moral: Check whether the percent is the part used or the part left.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: ar-032
+  type: arithmetic
+  style: check-first
+  prompt: >
+    You're registering six colleagues for a conference on March 3, and you asked an AI for the
+    total fee.
+  exchange:
+    context: email
+    task: "Registration is $350 a person until March 1, and $425 after that. I'm registering 6 people on March 3. What's the total?"
+    answer: "6 people at $350 is $2,100."
+  choices:
+    - text: "Which price applies on March 3: the $350 rate ended March 1, so it's 6 × $425 = $2,550."
+      best: true
+    - text: "Whether 6 × $350 really is $2,100."
+    - text: "Whether a group discount might apply."
+    - text: "Nothing; $350 is the price in the task."
+  research_shows: >
+    The multiplication is right, 6 × $350 = $2,100, and it uses the wrong price. Registering on
+    March 3 is after the March 1 cutoff, so each place is $425, and 6 × $425 = $2,550, $450 more
+    than the answer says. Before redoing a sum, check which numbers in the task it should have
+    used.
+  arithmetic:
+    - product: [6, 350]
+      equals: 2100
+    - product: [6, 425]
+      equals: 2550
+    - product: [6, 425]
+      not: 2100
+    - difference: [2550, 2100]
+      equals: 450
+  sources: [nist-genai, mit-sloan-wrong]
+  moral: Check which number the answer used, not only the sum.
+  review: reviewed
+  reviewed_by: MAH

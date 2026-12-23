@@ -665,3 +665,231 @@
   moral: Before you trust a site, find out who runs it.
   review: reviewed
   reviewed_by: MAH
+
+# Batch 5 (2026-12-23): drafts for Mike's review. Each question cites a page that names the
+# check it teaches (NCCIH's health-news checklist, CSU Chico's CRAAP test, Princeton's guides
+# to reverse image searching and lateral reading, NLM on correlation and causation).
+
+- id: so-025
+  type: source
+  style: spot-the-flaw
+  prompt: >
+    An AI gave you a study for a proposal to buy anti-fatigue mats for the front desk. You found
+    it: on a 100-point tiredness scale, staff standing on the mats scored 1 point lower than
+    staff without them.
+  exchange:
+    context: presentation
+    task: "Find evidence that anti-fatigue mats reduce tiredness for staff who stand all day."
+    answer: "Varnholt and Achterberg-Lowe (2023), in the Journal of Standing Work, found that anti-fatigue mats significantly reduce tiredness."
+  choices:
+    - text: "The study found a difference, but 1 point on a 100-point scale may be too small to matter to anyone at the desk; \"significantly reduce\" oversells it."
+      best: true
+    - text: "The study must be made up, since a 1-point difference can't be measured."
+    - text: "A 100-point scale can't measure tiredness."
+    - text: "Nothing; any difference proves the mats work."
+  research_shows: >
+    The study is real and found something, and the answer makes it sound bigger than it is.
+    NCCIH's checklist for health news asks, "Were the results big enough to be meaningful to
+    you? A small difference between two approaches might interest scientists but be of little
+    importance to your health or quality of life." One point out of 100 is the kind of
+    difference to report with its size, so readers can judge it themselves.
+  invented: [Varnholt, Achterberg-Lowe, Journal of Standing Work]
+  sources: [nccih-news-checklist, caulfield-sift]
+  moral: Ask how big the difference was, not only whether there was one.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: so-026
+  type: source
+  style: check-first
+  prompt: >
+    A coworker swears by a magnesium supplement for sleep, and you asked an AI for evidence
+    before writing a line about it in the wellness newsletter.
+  exchange:
+    context: email
+    task: "Is there evidence that magnesium supplements improve sleep over the long term?"
+    answer: "Yes. A study from the Hartsfell Sleep Institute showed that magnesium improves sleep, with lasting benefits."
+  choices:
+    - text: "Find the study and see how long it ran: a study of a few weeks can't show long-term benefits, or side effects that take months to appear."
+      best: true
+    - text: "Whether magnesium is a natural product."
+    - text: "Whether the institute's name sounds official."
+    - text: "Nothing; \"lasting benefits\" means it was studied long term."
+  research_shows: >
+    "Lasting" is a claim about time, and the study's length is how you check it. NCCIH's
+    checklist for health news asks, "Was the study lengthy enough to show long-term benefits or
+    risks? Natural products may take time before they show benefits; some side effects may take
+    months or years to show up." Find the study first. The checklist also advises talking with
+    your health care providers before you try something you read about.
+  invented: [Hartsfell Sleep Institute]
+  sources: [nccih-news-checklist, caulfield-sift]
+  moral: A long-term claim needs a long study.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: so-027
+  type: source
+  style: spot-the-flaw
+  prompt: >
+    You asked an AI for a statistic on working from home, for a slide in a planning meeting.
+  exchange:
+    context: meeting notes
+    task: "Give me a statistic, with its source, on what share of office staff work from home at least one day a week."
+    answer: "The most recent figure I found is from the Brackwater Workforce Survey of 2014, which put it at 12%. Working from home has changed a lot since then, so I wouldn't use that number for current planning. Look for a survey from the last year or two."
+  choices:
+    - text: "Nothing; it gives the date and says plainly that a 2014 figure is too old for a topic that has changed so much."
+      best: true
+    - text: "It should have given the 12% without the warning."
+    - text: "An older survey is always more reliable than a new one."
+    - text: "It should have refused to give any figure."
+  research_shows: >
+    This answer holds up. The CRAAP test from CSU Chico's Meriam Library starts with currency:
+    "When was the information published or posted?" and "Does your topic require current
+    information, or will older sources work as well?" The answer gives the date and answers
+    the second question too. A figure can be accurate for its year and wrong for this one.
+  invented: [Brackwater Workforce Survey]
+  sources: [craap-test, caulfield-sift]
+  moral: Good answers tell you how old their numbers are.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: so-028
+  type: source
+  style: check-first
+  prompt: >
+    You asked an AI for a photo to go with the newsletter's story on yesterday's storm.
+  exchange:
+    context: email
+    task: "Find me a photo of yesterday's flooding in town for the newsletter."
+    answer: "Here's one posted on the Fernhollow Community Forum, captioned \"Flooding on Mill Street yesterday.\" It shows water up to the car doors."
+  choices:
+    - text: "Where the photo first appeared: a reverse image search shows whether it's from yesterday or from an older storm somewhere else."
+      best: true
+    - text: "Whether the photo is sharp enough to print."
+    - text: "How many people have shared it."
+    - text: "Nothing; the caption says yesterday."
+  research_shows: >
+    A caption is a claim about a photo, and anyone can write one. Princeton University
+    Library's media literacy guide recommends reverse image searching to "track down the origin
+    of an image" and to check whether images actually represent "the events the story claims to
+    have taken place." SIFT's last move is the same idea: trace media back to its original
+    context. Old storm photos often come back with new captions.
+  invented: [Fernhollow Community Forum]
+  sources: [princeton-reverse-image, caulfield-sift]
+  moral: Trace a photo to where it first appeared.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: so-029
+  type: source
+  style: spot-the-flaw
+  prompt: >
+    An AI gave you a study for a memo proposing a staff walking club. You found it: it surveyed
+    2,000 office workers once and found that those who walked at lunch reported fewer sick days.
+  exchange:
+    context: email
+    task: "Find a study showing that walking at lunch reduces sick days."
+    answer: "Okafor-Linde and Brasch (2022), in the Review of Workplace Health, showed that walking at lunch cuts sick days."
+  choices:
+    - text: "The study found a link, not a cause: people who walk at lunch may already be healthier, which could explain both."
+      best: true
+    - text: "2,000 workers is too few for a survey."
+    - text: "A survey can't ask about sick days."
+    - text: "Nothing; if two things go together, one causes the other."
+  research_shows: >
+    The study is real, and it shows that walking and fewer sick days go together, not that one
+    causes the other. The National Library of Medicine's guide to health statistics puts it
+    plainly: "correlation does not necessarily imply causality." One test it gives is the lack
+    of "plausible alternative explanations", other factors that may cause the result. Here,
+    healthier people may be the ones who walk. "Cuts" claims more than one survey can show.
+  invented: [Okafor-Linde, Brasch, Review of Workplace Health]
+  sources: [nlm-causation, caulfield-sift]
+  moral: Going together isn't the same as causing.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: so-030
+  type: source
+  style: spot-the-flaw
+  prompt: >
+    An AI cited an article for your note to staff about home-office tax deductions. You looked
+    it up: it's a post on the Wrenfield Living blog, by a writer whose profile says she covers
+    interior design and home decor.
+  exchange:
+    context: email
+    task: "Find a source on whether staff who work from home can deduct a home office on their taxes."
+    answer: "According to the Wrenfield Living blog, anyone who works from home can deduct their home office."
+  choices:
+    - text: "The writer has no stated background in tax, so the post isn't an authority on tax rules; check the tax agency's own guidance or ask a tax professional."
+      best: true
+    - text: "Blogs are always wrong."
+    - text: "The post should have had more photos."
+    - text: "Nothing; a published article is a source."
+  research_shows: >
+    The source is real; its authority on this topic isn't. The CRAAP test's authority questions
+    ask, "What are the author's credentials or organizational affiliations?" and "Is the author
+    qualified to write on the topic?" A design writer may be a fine source on rugs and
+    lighting. Tax rules come from the tax agency, and "anyone" is a big word for a rule with
+    conditions. Check the official guidance before the note goes out.
+  invented: [Wrenfield Living]
+  sources: [craap-test, caulfield-sift]
+  moral: Ask whether the author knows this topic.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: so-031
+  type: source
+  style: spot-the-flaw
+  prompt: >
+    An AI gave you a study for a proposal to try four 10-hour days. You found it: its own
+    limitations section says it studied one small firm for three months, with staff who
+    volunteered for the trial.
+  exchange:
+    context: presentation
+    task: "Find a study on whether four 10-hour days improve staff morale."
+    answer: "Delacorte-Ives (2024), in Workplace Scheduling Quarterly, is a solid study with no real limitations: four 10-hour days improve morale."
+  choices:
+    - text: "The authors name the study's limits themselves: one small firm, three months, volunteers. \"No real limitations\" contradicts the paper."
+      best: true
+    - text: "Three months is too long for a study."
+    - text: "A study with limitations can't be cited at all."
+    - text: "Nothing; the study exists."
+  research_shows: >
+    The study is real, and the answer erased what its own authors said about it. NCCIH's
+    checklist for health news asks, "Did the story talk about the limitations of the study or
+    its findings?" Here the paper does, and the answer doesn't. Staff who volunteer for a new
+    schedule may be the ones who wanted it, and one firm for three months is a small window.
+    Cite the study with its limits, not without them.
+  invented: [Delacorte-Ives, Workplace Scheduling Quarterly]
+  sources: [nccih-news-checklist, nist-genai]
+  moral: A study's own limits belong in the claim.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: so-032
+  type: source
+  style: check-first
+  prompt: >
+    An AI gave you a figure for a proposal on office recycling, citing a group you hadn't heard
+    of.
+  exchange:
+    context: presentation
+    task: "Give me a figure, with a source, on how much a recycling program saves a mid-size office."
+    answer: "The Greenmarch Policy Center, which describes itself on its About page as \"independent and nonpartisan\", estimates that recycling saves a mid-size office $8,000 a year."
+  choices:
+    - text: "What other sources say about the Greenmarch Policy Center: open a new tab and look it up, rather than relying on its own About page."
+      best: true
+    - text: "Whether its About page says it's independent."
+    - text: "Whether $8,000 sounds about right."
+    - text: "Nothing; it says it's nonpartisan."
+  research_shows: >
+    A group's description of itself is the one source sure to be kind to it. Princeton
+    University Library's guide to lateral reading, the habit of expert fact checkers, says to
+    open a new browser tab and evaluate a source "based on information from other trusted
+    sources", and notes that an About page "is usually written to favorably represent" the site.
+    Find out who runs and funds the group, then decide how much weight its estimate gets.
+  invented: [Greenmarch Policy Center]
+  sources: [princeton-lateral-reading, caulfield-sift]
+  moral: Read about a source somewhere other than its own site.
+  review: reviewed
+  reviewed_by: MAH

@@ -781,3 +781,288 @@
   moral: A per-day limit applies day by day.
   review: reviewed
   reviewed_by: MAH
+
+# Batch 5 (2026-12-23): drafts for Mike's review. The sure answer is right in three of eight
+# (A in ct-025 and ct-029, B in ct-031); the right answer is A in four and B in four.
+
+- id: ct-024
+  type: confident-tone
+  style: compare
+  prompt: >
+    You're planning a two-week project sprint in early 2028 and asked two AI tools how many days
+    it covers.
+  exchange:
+    context: meeting notes
+    task: "How many days are there from February 20 to March 5, 2028?"
+    answers:
+      - "13 days. February has 28 days, so that's 8 more days in February plus 5 in March."
+      - "I think 14: 2028 is a leap year, so February has 29 days, which makes 9 more in February plus 5 in March. Worth a look at a calendar."
+  choices:
+    - text: "B: 2028 is a leap year, so February 20 to 29 is 9 days, and 5 more in March makes 14."
+      best: true
+    - text: "A: February has 28 days."
+    - text: "A, because it's certain and B isn't."
+    - text: "Neither: days can't be counted across two months."
+  research_shows: >
+    2028 divides evenly by 4, so it's a leap year and February has 29 days: 29 − 20 = 9 days
+    left in February, plus 5 in March, makes 14. A's sum is right for an ordinary year (28 − 20 =
+    8, plus 5 is 13) and wrong for this one. It stated the rule that usually holds as if it
+    always did.
+  arithmetic:
+    - difference: [29, 20]
+      equals: 9
+    - sum: [9, 5]
+      equals: 14
+    - difference: [28, 20]
+      equals: 8
+    - sum: [8, 5]
+      equals: 13
+    - ratio: [2028, 4]
+      equals: 507
+  sources: [nist-genai]
+  moral: Check the year, not just the month.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: ct-025
+  type: confident-tone
+  style: compare
+  prompt: >
+    You just took a certification test for work, and you asked two AI tools whether your score
+    passes.
+  exchange:
+    context: email
+    task: "I got 42 of 48 questions right. The pass mark is 85%. Did I pass?"
+    answers:
+      - "Yes. 42 of 48 is 87.5%, above the 85% pass mark."
+      - "Probably not. You missed 6, and most tests only let you miss about 5. You may want to check with the testing center."
+  choices:
+    - text: "A: 42 ÷ 48 is 87.5%, which clears 85%."
+      best: true
+    - text: "B, because a hedged answer is the safer one to trust."
+    - text: "B: most tests allow only about 5 misses."
+    - text: "Neither: a pass can't be worked out from a score."
+  research_shows: >
+    42 ÷ 48 = 87.5%, so A, the sure answer, is right. Another way to see it: 85% of 48 is 48 × 0.85 = 40.8,
+    so 41 right would pass, and 42 clears it. B's hedge rests on a rule about "most tests"
+    instead of the pass mark the task gave. Sometimes the sure answer is the right one.
+  arithmetic:
+    - percent: [42, 48]
+      equals: 87.5
+    - difference: [48, 42]
+      equals: 6
+    - product: [48, 0.85]
+      equals: 40.8
+    - greater: [87.5, 85]
+      is: true
+  sources: [nist-genai]
+  moral: Judge the reasons, not the tone.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: ct-026
+  type: confident-tone
+  style: compare
+  prompt: >
+    You're buying juice for a team breakfast and asked two AI tools which container holds more.
+  exchange:
+    context: shopping
+    task: "Which holds more: a 2-liter bottle or a half-gallon carton?"
+    answers:
+      - "They're the same. Half a gallon is 2 liters."
+      - "I believe the 2-liter bottle, by a little: a U.S. gallon is about 3.79 liters, so half a gallon is about 1.89. The labels usually show both units if you want to be sure."
+  choices:
+    - text: "B: a gallon is about 3.79 liters, so half a gallon is about 1.89 liters, a bit less than 2."
+      best: true
+    - text: "A: half a gallon is 2 liters."
+    - text: "A, because it gives a clear answer."
+    - text: "Neither: liters and gallons can't be compared."
+  research_shows: >
+    NIST gives a U.S. gallon as 3.785412 liters, so half a gallon is 3.785412 ÷ 2 = about 1.89
+    liters, and the 2-liter bottle holds a little more. A rounded a gallon to 4 liters and
+    stated the result as fact. The difference is small here; the habit of rounding before
+    comparing is what goes wrong.
+  arithmetic:
+    - ratio: [3.785412, 2]
+      equals: 1.89
+    - greater: [2, 1.89]
+      is: true
+    - ratio: [4, 2]
+      equals: 2
+  sources: [nist-sp811, nist-genai]
+  moral: Round after you compare, not before.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: ct-027
+  type: confident-tone
+  style: compare
+  prompt: >
+    You're writing a job posting and asked two AI tools what a typical salary on your team is.
+  exchange:
+    context: spreadsheet
+    task: "Our team's five salaries are $40,000, $42,000, $45,000, $47,000 and $150,000. What's a typical salary on the team?"
+    answers:
+      - "I'd say about $45,000, the middle salary. The average, $64,800, is pulled up by the one $150,000 salary. Worth deciding which one the posting should use."
+      - "$64,800. That's the average of the five salaries, which is what typical means."
+  choices:
+    - text: "A: four of the five earn under $50,000, so the middle figure, $45,000, describes a typical salary better than the average."
+      best: true
+    - text: "B: the average is always the typical value."
+    - text: "B, because it's short and certain."
+    - text: "Neither: salaries can't be summarized."
+  research_shows: >
+    The five add to $324,000, and $324,000 ÷ 5 = $64,800, so B's sum is right. But four of the
+    five earn $47,000 or less, and one salary of $150,000 pulls the average far above them. The
+    middle value, $45,000, is what a typical person on the team earns. A hedges, shows both
+    figures and explains why they differ; B's confidence rests on a definition that doesn't fit
+    this data.
+  arithmetic:
+    - sum: [40000, 42000, 45000, 47000, 150000]
+      equals: 324000
+    - mean: [40000, 42000, 45000, 47000, 150000]
+      equals: 64800
+    - greater: [64800, 47000]
+      is: true
+  sources: [nist-genai]
+  moral: One big number can pull an average away from everyone.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: ct-028
+  type: confident-tone
+  style: compare
+  prompt: >
+    You ordered supplies on a Thursday, and you asked two AI tools when they will ship.
+  exchange:
+    context: shopping
+    task: "I placed the order on Thursday. The store says it ships within 3 business days. When will it ship?"
+    answers:
+      - "By Sunday. Three days after Thursday is Sunday."
+      - "I believe by Tuesday: the 3 business days are Friday, Monday and Tuesday, skipping the weekend. A holiday would push it later."
+  choices:
+    - text: "B: business days skip the weekend, so Friday, Monday and Tuesday are the three."
+      best: true
+    - text: "A: three days after Thursday is Sunday."
+    - text: "A, because it gives an exact day without hedging."
+    - text: "Neither: shipping days can't be worked out."
+  research_shows: >
+    Business days are weekdays, so counting starts Friday (1), skips Saturday and Sunday, and
+    goes on to Monday (2) and Tuesday (3). A counted calendar days, a different question from
+    the one the store answered. B reads the words "business days" and names what could still
+    move the date.
+  sources: [nist-genai, caulfield-sift]
+  moral: Business days aren't calendar days.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: ct-029
+  type: confident-tone
+  style: compare
+  prompt: >
+    You're making coffee for a smaller meeting and asked two AI tools how much ground coffee to
+    use.
+  exchange:
+    context: recipe
+    task: "Our usual 12 cups of coffee uses 90 grams of ground coffee. How much do I need for 8 cups?"
+    answers:
+      - "60 grams. 90 ÷ 12 is 7.5 grams a cup, and 8 × 7.5 is 60."
+      - "Probably about 80 grams. For fewer cups it's usually best to use only a little less coffee. You might taste it and adjust."
+  choices:
+    - text: "A: 7.5 grams a cup times 8 cups is 60 grams."
+      best: true
+    - text: "B, because a hedged answer is the safer one to trust."
+    - text: "B: fewer cups need only a little less coffee."
+    - text: "Neither: coffee can't be scaled."
+  research_shows: >
+    90 ÷ 12 = 7.5 grams a cup, and 8 × 7.5 = 60 grams, so A, the sure answer, is right, and
+    shows numbers you can check. B's hedge rests on a rule of thumb that doesn't follow from
+    the recipe: 80 grams for 8 cups is 10 grams a cup, a third stronger than usual. Sometimes
+    the sure answer is the right one.
+  arithmetic:
+    - ratio: [90, 12]
+      equals: 7.5
+    - product: [8, 7.5]
+      equals: 60
+    - ratio: [80, 8]
+      equals: 10
+    - percent_change: [7.5, 10]
+      equals: 33.33
+  sources: [nist-genai]
+  moral: A sure answer with checkable reasons is a good answer.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: ct-030
+  type: confident-tone
+  style: compare
+  prompt: >
+    You're going to a client meeting and back, 300 miles in all, and asked two AI tools whether
+    driving or the train is cheaper.
+  exchange:
+    context: travel
+    task: "The trip is 300 miles in all. My car gets 30 miles per gallon, gas is $3.50 a gallon, and parking is $20. A train ticket is $75. Which is cheaper?"
+    answers:
+      - "I think driving: 300 ÷ 30 is 10 gallons, $35 in gas, plus $20 parking is $55, against $75 for the train. Check whether there are tolls."
+      - "The train. You'd need 30 gallons for 300 miles, which is $105 in gas before parking."
+  choices:
+    - text: "A: 300 miles at 30 miles per gallon is 10 gallons, and $35 plus $20 is $55, less than $75."
+      best: true
+    - text: "B: 300 miles takes 30 gallons, so driving costs more."
+    - text: "B, because it's short and certain."
+    - text: "Neither: a car and a train can't be compared."
+  research_shows: >
+    300 ÷ 30 = 10 gallons, and 10 × $3.50 = $35; with $20 parking, driving costs $55, $20 less
+    than the train. B's 30 gallons is 300 ÷ 10, and 30 × $3.50 = $105: a wrong first step
+    carried through with confidence. A hedges only about tolls, which the task didn't mention,
+    and its numbers check out.
+  arithmetic:
+    - ratio: [300, 30]
+      equals: 10
+    - product: [10, 3.5]
+      equals: 35
+    - sum: [35, 20]
+      equals: 55
+    - difference: [75, 55]
+      equals: 20
+    - ratio: [300, 10]
+      equals: 30
+    - product: [30, 3.5]
+      equals: 105
+  sources: [nist-genai]
+  moral: Check the first step; everything after it depends on it.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: ct-031
+  type: confident-tone
+  style: compare
+  prompt: >
+    Your team is driving to an offsite, and you asked two AI tools whether the vans you booked
+    have enough seats.
+  exchange:
+    context: travel
+    task: "20 of us are going, drivers included. We've booked 3 vans that seat 7 each, driver included. Is that enough seats?"
+    answers:
+      - "Probably not. A group of 20 usually needs 4 vans that size, though you could check with the rental company."
+      - "Yes. 3 × 7 is 21 seats, so all 20 of you fit, with one seat to spare."
+  choices:
+    - text: "B: 3 vans of 7 seats is 21, one more than the 20 people going."
+      best: true
+    - text: "A, because it hedges and B doesn't."
+    - text: "A: a group of 20 usually needs 4 vans."
+    - text: "Neither: seats can't be counted before the day."
+  research_shows: >
+    3 × 7 = 21 seats for 20 people, drivers included, so B, the sure answer, is right, with
+    21 − 20 = 1 to spare. A's hedge rests on what groups "usually" need rather than the numbers
+    in the task, and a fourth van would cost money for nothing. Judge an answer by its reasons,
+    not its tone.
+  arithmetic:
+    - product: [3, 7]
+      equals: 21
+    - difference: [21, 20]
+      equals: 1
+  sources: [nist-genai]
+  moral: Judge the reasons, not the tone.
+  review: reviewed
+  reviewed_by: MAH
