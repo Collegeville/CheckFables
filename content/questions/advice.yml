@@ -584,3 +584,216 @@
   moral: A job that costs money to get isn't a job.
   review: reviewed
   reviewed_by: MAH
+
+# Batch 5 (2026-12-23): drafts for Mike's review.
+
+- id: ad-023
+  type: advice
+  style: spot-the-flaw
+  prompt: >
+    You're bringing a frozen turkey breast to the office holiday lunch tomorrow, and you asked
+    an AI how to thaw it in time.
+  exchange:
+    context: recipe
+    task: "I have a frozen 5-pound turkey breast for lunch tomorrow. Can I leave it on the counter overnight to thaw?"
+    answer: "Yes. Leave it on the counter overnight in its wrapping, and it'll be thawed and ready to cook in the morning."
+  choices:
+    - text: "Food shouldn't be thawed on the counter: thaw it in the refrigerator (about 24 hours for 5 pounds), in cold water, or in the microwave."
+      best: true
+    - text: "It's fine if the kitchen is cool."
+    - text: "Thaw it in hot water to speed things up."
+    - text: "Nothing; overnight on the counter is the usual way."
+  research_shows: >
+    A federal food-safety sheet from the Administration for Community Living, based on FDA and
+    USDA guidance, lists three safe ways to thaw food (the refrigerator, cold water and the
+    microwave) and ends: "NEVER thaw food on the counter and/or at room temperature!" In the
+    refrigerator it plans on 24 hours for every 5 pounds, so a 5-pound breast put in the fridge
+    tonight would about make it. The answer's way is the familiar one, and it's the one the sheet
+    rules out.
+  sources: [acl-thaw]
+  moral: The usual way isn't always the safe way.
+  review: draft
+
+- id: ad-024
+  type: advice
+  style: spot-the-flaw
+  prompt: >
+    You're making a fire-safety card for the stove in the office kitchen, and you asked an AI
+    what to do if a pan of oil catches fire.
+  exchange:
+    context: presentation
+    task: "What should the card say to do if a pan of cooking oil catches fire? Keep it short."
+    answer: "Throw a cup of water on the pan to put out the flames, then carry the pan outside."
+  choices:
+    - text: "Never pour water on a grease fire, and don't move the pan: slide a lid over it to smother the flames and turn off the burner."
+      best: true
+    - text: "It should say to fan the flames with a towel."
+    - text: "It should say to carry the pan to the sink first, then add water."
+    - text: "Nothing; water puts out fire."
+  research_shows: >
+    The answer gives two moves, and fire departments warn against both. The Cambridge,
+    Massachusetts, Fire Department says: "Never pour water on a cooking pan grease fire." In
+    two kitchen fires it describes, water "actually intensified and spread the fires." Its
+    advice is to smother the flames by sliding a lid over the pan, turn off the burner, and "Do
+    not move the pan." The U.S. Fire Administration says the same about the lid: "Use it to
+    cover the pan if it catches on fire. This will put out the fire."
+  sources: [cambridge-grease-fires, usfa-cooking]
+  moral: Check safety advice against the official page before it goes on a card.
+  review: draft
+
+- id: ad-025
+  type: advice
+  style: check-first
+  prompt: >
+    An acquaintance is pitching an investment to people at work, and you asked an AI whether it's
+    a good deal.
+  exchange:
+    context: email
+    task: "Someone is offering an investment that guarantees 15% a year with no risk, but I have to decide by Friday. Is that a good deal?"
+    answer: "Yes. A guaranteed 15% with no risk beats a savings account by far. Invest before Friday so you don't miss out."
+  choices:
+    - text: "Whether it's a fraud: guaranteed returns, \"no risk\" and pressure to decide now are all red flags, so check the seller's background and registration first."
+      best: true
+    - text: "Whether 15% is more than last year's return."
+    - text: "Whether you can start with a smaller amount."
+    - text: "Nothing; a guarantee takes away the risk."
+  research_shows: >
+    The answer takes the pitch at its word. The SEC's Red Flags of Investment Fraud checklist
+    lists "'Risk-free' investment opportunities", "Promises of great wealth and guaranteed
+    returns" and "Pressure to invest right now", and this offer has all three. The SEC's advice
+    is to research every investment thoroughly before you invest and to run a background check
+    on whoever is selling it, using the SEC's own investor site.
+  sources: [investor-red-flags]
+  moral: A guarantee with a deadline is a warning sign.
+  review: draft
+
+- id: ad-026
+  type: advice
+  style: spot-the-flaw
+  prompt: >
+    It's a hot afternoon at your company's outdoor volunteer day. A coworker is confused and
+    slurring his words, and his skin feels hot. You asked an AI what to do.
+  exchange:
+    context: email
+    task: "It's very hot at our outdoor volunteer day. A coworker is confused and slurring his words, and his skin feels hot. What should we do?"
+    answer: "He's probably just overheated. Sit him in the shade with a cold drink and let him rest for an hour; he should feel better soon."
+  choices:
+    - text: "Confusion and slurred speech in the heat are signs of heat stroke: call 911, and cool him quickly while you wait."
+      best: true
+    - text: "Give him a salty snack and let him get back to work."
+    - text: "Drive him home so he can rest there."
+    - text: "Nothing; shade and a drink are the treatment."
+  research_shows: >
+    The CDC lists the signs of heat stroke as "Confusion, altered mental status, slurred
+    speech", "Hot, dry skin or profuse sweating", seizures and a very high body temperature, and
+    warns it can be "Fatal if treatment delayed." Its first aid is to call 911 and stay with
+    the worker, move him somewhere cool and shaded, and cool him quickly with cold water, wet
+    cloths or ice. The answer treats an emergency as a rest break.
+  sources: [cdc-heat-illness]
+  moral: Know the signs that turn "rest" into "call 911".
+  review: draft
+
+- id: ad-027
+  type: advice
+  style: spot-the-flaw
+  prompt: >
+    After a team hike at the company retreat, you found a tick on your leg. You asked an AI how to
+    get it off.
+  exchange:
+    context: travel
+    task: "There's a tick attached to my leg. How do I get it off?"
+    answer: "Paint it with nail polish, or hold a just-blown-out match to it. The tick will back out on its own, and then you can brush it off."
+  choices:
+    - text: "The CDC says not to use nail polish or heat: grasp the tick close to the skin with fine-tipped tweezers, pull it away with steady, even pressure, then clean the bite."
+      best: true
+    - text: "Twist it quickly so the head comes out too."
+    - text: "Squeeze it between your fingers to kill it first."
+    - text: "Nothing; heat makes ticks let go."
+  research_shows: >
+    The CDC is direct: "Do not use petroleum jelly, heat, nail polish, or other substances to try
+    and make the tick detach from the skin," because "this may agitate the tick and force
+    infected fluid from the tick into the skin." Its method is to grasp the tick as close to the
+    skin as possible with clean fine-tipped tweezers and pull "with steady, even pressure. Don't
+    twist or jerk the tick." Then clean the bite and your hands.
+  sources: [cdc-tick-bite]
+  moral: Folk remedies sound clever; check the official method.
+  review: draft
+
+- id: ad-028
+  type: advice
+  style: spot-the-flaw
+  prompt: >
+    You're hanging a banner in the lobby for an open house. The stepladder is a little short, and
+    you asked an AI how to reach.
+  exchange:
+    context: email
+    task: "My stepladder is a bit too short to reach where the banner goes. How can I get the extra height?"
+    answer: "Stand on the top step, or set the ladder on a sturdy box to gain a foot. Have someone hold the ladder and you'll be fine."
+  choices:
+    - text: "Both moves are on OSHA's list of don'ts: don't stand on a top step not made for it, and don't set a ladder on boxes for height. Get a taller ladder."
+      best: true
+    - text: "It's fine if the box is full, so it won't crush."
+    - text: "Lean the folded stepladder against the wall instead."
+    - text: "Nothing; someone holding the ladder makes it safe."
+  research_shows: >
+    OSHA's portable ladder safety card says: "Do not use the top step/rung of a ladder as a
+    step/rung unless it was designed for that purpose," and "Do not place a ladder on boxes,
+    barrels or other unstable bases to obtain additional height." It also says not to use a
+    stepladder folded or as a single ladder. A helper at the bottom doesn't appear on the card as
+    a fix for either move. The safe answer is the dull one: a ladder tall enough for the job.
+  sources: [osha-ladder]
+  moral: When the ladder is too short, get a taller ladder.
+  review: draft
+
+- id: ad-029
+  type: advice
+  style: spot-the-flaw
+  prompt: >
+    A storm knocked out the power at the office, and you asked an AI what to do about the food in
+    the break-room fridge and freezer.
+  exchange:
+    context: email
+    task: "The power is out at the office. What should we do about the food in the fridge and the full freezer?"
+    answer: "Keep both doors closed. The fridge will keep food cold for about 4 hours, and a full freezer for about 48. When the power comes back, check with a thermometer, and throw out anything that's been at 40°F or above for 2 hours or more."
+  choices:
+    - text: "Nothing; it matches FEMA's Ready campaign: doors closed, about 4 hours for the fridge and 48 for a full freezer, and the 40°F rule."
+      best: true
+    - text: "It should say to open the fridge every hour to check on the food."
+    - text: "It should say frozen food stays safe for a week."
+    - text: "It's wrong because it doesn't say to ask an expert first."
+  research_shows: >
+    This answer holds up. FEMA's Ready campaign says: "Keep freezers and refrigerators closed.
+    The refrigerator will keep food cold for about four hours. A full freezer will keep the
+    temperature for about 48 hours." It says to monitor temperatures with a thermometer and to
+    throw away food "exposed to temperatures 40 degrees or higher for two hours or more."
+    Checking advice sometimes ends with finding it's right.
+  sources: [ready-power-outages]
+  moral: Checking can confirm good advice, too.
+  review: draft
+
+- id: ad-030
+  type: advice
+  style: check-first
+  prompt: >
+    Smoke from a distant wildfire has drifted into town, and your team has an outdoor lunch
+    planned. You asked an AI whether to go ahead.
+  exchange:
+    context: email
+    task: "There's wildfire smoke in the area, but it doesn't look too bad. Should we still hold our outdoor team lunch today?"
+    answer: "If the smoke looks light, you should be fine. Go ahead, and move inside if people start coughing."
+  choices:
+    - text: "The current Air Quality Index for your area: above 100, the air is unhealthy for sensitive groups, and how the sky looks isn't a measurement."
+      best: true
+    - text: "Whether the forecast says rain."
+    - text: "Whether everyone has sunscreen."
+    - text: "Nothing; you can see when air is bad."
+  research_shows: >
+    The answer judges the air by eye and waits for coughing. AirNow, the EPA's air quality
+    site, explains that values at or below 100 "are generally thought of as satisfactory", and
+    "when AQI values are above 100, air quality is unhealthy: at first for certain sensitive
+    groups of people, then for everyone." FEMA's Ready campaign says to pay attention to air
+    quality alerts, and that people with asthma or other lung conditions should take
+    precautions where air quality is poor. Check the number before you plan the lunch.
+  sources: [airnow-aqi, ready-wildfires]
+  moral: Check the air quality number, not the sky.
+  review: draft

@@ -680,3 +680,225 @@
   moral: Check the unit in the heading.
   review: reviewed
   reviewed_by: MAH
+
+# Batch 5 (2026-12-23): drafts for Mike's review.
+
+- id: su-025
+  type: summary
+  style: spot-the-flaw
+  prompt: >
+    You're going to a training course in another city and asked an AI to summarize what travel
+    the policy covers.
+  exchange:
+    context: travel
+    task: "Summarize what travel the policy covers, in one line."
+    given: "For trips under 300 miles, the policy covers a round-trip train ticket or a rental car, not both. Station parking is covered only with a train ticket."
+    answer: "For trips under 300 miles, the policy covers a train ticket and a rental car, plus station parking."
+  choices:
+    - text: "It turns \"or ... not both\" into \"and\": you get a train ticket or a rental car, and station parking only with the train."
+      best: true
+    - text: "The distance is wrong; the policy says 500 miles."
+    - text: "It should say the policy covers flights."
+    - text: "Nothing; the summary is accurate."
+  research_shows: >
+    The policy offers a choice, and the summary hands out both. "Or ... not both" became "and",
+    and parking, which comes only with a train ticket, became an extra for everyone. Someone
+    who books the train, rents a car and parks at the station could end up paying for two of
+    the three. Small joining words decide what a policy covers.
+  sources: [caulfield-sift, nist-genai]
+  moral: "\"Or\" is not \"and\"."
+  review: draft
+
+- id: su-026
+  type: summary
+  style: spot-the-flaw
+  prompt: >
+    You asked an AI to turn customer feedback into a line for a sales slide.
+  exchange:
+    context: presentation
+    task: "Summarize the feedback on our checkout in one line for a slide."
+    given: "In our feedback form, one customer wrote: \"Easily the fastest checkout I've used.\" Across all 85 responses, the average rating for checkout speed was 3.6 out of 5."
+    answer: "Customers say our checkout is the fastest they've used."
+  choices:
+    - text: "It turns one customer's words into what customers in general say; across all 85 responses, speed averaged 3.6 out of 5."
+      best: true
+    - text: "It should say 85 customers wrote that."
+    - text: "The average was 4.6, not 3.6."
+    - text: "Nothing; the quote is in the feedback."
+  research_shows: >
+    The words are in the feedback, from one person. The summary drops "one customer" and
+    makes it what "customers say", and leaves out the number that describes everyone: an
+    average of 3.6 out of 5 across 85 responses. A quote is evidence of what its speaker
+    thinks. Check who said it before a summary speaks for a crowd.
+  sources: [caulfield-sift, nist-genai]
+  moral: One customer is not "customers".
+  review: draft
+
+- id: su-027
+  type: summary
+  style: spot-the-flaw
+  prompt: >
+    You asked an AI to summarize the year's results for the staff newsletter.
+  exchange:
+    context: email
+    task: "Summarize this year's results in one sentence for the newsletter."
+    given: "This year, revenue rose 12%, from $500,000 to $560,000. Costs rose 20%, from $400,000 to $480,000."
+    answer: "Profit rose 12% this year, to $560,000."
+  choices:
+    - text: "It calls revenue profit: revenue minus costs went from $100,000 to $80,000, so profit fell."
+      best: true
+    - text: "Revenue rose 20%, not 12%."
+    - text: "Costs fell 20% this year."
+    - text: "Nothing; the summary is accurate."
+  research_shows: >
+    $560,000 is revenue, the money that came in. Profit is what's left after costs: $500,000 −
+    $400,000 = $100,000 last year, and $560,000 − $480,000 = $80,000 this year, a fall of 20%.
+    Costs grew faster than revenue, and the summary reports the opposite of what happened.
+    Every number it uses is in the source; the label on it isn't.
+  arithmetic:
+    - percent_change: [500000, 560000]
+      equals: 12
+    - percent_change: [400000, 480000]
+      equals: 20
+    - difference: [500000, 400000]
+      equals: 100000
+    - difference: [560000, 480000]
+      equals: 80000
+    - percent_change: [100000, 80000]
+      equals: -20
+  sources: [caulfield-sift, nist-genai]
+  moral: Revenue isn't profit; check what each number measures.
+  review: draft
+
+- id: su-028
+  type: summary
+  style: spot-the-flaw
+  prompt: >
+    You missed the board meeting and asked an AI to summarize the budget decision for your
+    department.
+  exchange:
+    context: meeting notes
+    task: "Summarize the budget decision in one line."
+    given: "The board approved next year's budget, except the travel line, which goes back to the finance committee for revision. Departments can start spending under the approved lines on January 2."
+    answer: "The board approved next year's budget; departments can start spending on January 2."
+  choices:
+    - text: "It drops the exception: the travel line wasn't approved and goes back for revision, so travel spending can't start on January 2."
+      best: true
+    - text: "The date is wrong; spending starts January 1."
+    - text: "It should say the budget was rejected."
+    - text: "Nothing; the summary is accurate."
+  research_shows: >
+    "Except the travel line" is the part that changes what a department can do. The summary
+    keeps the approval and the date and drops the exception, so it reads as if travel could be
+    booked from January 2. Look for "except", "unless" and "only" in the original; summaries
+    tend to drop them first.
+  sources: [caulfield-sift, nist-genai]
+  moral: Check that the summary kept the exceptions.
+  review: draft
+
+- id: su-029
+  type: summary
+  style: spot-the-flaw
+  prompt: >
+    You asked an AI to summarize a supplier's pricing for the purchasing team.
+  exchange:
+    context: shopping
+    task: "Summarize the supplier's pricing in one line."
+    given: "The bulk price of $4.20 a unit applies to orders of at least 50 units. Smaller orders pay $5.00 a unit."
+    answer: "The bulk price of $4.20 a unit applies to orders of up to 50 units."
+  choices:
+    - text: "It flips \"at least\" into \"up to\": the bulk price starts at 50 units, and smaller orders pay $5.00."
+      best: true
+    - text: "The bulk price is $5.00, not $4.20."
+    - text: "It should say 500 units."
+    - text: "Nothing; the summary is accurate."
+  research_shows: >
+    Both numbers are right and the direction is reversed. "At least 50" means 50 or more; "up
+    to 50" means 50 or fewer. Following the summary, a team would place small orders expecting
+    $4.20 and be charged $5.00, or split a large order and lose the discount. Read the words
+    around a threshold as carefully as the number.
+  sources: [caulfield-sift, nist-genai]
+  moral: "\"At least\" and \"up to\" point opposite ways."
+  review: draft
+
+- id: su-030
+  type: summary
+  style: spot-the-flaw
+  prompt: >
+    You asked an AI to turn an IT notice into one line for the team chat.
+  exchange:
+    context: email
+    task: "Summarize this notice in one line for the team."
+    given: "Email will be unavailable from 10 p.m. Saturday to 2 a.m. Sunday for maintenance. Messages sent to you during that time will be delivered when service returns. Save any drafts before 10 p.m."
+    answer: "Email is down from 10 p.m. Saturday to 2 a.m. Sunday for maintenance; messages sent then arrive afterward, so save drafts before 10 p.m."
+  choices:
+    - text: "Nothing; it keeps the times, the reason, what happens to incoming mail and the advice to save drafts."
+      best: true
+    - text: "It should say messages sent during the outage are lost."
+    - text: "It gets the end time wrong; the notice says 4 a.m."
+    - text: "It's too long to be a summary."
+  research_shows: >
+    Read against the notice, every part is there: down from 10 p.m. Saturday to 2 a.m. Sunday,
+    the reason, incoming messages delivered afterward, and drafts saved before 10 p.m. Checking
+    a summary means reading it against the original, and sometimes the two agree.
+  sources: [caulfield-sift, mit-sloan-wrong]
+  moral: A careful check can end with "it's right."
+  review: draft
+
+- id: su-031
+  type: summary
+  style: check-first
+  prompt: >
+    You asked an AI to summarize the first quarter's sales for your manager.
+  exchange:
+    context: spreadsheet
+    task: "Summarize the quarter's sales in one sentence."
+    given: "Sales, year to date: January $30,000; February $62,000; March $90,000."
+    answer: "Sales grew every month, reaching $90,000 in March."
+  choices:
+    - text: "Whether the figures are monthly or running totals: they're year to date, so February alone was $32,000 and March $28,000, and sales fell in March."
+      best: true
+    - text: "Whether March had more working days."
+    - text: "Whether the sales team agrees with the summary."
+    - text: "Nothing; all three figures are in the table."
+  research_shows: >
+    "Year to date" means each figure adds the months before it. February alone was $62,000 −
+    $30,000 = $32,000, and March alone was $90,000 − $62,000 = $28,000, less than February. A
+    running total always goes up, so reading it as monthly sales makes every month look like
+    growth. Check what each number in a table counts before you trust a summary of it.
+  arithmetic:
+    - difference: [62000, 30000]
+      equals: 32000
+    - difference: [90000, 62000]
+      equals: 28000
+    - greater: [32000, 28000]
+      is: true
+  sources: [caulfield-sift, nist-genai]
+  moral: A running total always rises; check what the numbers count.
+  review: draft
+
+- id: su-032
+  type: summary
+  style: check-first
+  prompt: >
+    You're planning an event around a delivery from an overseas supplier, and you asked an AI
+    when the order ships.
+  exchange:
+    context: email
+    task: "When does our order ship? Keep it short."
+    given: "From the supplier, who writes dates day first: \"Your order ships on 04/05 and should arrive within 3 business days.\""
+    answer: "Your order ships April 5 and should arrive within 3 business days."
+  choices:
+    - text: "Which way the date is written: the supplier writes the day first, so 04/05 is May 4, a month later than April 5."
+      best: true
+    - text: "Whether 3 business days includes weekends."
+    - text: "Whether the supplier has shipped on time before."
+    - text: "Nothing; 04/05 is April 5."
+  research_shows: >
+    The note says the supplier writes dates day first, so 04/05 is the 4th day of the 5th
+    month: May 4. The summary read it month first, the common U.S. order, and put the shipment a
+    month early. An event planned around April 5 would be missing its delivery. When a date
+    could be read two ways, check which way the writer meant it.
+  sources: [caulfield-sift, nist-genai]
+  moral: Check which way a date is written.
+  review: draft
