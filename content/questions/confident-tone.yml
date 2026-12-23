@@ -1066,3 +1066,280 @@
   moral: Judge the reasons, not the tone.
   review: reviewed
   reviewed_by: MAH
+
+- id: ct-032
+  type: confident-tone
+  style: compare
+  prompt: >
+    You're planning the budget for the spring event and asked two AI tools whether your split
+    works.
+  exchange:
+    context: spreadsheet
+    task: "Our event budget plan gives 50% to the venue, 30% to food and 25% to printing. Does the split work?"
+    answers:
+      - "Yes. That's a sensible split, with the venue taking the biggest share, as it should."
+      - "I may be missing something, but 50% + 30% + 25% is 105%, which is more than the whole budget. One share needs to come down by 5 points."
+  choices:
+    - text: "B: the three shares add to 105%, more than 100% of the budget."
+      best: true
+    - text: "A: the venue should get the biggest share."
+    - text: "A, because it's certain and B isn't."
+    - text: "Neither: a budget can't be split by percent."
+  research_shows: >
+    50 + 30 + 25 = 105, and a budget has only 100% to give, so the plan overspends by 5 points.
+    A judged whether the shares looked sensible and never added them. B's hedge is about
+    whether it missed something; its sum is right.
+  arithmetic:
+    - sum: [50, 30, 25]
+      equals: 105
+    - difference: [105, 100]
+      equals: 5
+  sources: [nist-genai]
+  moral: Shares of a whole must add up to the whole.
+  review: draft
+
+- id: ct-033
+  type: confident-tone
+  style: compare
+  prompt: >
+    You're walking to the team dinner from a paper map, and you asked two AI tools how far it
+    is.
+  exchange:
+    context: travel
+    task: "The map's scale is 1:50,000. The route to the restaurant measures 4 cm on the map. How far is the walk?"
+    answers:
+      - "20 km. 4 × 50,000 is 200,000, so it's 20 km."
+      - "I believe about 2 km: 4 cm × 50,000 is 200,000 cm, and a kilometer is 100,000 cm. Worth checking against the map's scale bar."
+  choices:
+    - text: "B: 200,000 cm is 2,000 meters, which is 2 km."
+      best: true
+    - text: "A: 200,000 means 20 km."
+    - text: "A, because it doesn't hedge."
+    - text: "Neither: a map can't tell you distances."
+  research_shows: >
+    On a 1:50,000 map, 1 cm is 50,000 cm on the ground, so 4 cm is 4 × 50,000 = 200,000 cm. A
+    meter is 100 cm and a kilometer 1,000 meters, so a kilometer is 100,000 cm, and
+    200,000 ÷ 100,000 = 2 km. A's 20 km comes from dividing by 10,000: a slipped zero that turns
+    a half-hour walk into a day's hike.
+  arithmetic:
+    - product: [4, 50000]
+      equals: 200000
+    - product: [100, 1000]
+      equals: 100000
+    - ratio: [200000, 100000]
+      equals: 2
+    - ratio: [200000, 10000]
+      equals: 20
+  sources: [nist-genai]
+  moral: Check the units at every step, not just the multiplication.
+  review: draft
+
+- id: ct-034
+  type: confident-tone
+  style: compare
+  prompt: >
+    You're driving to a client meeting and asked two AI tools whether you'll make it on time.
+  exchange:
+    context: travel
+    task: "The client's office is 45 km away. I average about 60 km/h on that road. If I leave at 9:10, will I make a 10:00 meeting?"
+    answers:
+      - "Yes. 45 km at 60 km/h takes 45 minutes, so you'd arrive at 9:55."
+      - "Probably not. 45 km at 60 km/h is about an hour and a quarter, so I'd leave by 8:45 to be safe."
+  choices:
+    - text: "A: 45 km is three quarters of 60 km, so the drive is 45 minutes and you arrive at 9:55."
+      best: true
+    - text: "B, because a cautious answer is the safer one to trust."
+    - text: "B: 45 km at 60 km/h is an hour and a quarter."
+    - text: "Neither: driving time can't be worked out."
+  research_shows: >
+    At 60 km/h you cover a kilometer a minute, so 45 km takes 45 ÷ 60 of an hour, which is 45
+    minutes. Leaving at 9:10, that's 10 + 45 = 55 minutes past nine: 9:55, with 5 minutes to
+    spare (traffic could eat that, but that wasn't B's reason). A, the sure answer, is right;
+    B's hedge rests on a sum that's wrong. Sometimes the sure answer is the right one.
+  arithmetic:
+    - ratio: [45, 60]
+      scale: 60
+      equals: 45
+    - sum: [10, 45]
+      equals: 55
+    - difference: [60, 55]
+      equals: 5
+  sources: [nist-genai]
+  moral: Judge the reasons, not the tone.
+  review: draft
+
+- id: ct-035
+  type: confident-tone
+  style: compare
+  prompt: >
+    You're planning the first team meeting of the new year and asked two AI tools what day New
+    Year's Day falls on.
+  exchange:
+    context: meeting notes
+    task: "Today, December 23, 2026, is a Wednesday. What day of the week is January 1, 2027?"
+    answers:
+      - "I think Friday: there are 8 more days in December after the 23rd, plus 1 into January, so 9 days, which is a week and 2 days after Wednesday. A calendar will confirm."
+      - "Thursday. It's 9 days away, which is a week and a day after Wednesday."
+  choices:
+    - text: "A: 9 days is a week (7 days) and 2 more, and 2 days after Wednesday is Friday."
+      best: true
+    - text: "B: 9 days is a week and a day."
+    - text: "B, because it's certain and A isn't."
+    - text: "Neither: you can't tell the weekday without a calendar."
+  research_shows: >
+    December has 31 days, so from the 23rd there are 31 − 23 = 8 days left, and January 1 is
+    8 + 1 = 9 days away. A week is 7 days, so 9 days lands 9 − 7 = 2 weekdays later: Wednesday,
+    then Thursday, then Friday. B counted the days correctly and then forgot one of the two
+    left over.
+  arithmetic:
+    - difference: [31, 23]
+      equals: 8
+    - sum: [8, 1]
+      equals: 9
+    - difference: [9, 7]
+      equals: 2
+  sources: [nist-genai]
+  moral: Judge the reasons, not the tone.
+  review: draft
+
+- id: ct-036
+  type: confident-tone
+  style: compare
+  prompt: >
+    You're scheduling job interviews for an afternoon and asked two AI tools how many you can
+    fit.
+  exchange:
+    context: meeting notes
+    task: "Interviews are 25 minutes each, with a 5-minute break between them. How many can I fit between 1:00 and 3:00?"
+    answers:
+      - "Maybe 5? 120 minutes ÷ 25 is 4.8, so round up to 5, but check your calendar."
+      - "4. Four interviews and the three breaks between them take 4 × 25 + 3 × 5 = 115 minutes, and a fifth would need 30 more."
+  choices:
+    - text: "B: four interviews and three breaks take 115 of the 120 minutes; a fifth won't fit."
+      best: true
+    - text: "A: 4.8 rounds up to 5."
+    - text: "A, because it hedges and B doesn't."
+    - text: "Neither: it depends on the candidates."
+  research_shows: >
+    From 1:00 to 3:00 is 120 minutes. Four interviews take 4 × 25 = 100 minutes, and the three
+    breaks between them 3 × 5 = 15, so 115 minutes, ending at 2:55. A fifth needs another break
+    and interview, 30 minutes, and 115 + 30 = 145 is more than 120. A rounded up when it should
+    have rounded down, and left out the breaks. B, the sure answer, is right.
+  arithmetic:
+    - ratio: [120, 25]
+      equals: 4.8
+    - product: [4, 25]
+      equals: 100
+    - product: [3, 5]
+      equals: 15
+    - sum: [100, 15]
+      equals: 115
+    - sum: [115, 30]
+      equals: 145
+    - greater: [145, 120]
+      is: true
+  sources: [nist-genai]
+  moral: Judge the reasons, not the tone.
+  review: draft
+
+- id: ct-037
+  type: confident-tone
+  style: compare
+  prompt: >
+    You're reading the results of a staff survey on the tools people use, and the percentages
+    add up to more than 100. You asked two AI tools whether something is wrong.
+  exchange:
+    context: spreadsheet
+    task: "Our staff survey let people pick every tool they use. 70% picked email and 60% picked chat. That's 130%. Is the survey broken?"
+    answers:
+      - "No. People could pick more than one, so the shares can add to more than 100%. In fact, at least 30% must have picked both."
+      - "Possibly. Percentages should add up to 100%, so it's worth asking whoever ran the survey to recheck the numbers."
+  choices:
+    - text: "A: when people can pick several answers, each share counts separately, and the total can pass 100%."
+      best: true
+    - text: "B: percentages always add to 100%."
+    - text: "B, because it's more cautious."
+    - text: "Neither: a survey can't have more than one answer per person."
+  research_shows: >
+    Shares add to 100% only when each person gives exactly one answer. Here people could pick
+    every tool they use, so someone who uses both is counted in both. 70 + 60 = 130, and the
+    130 − 100 = 30 points over the whole means at least 30% picked both. A, the sure answer, is
+    right; B applies a rule that holds for one-answer questions only.
+  arithmetic:
+    - sum: [70, 60]
+      equals: 130
+    - difference: [130, 100]
+      equals: 30
+  sources: [nist-genai]
+  moral: Judge the reasons, not the tone.
+  review: draft
+
+- id: ct-038
+  type: confident-tone
+  style: compare
+  prompt: >
+    You're printing handouts for a board meeting and asked two AI tools how much paper to load.
+  exchange:
+    context: meeting notes
+    task: "I need 12 copies of a 45-page report, printed double-sided. How many sheets of paper is that?"
+    answers:
+      - "270 sheets. 45 pages double-sided is 22.5 sheets, times 12 copies."
+      - "I think 276: each copy needs 23 sheets, since the 45th page sits on a sheet of its own, and 23 × 12 is 276. Worth a test print."
+  choices:
+    - text: "B: no copy can use half a sheet, so each takes 23, and 12 copies take 276."
+      best: true
+    - text: "A: 22.5 × 12 is 270."
+    - text: "A, because it's sure and B isn't."
+    - text: "Neither: double-sided printing can't be counted."
+  research_shows: >
+    45 ÷ 2 = 22.5, and a printer can't use half a sheet: the last page of each copy goes on a
+    sheet of its own, so every copy takes 23. Then 23 × 12 = 276. A's 22.5 × 12 = 270 shares
+    the half sheets between copies, which no printer does, and comes up 6 short.
+  arithmetic:
+    - ratio: [45, 2]
+      equals: 22.5
+    - product: [22.5, 12]
+      equals: 270
+    - product: [23, 12]
+      equals: 276
+    - difference: [276, 270]
+      equals: 6
+  sources: [nist-genai]
+  moral: Round up for each copy, not just for the total.
+  review: draft
+
+- id: ct-039
+  type: confident-tone
+  style: compare
+  prompt: >
+    You're organizing this year's mailing and asked two AI tools how long stuffing the envelopes
+    will take with more helpers.
+  exchange:
+    context: email
+    task: "Last year it took 3 of us 6 hours to stuff the mailing envelopes. This year 9 people are helping. How long should it take?"
+    answers:
+      - "Roughly 2 hours, if the work splits evenly: 3 people for 6 hours is 18 person-hours, and 18 ÷ 9 is 2. It may run a bit longer while everyone gets started."
+      - "18 hours. Three times as many people means three times the time: 6 × 3."
+  choices:
+    - text: "A: more people share the same work, so the time goes down: 18 person-hours split 9 ways is 2 hours."
+      best: true
+    - text: "B: three times the people takes three times the time."
+    - text: "B, because it gives an exact figure."
+    - text: "Neither: it can't be estimated."
+  research_shows: >
+    The job is the same size as last year: 3 × 6 = 18 person-hours. Shared among 9 people,
+    that's 18 ÷ 9 = 2 hours. B multiplied by 9 ÷ 3 = 3 when it should have divided: more helpers
+    make the job shorter, not longer. A's hedge about getting started is fair, and its sum is
+    right.
+  arithmetic:
+    - product: [3, 6]
+      equals: 18
+    - ratio: [18, 9]
+      equals: 2
+    - ratio: [9, 3]
+      equals: 3
+    - product: [6, 3]
+      equals: 18
+  sources: [nist-genai]
+  moral: More hands, less time; check which way the answer should move.
+  review: draft

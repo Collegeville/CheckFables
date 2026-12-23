@@ -1198,3 +1198,310 @@
   moral: Check which number the answer used, not only the sum.
   review: reviewed
   reviewed_by: MAH
+
+- id: ar-033
+  type: arithmetic
+  style: spot-the-flaw
+  prompt: >
+    You're lining the front walk with flags for the open house and asked an AI how many to
+    order.
+  exchange:
+    context: shopping
+    task: "The front walk is 100 feet long. I want a flag every 10 feet, with one at each end. How many flags do I need?"
+    answer: "100 ÷ 10 is 10, so you need 10 flags."
+  choices:
+    - text: "100 ÷ 10 counts the 10-foot gaps, not the flags: with a flag at each end there's one more flag than gaps, so 11."
+      best: true
+    - text: "You need 20 flags, one on each side of every gap."
+    - text: "You need 9 flags, since the ends don't count."
+    - text: "Nothing; 10 flags is right."
+  research_shows: >
+    100 ÷ 10 = 10 is the number of 10-foot gaps along the walk. Flags stand at the ends of the
+    gaps: one at 0 feet, then at 10, 20 and so on up to 100, which is 10 + 1 = 11 flags. With
+    10 flags, the walk would end with a bare 10 feet. Picture the first gap: it needs a flag at
+    both ends.
+  arithmetic:
+    - ratio: [100, 10]
+      equals: 10
+    - sum: [10, 1]
+      equals: 11
+    - sum: [10, 1]
+      not: 10
+  sources: [nist-genai]
+  moral: Count the posts, not the gaps between them.
+  review: draft
+
+- id: ar-034
+  type: arithmetic
+  style: spot-the-flaw
+  prompt: >
+    You're ordering pizza for the team lunch and asked an AI which size is the better deal.
+  exchange:
+    context: shopping
+    task: "A 12-inch pizza costs $12 and a 16-inch pizza costs $18. Which is the better value?"
+    answer: "The 12-inch. It's $1.00 an inch, against about $1.13 an inch for the 16-inch."
+  choices:
+    - text: "It priced pizza by the width, not the area: the 16-inch has about 201 square inches to the 12-inch's 113, so it costs less per square inch."
+      best: true
+    - text: "They're the same value, since both cost about a dollar an inch."
+    - text: "The 16-inch is a third bigger, so it should cost $16."
+    - text: "Nothing; the 12-inch is the better value."
+  research_shows: >
+    You eat the area, not the width. A pizza's area is π times the radius squared: about
+    3.14 × 6 × 6 = 113 square inches for the 12-inch and 3.14 × 8 × 8 = 201 for the 16-inch.
+    In cents (× 100), that's about 10.6 cents a square inch against about 9.0, so the 16-inch wins: 78% more
+    pizza for 50% more money. The answer's division is right; dividing by the width is what's
+    wrong.
+  arithmetic:
+    - ratio: [12, 12]
+      equals: 1
+    - ratio: [18, 16]
+      equals: 1.13
+    - product: [3.14, 6, 6]
+      equals: 113.04
+    - product: [3.14, 8, 8]
+      equals: 200.96
+    - ratio: [12, 113.04]
+      scale: 100
+      equals: 10.6
+      round: 1
+    - ratio: [18, 200.96]
+      scale: 100
+      equals: 9
+      round: 1
+    - ratio: [18, 200.96]
+      not: 1.13
+    - percent_change: [113.04, 200.96]
+      equals: 78
+      round: 0
+    - percent_change: [12, 18]
+      equals: 50
+  sources: [nist-genai]
+  moral: Size goes by area; check what you're dividing by.
+  review: draft
+
+- id: ar-035
+  type: arithmetic
+  style: check-first
+  prompt: >
+    You're booking a hotel for a conference abroad, and the rate is in euros. You asked an AI
+    what it comes to in dollars.
+  exchange:
+    context: travel
+    task: "The hotel is €230 a night. Today a dollar buys €0.92. What's that in dollars?"
+    answer: "That's about $211.60 a night."
+  choices:
+    - text: "Which way the conversion should go: a dollar buys less than a euro, so the dollar price must be higher than 230. It's 230 ÷ 0.92 = $250."
+      best: true
+    - text: "Whether the hotel charges tax on top."
+    - text: "Whether the rate will change before the trip."
+    - text: "Nothing; the answer is worked to the cent."
+  research_shows: >
+    A dollar buys only €0.92, so each euro costs more than a dollar, and €230 has to come to
+    more than $230. The answer multiplied (230 × 0.92 = 211.60) when it should have divided:
+    230 ÷ 0.92 = $250 a night, $38.40 more. A direction check catches it before any exact sum:
+    ask whether the new number should be bigger or smaller.
+  arithmetic:
+    - product: [230, 0.92]
+      equals: 211.6
+    - ratio: [230, 0.92]
+      equals: 250
+    - ratio: [230, 0.92]
+      not: 211.6
+    - difference: [250, 211.6]
+      equals: 38.4
+  sources: [nist-genai, mit-sloan-wrong]
+  moral: Before you check the digits, check which way the number should move.
+  review: draft
+
+- id: ar-036
+  type: arithmetic
+  style: spot-the-flaw
+  prompt: >
+    You had a strong sales month and asked an AI to work out your commission.
+  exchange:
+    context: spreadsheet
+    task: "My commission is 5% on the first $10,000 of sales each month and 8% on sales above $10,000. I sold $25,000 this month. What's my commission?"
+    answer: "8% of $25,000 is $2,000."
+  choices:
+    - text: "The 8% applies only above $10,000: 5% of $10,000 is $500, plus 8% of the other $15,000 is $1,200, so $1,700."
+      best: true
+    - text: "It's 5% of all $25,000: $1,250."
+    - text: "It's 13% of $25,000, the two rates added: $3,250."
+    - text: "Nothing; $2,000 is right."
+  research_shows: >
+    The two rates apply to two slices of the month's sales. The first $10,000 earns
+    $10,000 × 0.05 = $500. The rest, $25,000 − $10,000 = $15,000, earns $15,000 × 0.08 = $1,200.
+    Together that's $1,700. The answer paid the higher rate on every dollar, $300 too much;
+    a payroll check would come in lower than the commission it promised.
+  arithmetic:
+    - product: [10000, 0.05]
+      equals: 500
+    - difference: [25000, 10000]
+      equals: 15000
+    - product: [15000, 0.08]
+      equals: 1200
+    - sum: [500, 1200]
+      equals: 1700
+    - sum: [500, 1200]
+      not: 2000
+    - product: [25000, 0.08]
+      equals: 2000
+    - difference: [2000, 1700]
+      equals: 300
+    - product: [25000, 0.05]
+      equals: 1250
+  sources: [nist-genai]
+  moral: A rate that starts at a threshold applies only above it.
+  review: draft
+
+- id: ar-037
+  type: arithmetic
+  style: spot-the-flaw
+  prompt: >
+    You're making punch for the office party and asked an AI how much concentrate to buy.
+  exchange:
+    context: recipe
+    task: "The punch is 1 part juice concentrate to 4 parts sparkling water. I want 10 liters of punch. How much concentrate do I need?"
+    answer: "10 ÷ 4 is 2.5, so you need 2.5 liters of concentrate."
+  choices:
+    - text: "1 part to 4 parts is 5 parts in all, so the concentrate is a fifth of 10 liters: 2 liters, with 8 liters of water."
+      best: true
+    - text: "It's 4 liters of concentrate, one for every part of water."
+    - text: "It's 10 liters of concentrate and 40 of water."
+    - text: "Nothing; 2.5 liters is right."
+  research_shows: >
+    A ratio of 1 to 4 has 1 + 4 = 5 parts, so each part is 10 ÷ 5 = 2 liters: 2 liters of
+    concentrate and 2 × 4 = 8 liters of sparkling water. The answer divided by 4 as if there
+    were only 4 parts. Its 2.5 liters of concentrate leaves 10 − 2.5 = 7.5 liters of water, a
+    ratio of 7.5 ÷ 2.5 = 3 to 1, and a stronger punch than the recipe.
+  arithmetic:
+    - sum: [1, 4]
+      equals: 5
+    - ratio: [10, 5]
+      equals: 2
+    - ratio: [10, 5]
+      not: 2.5
+    - product: [2, 4]
+      equals: 8
+    - ratio: [10, 4]
+      equals: 2.5
+    - difference: [10, 2.5]
+      equals: 7.5
+    - ratio: [7.5, 2.5]
+      equals: 3
+  sources: [nist-genai]
+  moral: A ratio's parts add up; divide by all of them.
+  review: draft
+
+- id: ar-038
+  type: arithmetic
+  style: spot-the-flaw
+  prompt: >
+    The break room's usual cereal box got smaller but not cheaper, and you asked an AI how much
+    the price really went up.
+  exchange:
+    context: shopping
+    task: "Our usual cereal box went from 16 ounces to 14 ounces, still at $4. By what percent did the price per ounce go up?"
+    answer: "The box shrank by 2 of its 16 ounces, so the price per ounce went up 12.5%."
+  choices:
+    - text: "12.5% is how much the box shrank. Per ounce, the price went from $4 ÷ 16 = 25 cents to $4 ÷ 14, about 28.6 cents: up about 14.3%."
+      best: true
+    - text: "The price per ounce didn't change, since the box still costs $4."
+    - text: "It went up 2%, one for each ounce lost."
+    - text: "Nothing; 12.5% is right."
+  research_shows: >
+    The box lost 2 ÷ 16 = 12.5% of its cereal, and that's a different number from the rise in
+    price per ounce. Each ounce used to cost $4 ÷ 16 = $0.25 and now costs $4 ÷ 14, about $0.29
+    (28.6 cents). The same $4 buys 14 ounces instead of 16, so each ounce costs 16 ÷ 14, about
+    1.14 times as much: a rise of about 14.3%. A percent change divides by where you started,
+    and the two numbers start in different places.
+  arithmetic:
+    - percent: [2, 16]
+      equals: 12.5
+    - ratio: [4, 16]
+      equals: 0.25
+    - ratio: [4, 14]
+      equals: 0.29
+    - ratio: [16, 14]
+      equals: 1.14
+    - percent_change: [14, 16]
+      equals: 14.3
+      round: 1
+    - percent_change: [14, 16]
+      not: 12.5
+  sources: [nist-genai]
+  moral: A smaller box and a higher price per ounce are different percents.
+  review: draft
+
+- id: ar-039
+  type: arithmetic
+  style: check-first
+  prompt: >
+    You need to send a big video file to a client before a call, and you asked an AI how long
+    the upload will take.
+  exchange:
+    context: email
+    task: "The video file is 600 MB. Our upload speed is 100 Mbps. About how long will the upload take?"
+    answer: "600 ÷ 100 is 6, so about 6 seconds."
+  choices:
+    - text: "The units: MB is megabytes and Mbps is megabits per second. A byte is 8 bits, so it's 4,800 megabits ÷ 100, about 48 seconds."
+      best: true
+    - text: "Whether the client's connection is faster than yours."
+    - text: "Whether the file could be smaller."
+    - text: "Nothing; 600 ÷ 100 is 6."
+  research_shows: >
+    The big B and the small b are different units. File sizes are usually given in megabytes
+    (MB) and connection speeds in megabits per second (Mbps), and a byte is 8 bits. So the file
+    is 600 × 8 = 4,800 megabits, and 4,800 ÷ 100 = 48 seconds at best, 8 times the answer's
+    figure. The division was right; the units didn't match.
+  arithmetic:
+    - ratio: [600, 100]
+      equals: 6
+    - product: [600, 8]
+      equals: 4800
+    - ratio: [4800, 100]
+      equals: 48
+    - ratio: [4800, 100]
+      not: 6
+    - ratio: [48, 6]
+      equals: 8
+  sources: [nist-genai, mit-sloan-wrong]
+  moral: Check that the units match before you divide.
+  review: draft
+
+- id: ar-040
+  type: arithmetic
+  style: spot-the-flaw
+  prompt: >
+    You're ordering supplies online and have two coupons, but the store takes only one. You
+    asked an AI which to use.
+  exchange:
+    context: shopping
+    task: "My order is $120. I can use one coupon: 15% off, or $20 off. Which saves more?"
+    answer: "The $20 coupon. 15% of $120 is $18, so you'd pay $102 with the percent coupon and $100 with the $20 one."
+  choices:
+    - text: "Nothing; its sums check out: 15% of $120 is $18, so $20 off saves $2 more."
+      best: true
+    - text: "15% off is better, since 15 is a percent and 20 is only dollars."
+    - text: "15% of $120 is $15, so they're about the same."
+    - text: "The coupons can't be compared."
+  research_shows: >
+    The answer holds up. 15% of $120 is $120 × 0.15 = $18, so the percent coupon leaves
+    $120 − $18 = $102 and the $20 coupon leaves $120 − $20 = $100. The percent coupon would
+    win only on bigger orders: above $20 ÷ 0.15, about $133.33. Checking sometimes ends with
+    "it's right."
+  arithmetic:
+    - product: [120, 0.15]
+      equals: 18
+    - difference: [120, 18]
+      equals: 102
+    - difference: [120, 20]
+      equals: 100
+    - difference: [120, 20]
+      not: 102
+    - ratio: [20, 0.15]
+      equals: 133.33
+  sources: [nist-genai]
+  moral: A check can confirm the answer, too.
+  review: draft
