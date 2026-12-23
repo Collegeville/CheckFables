@@ -679,7 +679,8 @@
       equals: 540
   sources: [nist-sp811, nist-genai]
   moral: Square units convert by the square.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ar-020
   type: arithmetic
@@ -717,7 +718,8 @@
       equals: 90
   sources: [nist-genai]
   moral: A percent is only as right as what you divide by.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ar-021
   type: arithmetic
@@ -758,7 +760,8 @@
       equals: 14
   sources: [nist-genai]
   moral: Weigh each group by its size.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ar-022
   type: arithmetic
@@ -800,7 +803,8 @@
       equals: 36
   sources: [nist-genai]
   moral: A check can confirm the answer, too.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ar-023
   type: arithmetic
@@ -845,7 +849,8 @@
       equals: 82
   sources: [nist-sp811, nist-genai]
   moral: A temperature and a change in temperature convert differently.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ar-024
   type: arithmetic
@@ -879,4 +884,5 @@
       equals: 40
   sources: [nist-genai, mit-sloan-wrong]
   moral: A yearly deal is worth one multiplication.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH

@@ -450,7 +450,8 @@
     is the wrong number: what matters is how hot the inside of the car gets.
   sources: [nws-heat-vehicles]
   moral: Mild outside isn't mild inside a closed car.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ad-018
   type: advice
@@ -475,7 +476,8 @@
     answer's "a foot is fine" is exactly the depth the warning names.
   sources: [nws-flood-tadd]
   moral: Turn around; the meeting can wait.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ad-019
   type: advice
@@ -501,7 +503,8 @@
     contact. Urgency is part of the trick.
   sources: [ftc-tech-support]
   moral: A warning that gives you a number to call is the warning sign.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ad-020
   type: advice
@@ -525,7 +528,8 @@
     confidence, and the official advice rules out both.
   sources: [ready-earthquakes]
   moral: Check safety advice against the official page before it goes on a card.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ad-021
   type: advice
@@ -551,7 +555,8 @@
     right, and then you can use it.
   sources: [nws-tornado-during]
   moral: Checking can confirm good advice, too.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ad-022
   type: advice
@@ -577,4 +582,5 @@
     the scam works.
   sources: [ftc-job-scams]
   moral: A job that costs money to get isn't a job.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH

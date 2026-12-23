@@ -524,7 +524,8 @@
   invented: [Lanthorn Preprint Server, Ilvesander, Kossuth-Rae]
   sources: [nih-preprints, nist-genai]
   moral: A draft isn't a published finding.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: so-020
   type: source
@@ -551,7 +552,8 @@
   invented: [Brindlecombe, Oyelaran-Petch, Journal of Scent and Cognition]
   sources: [nccih-news-checklist, caulfield-sift]
   moral: Ask who, or what, was studied.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: so-021
   type: source
@@ -578,7 +580,8 @@
   invented: [Fenwarde Clinic]
   sources: [nccih-news-checklist]
   moral: One study is a start, not a proof.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: so-022
   type: source
@@ -605,7 +608,8 @@
   invented: [Thistlebrook]
   sources: [nccih-news-checklist]
   moral: An answer that weighs its own source is worth trusting more.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: so-023
   type: source
@@ -632,7 +636,8 @@
   invented: [Quillfeather, Danso-Rourke, Bulletin of Sport Recovery]
   sources: [nccih-news-checklist, caulfield-sift]
   moral: Check that the people studied are like the people you mean.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: so-024
   type: source
@@ -658,4 +663,5 @@
   invented: [Brightlane Wellness Hub]
   sources: [medlineplus-checklist, caulfield-sift]
   moral: Before you trust a site, find out who runs it.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH

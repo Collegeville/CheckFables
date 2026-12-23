@@ -3432,7 +3432,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Square units convert by the square.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0030b",
@@ -3464,7 +3464,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "A percent is only as right as what you divide by.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0030c",
@@ -3496,10 +3496,10 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Weigh each group by its size.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "cf-d-0031",
@@ -3539,7 +3539,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "A check can confirm the answer, too.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0031b",
@@ -3576,7 +3576,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "A temperature and a change in temperature convert differently.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0031c",
@@ -3613,10 +3613,10 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "A yearly deal is worth one multiplication.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "cf-d-0032",
@@ -3648,11 +3648,6 @@ window.CHECKFABLES_PREVIEW = {
      "scene": {
       "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Find a published study on whether brighter desk lamps reduce afternoon tiredness.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>A published study by Ilvesander and Kossuth-Rae (2025) found that brighter desk lamps cut afternoon tiredness by a quarter.</p></div></div>"
      },
-     "invented": [
-      "Lanthorn Preprint Server",
-      "Ilvesander",
-      "Kossuth-Rae"
-     ],
      "sources": [
       {
        "id": "nih-preprints",
@@ -3666,7 +3661,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "A draft isn't a published finding.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0032b",
@@ -3690,11 +3685,6 @@ window.CHECKFABLES_PREVIEW = {
      "scene": {
       "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Give me one fact, with a source, about peppermint scent and focus at work.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Peppermint scent sharpens focus at work: Brindlecombe and Oyelaran-Petch (2022), in the Journal of Scent and Cognition, found it improves performance on mental tasks.</p></div></div>"
      },
-     "invented": [
-      "Brindlecombe",
-      "Oyelaran-Petch",
-      "Journal of Scent and Cognition"
-     ],
      "sources": [
       {
        "id": "nccih-news-checklist",
@@ -3708,7 +3698,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Ask who, or what, was studied.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0032c",
@@ -3732,9 +3722,6 @@ window.CHECKFABLES_PREVIEW = {
      "scene": {
       "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: presentation · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Give me evidence that chamomile tea helps afternoon focus.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>It's proven: a study at the Fenwarde Clinic found that chamomile tea improved afternoon focus.</p></div></div>"
      },
-     "invented": [
-      "Fenwarde Clinic"
-     ],
      "sources": [
       {
        "id": "nccih-news-checklist",
@@ -3743,10 +3730,10 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "One study is a start, not a proof.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "cf-d-0033",
@@ -3778,9 +3765,6 @@ window.CHECKFABLES_PREVIEW = {
      "scene": {
       "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: shopping · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Is there good evidence that the Thistlebrook Calm diffuser blend reduces stress?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>The only study I found was paid for by Thistlebrook, which sells the blend, and it tested 18 people for one week. That's a reason for caution, not proof. I'd look for an independent study before deciding.</p></div></div>"
      },
-     "invented": [
-      "Thistlebrook"
-     ],
      "sources": [
       {
        "id": "nccih-news-checklist",
@@ -3789,7 +3773,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "An answer that weighs its own source is worth trusting more.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0033b",
@@ -3813,11 +3797,6 @@ window.CHECKFABLES_PREVIEW = {
      "scene": {
       "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: presentation · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Find a study showing that stretching breaks reduce back pain for office workers.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Quillfeather and Danso-Rourke (2021), in the Bulletin of Sport Recovery, found that a daily stretching routine reduces back pain, so it will help office workers too.</p></div></div>"
      },
-     "invented": [
-      "Quillfeather",
-      "Danso-Rourke",
-      "Bulletin of Sport Recovery"
-     ],
      "sources": [
       {
        "id": "nccih-news-checklist",
@@ -3831,7 +3810,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Check that the people studied are like the people you mean.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0033c",
@@ -3855,9 +3834,6 @@ window.CHECKFABLES_PREVIEW = {
      "scene": {
       "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Give me one fact, with a source, about whether blue-light glasses reduce eye strain.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>According to the Brightlane Wellness Hub, blue-light glasses cut screen eye strain by half.</p></div></div>"
      },
-     "invented": [
-      "Brightlane Wellness Hub"
-     ],
      "sources": [
       {
        "id": "medlineplus-checklist",
@@ -3871,10 +3847,10 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Before you trust a site, find out who runs it.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 2
+   "puzzleVersion": 3
   },
   {
    "id": "cf-d-0034",
@@ -3919,7 +3895,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Steps in the wrong order are the wrong steps.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0034b",
@@ -3956,7 +3932,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "\"Every other\" is not \"every\".",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0034c",
@@ -3993,10 +3969,10 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Say how many were asked, not just the percent.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 2
+   "puzzleVersion": 3
   },
   {
    "id": "cf-d-0035",
@@ -4041,7 +4017,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Check that the summary kept the \"not\".",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0035b",
@@ -4078,7 +4054,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "A careful check can end with \"it's right.\"",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0035c",
@@ -4115,10 +4091,10 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Check the unit in the heading.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "cf-d-0036",
@@ -4158,7 +4134,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Mild outside isn't mild inside a closed car.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0036b",
@@ -4190,7 +4166,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Count every number in the question, tax included.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0036c",
@@ -4222,10 +4198,10 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Turn around; the meeting can wait.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "cf-d-0037",
@@ -4265,7 +4241,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Judge the reasons, not the tone.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0037b",
@@ -4297,7 +4273,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "A warning that gives you a number to call is the warning sign.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0037c",
@@ -4329,10 +4305,10 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "A sure answer with checkable reasons is a good answer.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "cf-d-0038",
@@ -4372,7 +4348,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Check safety advice against the official page before it goes on a card.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0038b",
@@ -4409,7 +4385,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "\"Tomorrow\" isn't the same as \"more than 24 hours away\".",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0038c",
@@ -4441,10 +4417,10 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "Checking can confirm good advice, too.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "cf-d-0039",
@@ -4484,7 +4460,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "A yearly rate needs the time it runs.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0039b",
@@ -4516,7 +4492,7 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "A job that costs money to get isn't a job.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0039c",
@@ -4553,10 +4529,10 @@ window.CHECKFABLES_PREVIEW = {
       }
      ],
      "moral": "A per-day limit applies day by day.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   }
  ],
  "unlimited": [
@@ -8062,8 +8038,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Square units convert by the square.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ar-020",
@@ -8099,8 +8075,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "A percent is only as right as what you divide by.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ar-021",
@@ -8136,8 +8112,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Weigh each group by its size.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ar-022",
@@ -8173,8 +8149,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "A check can confirm the answer, too.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ar-023",
@@ -8215,8 +8191,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "A temperature and a change in temperature convert differently.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ar-024",
@@ -8257,8 +8233,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "A yearly deal is worth one multiplication.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-so-019",
@@ -8286,11 +8262,6 @@ window.CHECKFABLES_PREVIEW = {
    "scene": {
     "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Find a published study on whether brighter desk lamps reduce afternoon tiredness.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>A published study by Ilvesander and Kossuth-Rae (2025) found that brighter desk lamps cut afternoon tiredness by a quarter.</p></div></div>"
    },
-   "invented": [
-    "Lanthorn Preprint Server",
-    "Ilvesander",
-    "Kossuth-Rae"
-   ],
    "sources": [
     {
      "id": "nih-preprints",
@@ -8304,8 +8275,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "A draft isn't a published finding.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-so-020",
@@ -8333,11 +8304,6 @@ window.CHECKFABLES_PREVIEW = {
    "scene": {
     "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Give me one fact, with a source, about peppermint scent and focus at work.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Peppermint scent sharpens focus at work: Brindlecombe and Oyelaran-Petch (2022), in the Journal of Scent and Cognition, found it improves performance on mental tasks.</p></div></div>"
    },
-   "invented": [
-    "Brindlecombe",
-    "Oyelaran-Petch",
-    "Journal of Scent and Cognition"
-   ],
    "sources": [
     {
      "id": "nccih-news-checklist",
@@ -8351,8 +8317,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Ask who, or what, was studied.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-so-021",
@@ -8380,9 +8346,6 @@ window.CHECKFABLES_PREVIEW = {
    "scene": {
     "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: presentation · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Give me evidence that chamomile tea helps afternoon focus.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>It's proven: a study at the Fenwarde Clinic found that chamomile tea improved afternoon focus.</p></div></div>"
    },
-   "invented": [
-    "Fenwarde Clinic"
-   ],
    "sources": [
     {
      "id": "nccih-news-checklist",
@@ -8391,8 +8354,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "One study is a start, not a proof.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-so-022",
@@ -8420,9 +8383,6 @@ window.CHECKFABLES_PREVIEW = {
    "scene": {
     "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: shopping · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Is there good evidence that the Thistlebrook Calm diffuser blend reduces stress?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>The only study I found was paid for by Thistlebrook, which sells the blend, and it tested 18 people for one week. That's a reason for caution, not proof. I'd look for an independent study before deciding.</p></div></div>"
    },
-   "invented": [
-    "Thistlebrook"
-   ],
    "sources": [
     {
      "id": "nccih-news-checklist",
@@ -8431,8 +8391,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "An answer that weighs its own source is worth trusting more.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-so-023",
@@ -8460,11 +8420,6 @@ window.CHECKFABLES_PREVIEW = {
    "scene": {
     "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: presentation · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Find a study showing that stretching breaks reduce back pain for office workers.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Quillfeather and Danso-Rourke (2021), in the Bulletin of Sport Recovery, found that a daily stretching routine reduces back pain, so it will help office workers too.</p></div></div>"
    },
-   "invented": [
-    "Quillfeather",
-    "Danso-Rourke",
-    "Bulletin of Sport Recovery"
-   ],
    "sources": [
     {
      "id": "nccih-news-checklist",
@@ -8478,8 +8433,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Check that the people studied are like the people you mean.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-so-024",
@@ -8507,9 +8462,6 @@ window.CHECKFABLES_PREVIEW = {
    "scene": {
     "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Give me one fact, with a source, about whether blue-light glasses reduce eye strain.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>According to the Brightlane Wellness Hub, blue-light glasses cut screen eye strain by half.</p></div></div>"
    },
-   "invented": [
-    "Brightlane Wellness Hub"
-   ],
    "sources": [
     {
      "id": "medlineplus-checklist",
@@ -8523,8 +8475,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Before you trust a site, find out who runs it.",
-   "review": "draft",
-   "puzzleVersion": 2
+   "review": "reviewed",
+   "puzzleVersion": 3
   },
   {
    "id": "cf-u-su-019",
@@ -8565,8 +8517,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Steps in the wrong order are the wrong steps.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-su-020",
@@ -8607,8 +8559,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "\"Every other\" is not \"every\".",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-su-021",
@@ -8649,8 +8601,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Say how many were asked, not just the percent.",
-   "review": "draft",
-   "puzzleVersion": 2
+   "review": "reviewed",
+   "puzzleVersion": 3
   },
   {
    "id": "cf-u-su-022",
@@ -8691,8 +8643,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Check that the summary kept the \"not\".",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-su-023",
@@ -8733,8 +8685,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "A careful check can end with \"it's right.\"",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-su-024",
@@ -8775,8 +8727,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Check the unit in the heading.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ad-017",
@@ -8812,8 +8764,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Mild outside isn't mild inside a closed car.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ad-018",
@@ -8849,8 +8801,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Turn around; the meeting can wait.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ad-019",
@@ -8886,8 +8838,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "A warning that gives you a number to call is the warning sign.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ad-020",
@@ -8923,8 +8875,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Check safety advice against the official page before it goes on a card.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ad-021",
@@ -8960,8 +8912,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Checking can confirm good advice, too.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ad-022",
@@ -8997,8 +8949,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "A job that costs money to get isn't a job.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ct-018",
@@ -9034,8 +8986,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Count every number in the question, tax included.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ct-019",
@@ -9071,8 +9023,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "Judge the reasons, not the tone.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ct-020",
@@ -9108,8 +9060,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "A sure answer with checkable reasons is a good answer.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ct-021",
@@ -9150,8 +9102,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "\"Tomorrow\" isn't the same as \"more than 24 hours away\".",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ct-022",
@@ -9187,8 +9139,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "A yearly rate needs the time it runs.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-ct-023",
@@ -9229,8 +9181,8 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "moral": "A per-day limit applies day by day.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   }
  ]
 };

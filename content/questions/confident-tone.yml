@@ -611,7 +611,8 @@
       equals: 1.4
   sources: [nist-genai]
   moral: Count every number in the question, tax included.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ct-019
   type: confident-tone
@@ -644,7 +645,8 @@
       equals: 30
   sources: [nist-genai]
   moral: Judge the reasons, not the tone.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ct-020
   type: confident-tone
@@ -677,7 +679,8 @@
       equals: 2000
   sources: [nist-genai]
   moral: A sure answer with checkable reasons is a good answer.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ct-021
   type: confident-tone
@@ -708,7 +711,8 @@
       equals: 1
   sources: [nist-genai, caulfield-sift]
   moral: "\"Tomorrow\" isn't the same as \"more than 24 hours away\"."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ct-022
   type: confident-tone
@@ -740,7 +744,8 @@
       equals: 30
   sources: [nist-genai]
   moral: A yearly rate needs the time it runs.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ct-023
   type: confident-tone
@@ -774,4 +779,5 @@
       equals: 135
   sources: [nist-genai, caulfield-sift]
   moral: A per-day limit applies day by day.
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
