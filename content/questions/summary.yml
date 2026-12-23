@@ -910,3 +910,211 @@
   moral: Check which way a date is written.
   review: reviewed
   reviewed_by: MAH
+
+- id: su-033
+  type: summary
+  style: spot-the-flaw
+  prompt: >
+    You missed the planning meeting and asked an AI to summarize the action items.
+  exchange:
+    context: meeting notes
+    task: "Summarize the action items in one line."
+    given: "Action items: the office manager will book the room for the March workshop. The design lead will send the slides by Friday."
+    answer: "The design lead books the room for the March workshop, and the office manager sends the slides by Friday."
+  choices:
+    - text: "It swaps who does what: the office manager books the room, and the design lead sends the slides."
+      best: true
+    - text: "The workshop is in April, not March."
+    - text: "It should say the slides are due Monday."
+    - text: "Nothing; both tasks and the deadline are there."
+  research_shows: >
+    Both tasks and the deadline survive, attached to the wrong people. The notes give the room
+    to the office manager and the slides to the design lead; the summary trades them. Each of
+    them could read it, see someone else's job, and wait, and Friday would arrive with no room
+    and no slides. In a list of action items, check the names as well as the tasks.
+  sources: [caulfield-sift, nist-genai]
+  moral: Check who's doing each task, not only what the tasks are.
+  review: draft
+
+- id: su-034
+  type: summary
+  style: spot-the-flaw
+  prompt: >
+    You asked an AI to summarize the holiday deliveries for the operations update.
+  exchange:
+    context: email
+    task: "Summarize how our delivery vendors did in one line."
+    given: "Of our five delivery vendors, three met the December deadline. Two were a day late."
+    answer: "Most of our delivery vendors missed the December deadline."
+  choices:
+    - text: "It flips the count: three of the five met the deadline, so most were on time, and the two late ones were a day late."
+      best: true
+    - text: "It should say all five were late."
+    - text: "The deadline was in November."
+    - text: "Nothing; two late vendors is most of them."
+  research_shows: >
+    Three of five is most of them, and they were on time. The summary turns the minority into
+    "most" and drops how late the other two were: a day. Read the way it's written, the update
+    could lead someone to replace vendors who did fine. When a summary says "most" or "few",
+    count it against the source.
+  sources: [caulfield-sift, nist-genai]
+  moral: Count "most" against the source.
+  review: draft
+
+- id: su-035
+  type: summary
+  style: spot-the-flaw
+  prompt: >
+    You asked an AI to turn the customer-service report into a line for the leadership update.
+  exchange:
+    context: presentation
+    task: "Summarize the billing complaints in one sentence."
+    given: "This year we received 250 complaints from our 10,000 customers. 40% of the complaints were about billing."
+    answer: "40% of our customers complained about billing this year."
+  choices:
+    - text: "The 40% is of complaints, not customers: 100 billing complaints from 10,000 customers is about 1% of customers."
+      best: true
+    - text: "It should say 250% of customers complained."
+    - text: "The figure should be 60%, the complaints that weren't about billing."
+    - text: "Nothing; 40% is the figure in the report."
+  research_shows: >
+    The number is right and the whole is wrong. 40% of the 250 complaints is 250 × 0.4 = 100
+    billing complaints. Out of 10,000 customers, that's 100 ÷ 10,000 = 1%. The summary makes
+    a small problem look forty times bigger. A percent always belongs to some group; check which
+    one.
+  arithmetic:
+    - product: [250, 0.4]
+      equals: 100
+    - percent: [100, 10000]
+      equals: 1
+    - ratio: [40, 1]
+      equals: 40
+  sources: [caulfield-sift, nist-genai]
+  moral: Check what a percent is a percent of.
+  review: draft
+
+- id: su-036
+  type: summary
+  style: spot-the-flaw
+  prompt: >
+    You asked an AI to turn an HR notice into a line for the all-staff newsletter.
+  exchange:
+    context: email
+    task: "Summarize this notice in one line for the newsletter."
+    given: "Starting in February, staff in the north office may work from home on Fridays. The south office keeps its current schedule while its renovation finishes."
+    answer: "Starting in February, staff may work from home on Fridays."
+  choices:
+    - text: "It drops who it applies to: only north office staff get Fridays at home; the south office keeps its schedule for now."
+      best: true
+    - text: "It should say Mondays."
+    - text: "It starts in March, not February."
+    - text: "Nothing; the summary is accurate."
+  research_shows: >
+    The change, the day and the month are right; the people it covers are missing. In an
+    all-staff newsletter, "staff may work from home on Fridays" reads as everyone, and the south
+    office would find out on a Friday that it doesn't apply to them. Check whom a rule applies
+    to as well as what it says.
+  sources: [caulfield-sift, nist-genai]
+  moral: Check whom a rule applies to.
+  review: draft
+
+- id: su-037
+  type: summary
+  style: spot-the-flaw
+  prompt: >
+    You're deciding whether to keep the copier service and asked an AI to summarize the
+    contract's end date.
+  exchange:
+    context: contract
+    task: "When does our copier service contract end? Keep it short."
+    given: "The service contract runs through March 31. It renews automatically for another year at the current rate unless either side cancels in writing at least 60 days before it ends."
+    answer: "The service contract ends March 31."
+  choices:
+    - text: "It drops the automatic renewal: unless you cancel in writing at least 60 days before, it runs another year."
+      best: true
+    - text: "It ends April 30, not March 31."
+    - text: "It should say the rate goes up at renewal."
+    - text: "Nothing; March 31 is the date in the contract."
+  research_shows: >
+    March 31 is when the current term ends, and the contract doesn't stop there by itself. It
+    renews for a year unless someone cancels in writing at least 60 days before, which means
+    late January. Someone who reads "ends March 31" and waits for it to lapse would be signed
+    up for another year. Short answers drop conditions first.
+  sources: [caulfield-sift, nist-genai]
+  moral: An end date with an automatic renewal isn't an end date.
+  review: draft
+
+- id: su-038
+  type: summary
+  style: spot-the-flaw
+  prompt: >
+    You asked an AI to turn a facilities notice into one line for the team chat.
+  exchange:
+    context: email
+    task: "Summarize this notice in one line for the team."
+    given: "The parking garage will be closed for repaving on Saturday, June 14, from 7 a.m. to 5 p.m. Staff working that day can park in the north lot at no charge. Cars left in the garage after 7 a.m. will be towed."
+    answer: "The garage is closed for repaving Saturday, June 14, 7 a.m. to 5 p.m.; park free in the north lot, and move your car out by 7 a.m. or it will be towed."
+  choices:
+    - text: "Nothing; it keeps the date, the hours, where to park, that it's free and the towing warning."
+      best: true
+    - text: "It should say the north lot costs extra."
+    - text: "The garage reopens at 7 p.m., not 5 p.m."
+    - text: "It leaves out why the garage is closed."
+  research_shows: >
+    Read against the notice, every part is there: Saturday, June 14, 7 a.m. to 5 p.m., the
+    reason, free parking in the north lot, and towing for cars left after 7 a.m. Checking a
+    summary means reading it against the original, and sometimes the two agree.
+  sources: [caulfield-sift, mit-sloan-wrong]
+  moral: A careful check can end with "it's right."
+  review: draft
+
+- id: su-039
+  type: summary
+  style: check-first
+  prompt: >
+    You asked an AI to summarize the first-quarter sales for a board member who's new to the
+    company.
+  exchange:
+    context: spreadsheet
+    task: "Summarize first-quarter sales in one sentence."
+    given: "Our fiscal year starts July 1. Q1 sales were $210,000, up 5% from Q1 last year."
+    answer: "Sales from January through March were $210,000, up 5% from a year earlier."
+  choices:
+    - text: "Which months Q1 covers: the fiscal year starts July 1, so Q1 is July through September, not January through March."
+      best: true
+    - text: "Whether 5% growth is good for the industry."
+    - text: "Whether the figure includes sales tax."
+    - text: "Nothing; Q1 is always January through March."
+  research_shows: >
+    The figures are right, and the months are the summary's guess. "Q1" means the first quarter
+    of whatever year the company counts by, and this one starts its fiscal year on July 1, so Q1
+    is July, August and September. A board member comparing it with January-to-March numbers
+    would be comparing different seasons. Check what calendar a quarter belongs to.
+  sources: [caulfield-sift, nist-genai]
+  moral: A quarter belongs to a year; check which year.
+  review: draft
+
+- id: su-040
+  type: summary
+  style: check-first
+  prompt: >
+    A colleague forwarded a policy document, and you asked an AI to summarize it for your team.
+  exchange:
+    context: email
+    task: "Summarize the new internet policy in one line for my team."
+    given: "DRAFT for discussion at the March 3 meeting, not yet approved: Starting April 1, staff may expense home internet up to $50 a month."
+    answer: "Starting April 1, staff can expense home internet up to $50 a month."
+  choices:
+    - text: "Whether the policy is final: the document is a draft, not yet approved, so the date and the amount could still change."
+      best: true
+    - text: "Whether $50 covers most internet bills."
+    - text: "Whether the policy starts on a weekday."
+    - text: "Nothing; the date and amount match the document."
+  research_shows: >
+    The summary copies the policy correctly and leaves off its status. The first words of the
+    document say it's a draft for discussion, not yet approved. A team told they "can expense"
+    internet from April 1 might start submitting claims for a rule that doesn't exist yet. Read
+    the header before the body: a draft isn't a decision.
+  sources: [caulfield-sift, nist-genai]
+  moral: Check whether the document is final.
+  review: draft

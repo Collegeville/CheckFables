@@ -893,3 +893,226 @@
   moral: Read about a source somewhere other than its own site.
   review: reviewed
   reviewed_by: MAH
+
+- id: so-033
+  type: source
+  style: check-first
+  prompt: >
+    You're writing a note to the building committee about a new parking fee, and an AI gave you
+    a survey figure for it.
+  exchange:
+    context: email
+    task: "Give me a figure, with its source, on whether tenants support the new parking fee."
+    answer: "A survey by the Larkmoor Tenants' Forum found that 82% of tenants support the parking fee."
+  choices:
+    - text: "The exact question tenants were asked: wording can change answers a lot, and a question like \"Do you agree the fee will fund badly needed repairs?\" invites a yes."
+      best: true
+    - text: "Whether 82% is a round enough number to quote."
+    - text: "Whether the forum has a logo."
+    - text: "Nothing; a survey is a survey."
+  research_shows: >
+    A survey's figure is an answer to a particular question, and you need to see the question.
+    Pew Research Center's guide to writing survey questions says, "Even small wording
+    differences can substantially affect the answers people provide," and that people are
+    more likely to agree with agree-or-disagree statements, so it recommends a choice between
+    alternatives instead. Find the survey and read the question before you quote the 82%.
+  invented: [Larkmoor Tenants' Forum]
+  sources: [pew-question-wording, caulfield-sift]
+  moral: A survey figure means only as much as the question asked.
+  review: draft
+
+- id: so-034
+  type: source
+  style: spot-the-flaw
+  prompt: >
+    An AI gave you a quote from a company's annual report for your slide on four-day weeks. You
+    found the report. The full sentence reads: "The four-day week was a complete success in one
+    of our six offices; in the other five, we returned to five days."
+  exchange:
+    context: presentation
+    task: "Give me a quote from a company that tried a four-day week, with the source."
+    answer: "Tarrowby Freight's annual report says: \"The four-day week was a complete success.\""
+  choices:
+    - text: "The quote stops halfway through the sentence: the report says it worked in one office of six and the other five went back to five days."
+      best: true
+    - text: "Quotes from annual reports can't be used on slides."
+    - text: "The quote should have said \"a success\", not \"a complete success\"."
+    - text: "Nothing; every word in the quote is in the report."
+  research_shows: >
+    Every word in the quote is in the report, and the quote still says the opposite of the
+    report. Cut where it is, it turns a one-office result into a company-wide success. SIFT's
+    fourth move is to trace claims, quotes and media back to the original context, and here
+    the original context is the rest of the same sentence.
+  invented: [Tarrowby Freight]
+  sources: [caulfield-sift, nist-genai]
+  moral: Read the whole sentence the quote came from.
+  review: draft
+
+- id: so-035
+  type: source
+  style: spot-the-flaw
+  prompt: >
+    An AI cited an article for your note about a rule change at the city's parking garages. You
+    looked it up: it's on The Quillmarsh Prattler, whose About page says it publishes "satire
+    and made-up news, for laughs."
+  exchange:
+    context: email
+    task: "Find a source on the city's new rules for the downtown parking garages."
+    answer: "According to The Quillmarsh Prattler, the city will charge drivers by the minute starting next month, with a fee for parking crooked."
+  choices:
+    - text: "The source is a satire site that says it makes up news: it was written to entertain, not inform, so check the city's own announcement."
+      best: true
+    - text: "The article is too short to be a source."
+    - text: "Satire sites are fine to cite if the story is funny."
+    - text: "Nothing; it's a published article."
+  research_shows: >
+    The site exists, and it says on its own About page that its stories are made up. The CRAAP
+    test from CSU Chico's Meriam Library asks, "What is the purpose of the information? Is it
+    to inform, teach, sell, entertain or persuade?" A joke article answers "entertain". Parking
+    rules come from the city; look for its notice before telling anyone to watch how they park.
+  invented: [The Quillmarsh Prattler]
+  sources: [craap-test, caulfield-sift]
+  moral: Ask what a source is for before you use what it says.
+  review: draft
+
+- id: so-036
+  type: source
+  style: spot-the-flaw
+  prompt: >
+    An AI gave you a study for the wellness newsletter. You found it: over five years, 2 in 100
+    people who didn't do a daily balance routine had a bad fall, against 1 in 100 who did.
+  exchange:
+    context: email
+    task: "Find a study on whether a daily balance routine prevents falls in older adults."
+    answer: "Brennholt and Castellan-Moye (2023) found that the routine cuts the risk of a fall in half, a huge benefit everyone over 60 should know about."
+  choices:
+    - text: "\"In half\" is true and leaves out how small the risk was: 2 in 100 became 1 in 100, a difference of 1 person in 100 over five years."
+      best: true
+    - text: "The study must be wrong, since nothing halves a risk."
+    - text: "It should have said the risk went down by 2%."
+    - text: "Nothing; half is half."
+  research_shows: >
+    Both ways of putting it are true, and only one shows the size. Going from 2 in 100 to 1 in
+    100 is a relative drop of 50% and an absolute drop of 1 in 100. A Center for Health
+    Journalism guide to reporting risk works through the same numbers (a risk falling from 2%
+    to 1% "halves" it) and advises asking "of what?" whenever you hear a big percent. Give
+    readers the before-and-after numbers, and let them judge "huge".
+  arithmetic:
+    - difference: [2, 1]
+      equals: 1
+    - percent_change: [2, 1]
+      equals: -50
+  invented: [Brennholt, Castellan-Moye]
+  sources: [chj-relative-risk, caulfield-sift]
+  moral: Ask "half of what?" before you're impressed.
+  review: draft
+
+- id: so-037
+  type: source
+  style: spot-the-flaw
+  prompt: >
+    You're choosing a standing desk for the office and asked an AI what reviewers think of one
+    model.
+  exchange:
+    context: shopping
+    task: "What do reviews say about the Hollowmere Rise standing desk?"
+    answer: "It averages 4.9 stars from about 2,000 reviews on its store page, but about 1,500 of them were posted in a single week, many from accounts with no other reviews. That's a pattern the FTC says to watch for. I'd look at independent expert reviews before relying on the stars."
+  choices:
+    - text: "Nothing; it gives the rating and the warning signs behind it, a burst of reviews and one-review accounts, and says where to look next."
+      best: true
+    - text: "It should have just given the 4.9 stars."
+    - text: "It should have said all online reviews are fake."
+    - text: "It's wrong to mention when the reviews were posted."
+  research_shows: >
+    This answer holds up. The FTC's advice on online reviews says to "watch for a burst of
+    reviews over a short period of time," to check whether a reviewer "has created an account
+    just to write one review for one product," and to look at "a variety of sources, including
+    well-known websites that have trustworthy and impartial expert reviews." The answer does
+    all three. A star rating is a source too, and this one came with its warning label.
+  invented: [Hollowmere Rise]
+  sources: [ftc-online-reviews]
+  moral: A rating is worth checking for where it came from, too.
+  review: draft
+
+- id: so-038
+  type: source
+  style: check-first
+  prompt: >
+    You're answering a new hire's question about paid holidays, and an AI gave you a rule with
+    an official-looking source.
+  exchange:
+    context: email
+    task: "How many days of paid vacation are employees entitled to by law? Give me the source."
+    answer: "By law, every full-time employee gets at least 28 days of paid vacation a year. Source: the Holiday Entitlement page at rights.gov.example, a national government site."
+  choices:
+    - text: "Which country's government the page belongs to: a rule from one country's law doesn't apply to employees somewhere else."
+      best: true
+    - text: "Whether the page is written in plain language."
+    - text: "Whether 28 days sounds generous."
+    - text: "Nothing; a government website is an official source."
+  research_shows: >
+    An official page is official for its own country. The CRAAP test's relevance questions ask,
+    "Does the information relate to your topic or answer your question?" and "Who is the
+    intended audience?" A national rule written for workers in one country answers a different
+    question from the one your new hire asked. Open the page, see whose government it is, and
+    find the rule that applies where your staff work.
+  invented: [rights.gov.example]
+  sources: [craap-test, caulfield-sift]
+  moral: Check who a source was written for.
+  review: draft
+
+- id: so-039
+  type: source
+  style: spot-the-flaw
+  prompt: >
+    An AI cited a news article for your proposal to buy new office chairs. You found it on a
+    news site: at the top, in small gray type, it says "Sponsored content from Corvale Seating,"
+    and the article recommends Corvale's chairs.
+  exchange:
+    context: presentation
+    task: "Find an independent article on which office chairs reduce back pain."
+    answer: "An article on a national news site recommends Corvale Seating's chairs as the best for back pain."
+  choices:
+    - text: "It's an ad written to look like an article, labeled as paid for by the company it recommends; it isn't independent."
+      best: true
+    - text: "News sites never review chairs."
+    - text: "The article is fine as long as it has photos of the chairs."
+    - text: "Nothing; it appeared on a news site."
+  research_shows: >
+    Where an article appears doesn't make it the site's own reporting. The FTC's guide to
+    native advertising starts from "a basic truth-in-advertising principle": "it's deceptive to
+    mislead consumers about the commercial nature of content." Paid content made to look like
+    news is common, and the small label is the clue. A chair company praising its own chairs is
+    an ad, whatever site it runs on.
+  invented: [Corvale Seating]
+  sources: [ftc-native-ads, caulfield-sift]
+  moral: Check whether an article is an ad.
+  review: draft
+
+- id: so-040
+  type: source
+  style: check-first
+  prompt: >
+    You're preparing a slide on a proposed change to the town's recycling pickup, and an AI gave
+    you a poll result.
+  exchange:
+    context: presentation
+    task: "Give me a figure, with a source, on what residents think of switching to every-other-week recycling pickup."
+    answer: "A poll on the Brindlecombe Gazette's website found that 74% of residents oppose the switch."
+  choices:
+    - text: "How the people in the poll were chosen: a website poll counts whoever clicked, not a random sample of residents."
+      best: true
+    - text: "Whether the newspaper has a print edition."
+    - text: "Whether 74% is more than half."
+    - text: "Nothing; a newspaper ran the poll."
+  research_shows: >
+    "Residents" is a claim about who answered. Pew Research Center explains that in opt-in
+    polls, "people are not selected randomly but are instead recruited from a variety of online
+    sources like banner ads or social media," while its own panel uses random sampling so that
+    "nearly all U.S. adults have a chance of selection," and it warns that opt-in polls "can
+    produce misleading results." A poll anyone can click on is even looser. Find out how people
+    got into the poll before you put "residents" on the slide.
+  invented: [Brindlecombe Gazette]
+  sources: [pew-opt-in-polls, caulfield-sift]
+  moral: Ask how the people in a poll were chosen.
+  review: draft
