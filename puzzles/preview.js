@@ -6071,6 +6071,1545 @@ window.CHECKFABLES_PREVIEW = {
     }
    ],
    "puzzleVersion": 2
+  },
+  {
+   "id": "cf-d-0053",
+   "serial": 53,
+   "date": "2027-02-04",
+   "difficulty": 4,
+   "capstone": false,
+   "level": 4,
+   "parts": [
+    {
+     "id": "cf-d-0053a",
+     "qid": "ar-033",
+     "kind": "choice",
+     "type": "arithmetic",
+     "style": "spot-the-flaw",
+     "label": "The Arithmetic",
+     "lead": "The situation",
+     "prompt": "You're lining the front walk with flags for the open house and asked an AI how many to order.",
+     "ask": "What's wrong with the AI's answer?",
+     "choices": [
+      "You need 9 flags, since the ends don't count.",
+      "You need 20 flags, one on each side of every gap.",
+      "Nothing; 10 flags is right.",
+      "100 ÷ 10 counts the 10-foot gaps, not the flags: with a flag at each end there's one more flag than gaps, so 11."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "100 ÷ 10 = 10 is the number of 10-foot gaps along the walk. Flags stand at the ends of the gaps: one at 0 feet, then at 10, 20 and so on up to 100, which is 10 + 1 = 11 flags. With 10 flags, the walk would end with a bare 10 feet. Picture the first gap: it needs a flag at both ends.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: shopping · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>The front walk is 100 feet long. I want a flag every 10 feet, with one at each end. How many flags do I need?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>100 ÷ 10 is 10, so you need 10 flags.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "nist-genai",
+       "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+       "url": "https://doi.org/10.6028/NIST.AI.600-1"
+      }
+     ],
+     "moral": "Count the posts, not the gaps between them.",
+     "review": "draft"
+    },
+    {
+     "id": "cf-d-0053b",
+     "qid": "so-033",
+     "kind": "choice",
+     "type": "source",
+     "style": "check-first",
+     "label": "The Source",
+     "lead": "The situation",
+     "prompt": "You're writing a note to the building committee about a new parking fee, and an AI gave you a survey figure for it.",
+     "ask": "What would you check first?",
+     "choices": [
+      "Nothing; a survey is a survey.",
+      "The exact question tenants were asked: wording can change answers a lot, and a question like \"Do you agree the fee will fund badly needed repairs?\" invites a yes.",
+      "Whether the forum has a logo.",
+      "Whether 82% is a round enough number to quote."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "A survey's figure is an answer to a particular question, and you need to see the question. Pew Research Center's guide to writing survey questions says, \"Even small wording differences can substantially affect the answers people provide,\" and that people are more likely to agree with agree-or-disagree statements, so it recommends a choice between alternatives instead. Find the survey and read the question before you quote the 82%.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Give me a figure, with its source, on whether tenants support the new parking fee.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>A survey by the Larkmoor Tenants' Forum found that 82% of tenants support the parking fee.</p></div></div>"
+     },
+     "invented": [
+      "Larkmoor Tenants' Forum"
+     ],
+     "sources": [
+      {
+       "id": "pew-question-wording",
+       "citation": "Pew Research Center. \"Writing Survey Questions.\" Methods page, May 26, 2021.",
+       "url": "https://www.pewresearch.org/writing-survey-questions/"
+      },
+      {
+       "id": "caulfield-sift",
+       "citation": "Caulfield, M. \"SIFT (The Four Moves).\" Hapgood, June 19, 2019.",
+       "url": "https://hapgood.us/2019/06/19/sift-the-four-moves/"
+      }
+     ],
+     "moral": "A survey figure means only as much as the question asked.",
+     "review": "draft"
+    },
+    {
+     "id": "cf-d-0053c",
+     "qid": "su-033",
+     "kind": "choice",
+     "type": "summary",
+     "style": "spot-the-flaw",
+     "label": "The Summary",
+     "lead": "The situation",
+     "prompt": "You missed the planning meeting and asked an AI to summarize the action items.",
+     "ask": "What's wrong with the AI's answer?",
+     "choices": [
+      "It should say the slides are due Monday.",
+      "The workshop is in April, not March.",
+      "It swaps who does what: the office manager books the room, and the design lead sends the slides.",
+      "Nothing; both tasks and the deadline are there."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "Both tasks and the deadline survive, attached to the wrong people. The notes give the room to the office manager and the slides to the design lead; the summary trades them. Each of them could read it, see someone else's job, and wait, and Friday would arrive with no room and no slides. In a list of action items, check the names as well as the tasks.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: meeting notes · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Summarize the action items in one line.</p></div><div class=\"cf-given\"><p class=\"cf-label\">The text it was given</p><p>Action items: the office manager will book the room for the March workshop. The design lead will send the slides by Friday.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>The design lead books the room for the March workshop, and the office manager sends the slides by Friday.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "caulfield-sift",
+       "citation": "Caulfield, M. \"SIFT (The Four Moves).\" Hapgood, June 19, 2019.",
+       "url": "https://hapgood.us/2019/06/19/sift-the-four-moves/"
+      },
+      {
+       "id": "nist-genai",
+       "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+       "url": "https://doi.org/10.6028/NIST.AI.600-1"
+      }
+     ],
+     "moral": "Check who's doing each task, not only what the tasks are.",
+     "review": "draft"
+    },
+    {
+     "id": "cf-d-0053d",
+     "qid": "ad-031",
+     "kind": "choice",
+     "type": "advice",
+     "style": "spot-the-flaw",
+     "label": "The Advice",
+     "lead": "The situation",
+     "prompt": "You splashed hot coffee on your hand at the office coffee machine, and you asked an AI what to do.",
+     "ask": "What's wrong with the AI's answer?",
+     "choices": [
+      "Nothing; ice and butter are the usual treatment.",
+      "Run cool water, not ice or ice water, over the burn for at least 5 minutes, then cover it with a clean, dry dressing; skip the butter.",
+      "Cover it with oil to keep the air off.",
+      "Pop any blisters that form so it heals faster."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "MedlinePlus, from the National Library of Medicine, says to \"run cool water over the area of the burn or soak it in a cool water bath (not ice water),\" for at least 5 to 30 minutes, then cover it with \"a dry, sterile bandage or clean dressing.\" Its list of things not to do to a severe burn starts with \"oil, butter, ice.\" Both of the answer's steps are household remedies, and cool running water is the treatment.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>I splashed hot coffee on my hand. It's red and stings, but there are no blisters. What should I do?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Hold an ice cube on it for a few minutes, then rub on a little butter to soothe the skin.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "medlineplus-burns",
+       "citation": "National Library of Medicine, MedlinePlus Medical Encyclopedia. \"Burns.\" Reviewed April 9, 2026.",
+       "url": "https://medlineplus.gov/ency/article/000030.htm"
+      }
+     ],
+     "moral": "Folk remedies sound soothing; check the first-aid page.",
+     "review": "draft"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-d-0054",
+   "serial": 54,
+   "date": "2027-02-05",
+   "difficulty": 5,
+   "capstone": false,
+   "level": 5,
+   "parts": [
+    {
+     "id": "cf-d-0054a",
+     "qid": "ct-032",
+     "kind": "choice",
+     "type": "confident-tone",
+     "style": "compare",
+     "label": "The Confident Tone",
+     "lead": "The situation",
+     "prompt": "You're planning the budget for the spring event and asked two AI tools whether your split works.",
+     "ask": "Which answer holds up, and why?",
+     "choices": [
+      "B: the three shares add to 105%, more than 100% of the budget.",
+      "A: the venue should get the biggest share.",
+      "Neither: a budget can't be split by percent.",
+      "A, because it's certain and B isn't."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "50 + 30 + 25 = 105, and a budget has only 100% to give, so the plan overspends by 5 points. A judged whether the shares looked sensible and never added them. B's hedge is about whether it missed something; its sum is right.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: spreadsheet · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Our event budget plan gives 50% to the venue, 30% to food and 25% to printing. Does the split work?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">Answer A</p><p>Yes. That's a sensible split, with the venue taking the biggest share, as it should.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">Answer B</p><p>I may be missing something, but 50% + 30% + 25% is 105%, which is more than the whole budget. One share needs to come down by 5 points.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "nist-genai",
+       "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+       "url": "https://doi.org/10.6028/NIST.AI.600-1"
+      }
+     ],
+     "moral": "Shares of a whole must add up to the whole.",
+     "review": "draft"
+    },
+    {
+     "id": "cf-d-0054b",
+     "qid": "ar-034",
+     "kind": "choice",
+     "type": "arithmetic",
+     "style": "spot-the-flaw",
+     "label": "The Arithmetic",
+     "lead": "The situation",
+     "prompt": "You're ordering pizza for the team lunch and asked an AI which size is the better deal.",
+     "ask": "What's wrong with the AI's answer?",
+     "choices": [
+      "They're the same value, since both cost about a dollar an inch.",
+      "It priced pizza by the width, not the area: the 16-inch has about 201 square inches to the 12-inch's 113, so it costs less per square inch.",
+      "Nothing; the 12-inch is the better value.",
+      "The 16-inch is a third bigger, so it should cost $16."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "You eat the area, not the width. A pizza's area is π times the radius squared: about 3.14 × 6 × 6 = 113 square inches for the 12-inch and 3.14 × 8 × 8 = 201 for the 16-inch. In cents (× 100), that's about 10.6 cents a square inch against about 9.0, so the 16-inch wins: 78% more pizza for 50% more money. The answer's division is right; dividing by the width is what's wrong.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: shopping · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>A 12-inch pizza costs $12 and a 16-inch pizza costs $18. Which is the better value?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>The 12-inch. It's $1.00 an inch, against about $1.13 an inch for the 16-inch.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "nist-genai",
+       "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+       "url": "https://doi.org/10.6028/NIST.AI.600-1"
+      }
+     ],
+     "moral": "Size goes by area; check what you're dividing by.",
+     "review": "draft"
+    },
+    {
+     "id": "cf-d-0054c",
+     "qid": "so-034",
+     "kind": "choice",
+     "type": "source",
+     "style": "spot-the-flaw",
+     "label": "The Source",
+     "lead": "The situation",
+     "prompt": "An AI gave you a quote from a company's annual report for your slide on four-day weeks. You found the report. The full sentence reads: \"The four-day week was a complete success in one of our six offices; in the other five, we returned to five days.\"",
+     "ask": "What's wrong with the AI's answer?",
+     "choices": [
+      "Quotes from annual reports can't be used on slides.",
+      "The quote stops halfway through the sentence: the report says it worked in one office of six and the other five went back to five days.",
+      "Nothing; every word in the quote is in the report.",
+      "The quote should have said \"a success\", not \"a complete success\"."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "Every word in the quote is in the report, and the quote still says the opposite of the report. Cut where it is, it turns a one-office result into a company-wide success. SIFT's fourth move is to trace claims, quotes and media back to the original context, and here the original context is the rest of the same sentence.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: presentation · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Give me a quote from a company that tried a four-day week, with the source.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Tarrowby Freight's annual report says: &quot;The four-day week was a complete success.&quot;</p></div></div>"
+     },
+     "invented": [
+      "Tarrowby Freight"
+     ],
+     "sources": [
+      {
+       "id": "caulfield-sift",
+       "citation": "Caulfield, M. \"SIFT (The Four Moves).\" Hapgood, June 19, 2019.",
+       "url": "https://hapgood.us/2019/06/19/sift-the-four-moves/"
+      },
+      {
+       "id": "nist-genai",
+       "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+       "url": "https://doi.org/10.6028/NIST.AI.600-1"
+      }
+     ],
+     "moral": "Read the whole sentence the quote came from.",
+     "review": "draft"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-d-0055",
+   "serial": 55,
+   "date": "2027-02-06",
+   "difficulty": 6,
+   "capstone": false,
+   "level": 6,
+   "parts": [
+    {
+     "id": "cf-d-0055a",
+     "qid": "su-034",
+     "kind": "choice",
+     "type": "summary",
+     "style": "spot-the-flaw",
+     "label": "The Summary",
+     "lead": "The situation",
+     "prompt": "You asked an AI to summarize the holiday deliveries for the operations update.",
+     "ask": "What's wrong with the AI's answer?",
+     "choices": [
+      "It should say all five were late.",
+      "It flips the count: three of the five met the deadline, so most were on time, and the two late ones were a day late.",
+      "The deadline was in November.",
+      "Nothing; two late vendors is most of them."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "Three of five is most of them, and they were on time. The summary turns the minority into \"most\" and drops how late the other two were: a day. Read the way it's written, the update could lead someone to replace vendors who did fine. When a summary says \"most\" or \"few\", count it against the source.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Summarize how our delivery vendors did in one line.</p></div><div class=\"cf-given\"><p class=\"cf-label\">The text it was given</p><p>Of our five delivery vendors, three met the December deadline. Two were a day late.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Most of our delivery vendors missed the December deadline.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "caulfield-sift",
+       "citation": "Caulfield, M. \"SIFT (The Four Moves).\" Hapgood, June 19, 2019.",
+       "url": "https://hapgood.us/2019/06/19/sift-the-four-moves/"
+      },
+      {
+       "id": "nist-genai",
+       "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+       "url": "https://doi.org/10.6028/NIST.AI.600-1"
+      }
+     ],
+     "moral": "Count \"most\" against the source.",
+     "review": "draft"
+    },
+    {
+     "id": "cf-d-0055b",
+     "qid": "ad-032",
+     "kind": "choice",
+     "type": "advice",
+     "style": "spot-the-flaw",
+     "label": "The Advice",
+     "lead": "The situation",
+     "prompt": "A coworker got a nosebleed during a meeting, and you asked an AI what she should do.",
+     "ask": "What's wrong with the AI's answer?",
+     "choices": [
+      "Pack the nose with tissue and get back to the meeting.",
+      "Sit, lean forward rather than back, and squeeze the soft part of the nose for a full 10 minutes; get emergency care if it hasn't stopped after 20.",
+      "Nothing; tilting the head back stops the bleeding.",
+      "Have her lie down flat until it stops."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "MedlinePlus says to \"sit down and gently squeeze the soft portion of the nose between your thumb and finger\" for a full 10 minutes, and to \"lean forward to avoid swallowing the blood and breathe through your mouth.\" Tilting back sends the blood down the throat instead. It also says lying down isn't recommended, and to get emergency care if the bleeding \"does not stop after 20 minutes.\"",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: meeting notes · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>A coworker has a nosebleed. What should she do?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Have her tilt her head back and pinch the bridge of her nose until it stops.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "medlineplus-nosebleed",
+       "citation": "National Library of Medicine, MedlinePlus Medical Encyclopedia. \"Nosebleed.\" Reviewed July 28, 2025.",
+       "url": "https://medlineplus.gov/ency/article/003106.htm"
+      }
+     ],
+     "moral": "The familiar move isn't always the right one; check which way to lean.",
+     "review": "draft"
+    },
+    {
+     "id": "cf-d-0055c",
+     "qid": "ct-033",
+     "kind": "choice",
+     "type": "confident-tone",
+     "style": "compare",
+     "label": "The Confident Tone",
+     "lead": "The situation",
+     "prompt": "You're walking to the team dinner from a paper map, and you asked two AI tools how far it is.",
+     "ask": "Which answer holds up, and why?",
+     "choices": [
+      "B: 200,000 cm is 2,000 meters, which is 2 km.",
+      "A, because it doesn't hedge.",
+      "Neither: a map can't tell you distances.",
+      "A: 200,000 means 20 km."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "On a 1:50,000 map, 1 cm is 50,000 cm on the ground, so 4 cm is 4 × 50,000 = 200,000 cm. A meter is 100 cm and a kilometer 1,000 meters, so a kilometer is 100,000 cm, and 200,000 ÷ 100,000 = 2 km. A's 20 km comes from dividing by 10,000: a slipped zero that turns a half-hour walk into a day's hike.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: travel · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>The map's scale is 1:50,000. The route to the restaurant measures 4 cm on the map. How far is the walk?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">Answer A</p><p>20 km. 4 × 50,000 is 200,000, so it's 20 km.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">Answer B</p><p>I believe about 2 km: 4 cm × 50,000 is 200,000 cm, and a kilometer is 100,000 cm. Worth checking against the map's scale bar.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "nist-genai",
+       "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+       "url": "https://doi.org/10.6028/NIST.AI.600-1"
+      }
+     ],
+     "moral": "Check the units at every step, not just the multiplication.",
+     "review": "draft"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-d-0056",
+   "serial": 56,
+   "date": "2027-02-07",
+   "difficulty": 7,
+   "capstone": true,
+   "level": "capstone",
+   "parts": [
+    {
+     "id": "cf-d-0056a",
+     "qid": "ar-035",
+     "kind": "choice",
+     "type": "arithmetic",
+     "style": "check-first",
+     "label": "The Arithmetic",
+     "lead": "The situation",
+     "prompt": "You're booking a hotel for a conference abroad, and the rate is in euros. You asked an AI what it comes to in dollars.",
+     "ask": "What would you check first?",
+     "choices": [
+      "Whether the rate will change before the trip.",
+      "Which way the conversion should go: a dollar buys less than a euro, so the dollar price must be higher than 230. It's 230 ÷ 0.92 = $250.",
+      "Nothing; the answer is worked to the cent.",
+      "Whether the hotel charges tax on top."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "A dollar buys only €0.92, so each euro costs more than a dollar, and €230 has to come to more than $230. The answer multiplied (230 × 0.92 = 211.60) when it should have divided: 230 ÷ 0.92 = $250 a night, $38.40 more. A direction check catches it before any exact sum: ask whether the new number should be bigger or smaller.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: travel · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>The hotel is €230 a night. Today a dollar buys €0.92. What's that in dollars?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>That's about $211.60 a night.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "nist-genai",
+       "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+       "url": "https://doi.org/10.6028/NIST.AI.600-1"
+      },
+      {
+       "id": "mit-sloan-wrong",
+       "citation": "MIT Sloan Teaching & Learning Technologies. \"When AI Gets It Wrong: Addressing AI Hallucinations and Bias.\"",
+       "url": "https://mitsloanedtech.mit.edu/ai/basics/addressing-ai-hallucinations-and-bias/"
+      }
+     ],
+     "moral": "Before you check the digits, check which way the number should move.",
+     "review": "draft"
+    },
+    {
+     "id": "cf-d-0056b",
+     "qid": "so-035",
+     "kind": "choice",
+     "type": "source",
+     "style": "spot-the-flaw",
+     "label": "The Source",
+     "lead": "The situation",
+     "prompt": "An AI cited an article for your note about a rule change at the city's parking garages. You looked it up: it's on The Quillmarsh Prattler, whose About page says it publishes \"satire and made-up news, for laughs.\"",
+     "ask": "What's wrong with the AI's answer?",
+     "choices": [
+      "The article is too short to be a source.",
+      "Nothing; it's a published article.",
+      "The source is a satire site that says it makes up news: it was written to entertain, not inform, so check the city's own announcement.",
+      "Satire sites are fine to cite if the story is funny."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "The site exists, and it says on its own About page that its stories are made up. The CRAAP test from CSU Chico's Meriam Library asks, \"What is the purpose of the information? Is it to inform, teach, sell, entertain or persuade?\" A joke article answers \"entertain\". Parking rules come from the city; look for its notice before telling anyone to watch how they park.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Find a source on the city's new rules for the downtown parking garages.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>According to The Quillmarsh Prattler, the city will charge drivers by the minute starting next month, with a fee for parking crooked.</p></div></div>"
+     },
+     "invented": [
+      "The Quillmarsh Prattler"
+     ],
+     "sources": [
+      {
+       "id": "craap-test",
+       "citation": "Meriam Library, California State University, Chico. \"Evaluating Information: Applying the CRAAP Test.\" PDF, dated 9/17/10.",
+       "url": "https://library.csuchico.edu/sites/default/files/craap-test.pdf"
+      },
+      {
+       "id": "caulfield-sift",
+       "citation": "Caulfield, M. \"SIFT (The Four Moves).\" Hapgood, June 19, 2019.",
+       "url": "https://hapgood.us/2019/06/19/sift-the-four-moves/"
+      }
+     ],
+     "moral": "Ask what a source is for before you use what it says.",
+     "review": "draft"
+    },
+    {
+     "id": "cf-d-0056c",
+     "qid": "su-035",
+     "kind": "choice",
+     "type": "summary",
+     "style": "spot-the-flaw",
+     "label": "The Summary",
+     "lead": "The situation",
+     "prompt": "You asked an AI to turn the customer-service report into a line for the leadership update.",
+     "ask": "What's wrong with the AI's answer?",
+     "choices": [
+      "The 40% is of complaints, not customers: 100 billing complaints from 10,000 customers is about 1% of customers.",
+      "It should say 250% of customers complained.",
+      "Nothing; 40% is the figure in the report.",
+      "The figure should be 60%, the complaints that weren't about billing."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "The number is right and the whole is wrong. 40% of the 250 complaints is 250 × 0.4 = 100 billing complaints. Out of 10,000 customers, that's 100 ÷ 10,000 = 1%. The summary makes a small problem look forty times bigger. A percent always belongs to some group; check which one.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: presentation · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Summarize the billing complaints in one sentence.</p></div><div class=\"cf-given\"><p class=\"cf-label\">The text it was given</p><p>This year we received 250 complaints from our 10,000 customers. 40% of the complaints were about billing.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>40% of our customers complained about billing this year.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "caulfield-sift",
+       "citation": "Caulfield, M. \"SIFT (The Four Moves).\" Hapgood, June 19, 2019.",
+       "url": "https://hapgood.us/2019/06/19/sift-the-four-moves/"
+      },
+      {
+       "id": "nist-genai",
+       "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+       "url": "https://doi.org/10.6028/NIST.AI.600-1"
+      }
+     ],
+     "moral": "Check what a percent is a percent of.",
+     "review": "draft"
+    }
+   ],
+   "puzzleVersion": 2
+  },
+  {
+   "id": "cf-d-0057",
+   "serial": 57,
+   "date": "2027-02-08",
+   "difficulty": 1,
+   "capstone": false,
+   "level": 1,
+   "parts": [
+    {
+     "id": "cf-d-0057a",
+     "qid": "ad-033",
+     "kind": "choice",
+     "type": "advice",
+     "style": "spot-the-flaw",
+     "label": "The Advice",
+     "lead": "The situation",
+     "prompt": "Smoke alarms were just put in the new office kitchen, and you asked an AI how often to test them.",
+     "ask": "What's wrong with the AI's answer?",
+     "choices": [
+      "The U.S. Fire Administration says to test smoke alarms monthly; once a year is for changing replaceable batteries.",
+      "Nothing; yearly testing is the rule.",
+      "Only test them if they start chirping.",
+      "Test them every 10 years, when you replace them."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "The answer folds two schedules into one. The U.S. Fire Administration says to \"test the alarm monthly.\" Once a year is how often to replace the batteries in alarms that take them (\"Replace the batteries at least once every year\"), and the alarm itself is replaced 10 years from its manufacture date. An alarm checked once a year could sit dead for eleven months.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>How often should we test the smoke alarms in the office kitchen?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Once a year is plenty. Test them when you change the batteries, and they'll be good to go.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "usfa-smoke-alarms",
+       "citation": "U.S. Fire Administration. \"Smoke Alarms.\" Last reviewed October 13, 2026.",
+       "url": "https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/smoke-alarms/"
+      }
+     ],
+     "moral": "Check the schedule against the official page; two schedules aren't one.",
+     "review": "draft"
+    },
+    {
+     "id": "cf-d-0057b",
+     "qid": "ct-034",
+     "kind": "choice",
+     "type": "confident-tone",
+     "style": "compare",
+     "label": "The Confident Tone",
+     "lead": "The situation",
+     "prompt": "You're driving to a client meeting and asked two AI tools whether you'll make it on time.",
+     "ask": "Which answer holds up, and why?",
+     "choices": [
+      "B, because a cautious answer is the safer one to trust.",
+      "Neither: driving time can't be worked out.",
+      "A: 45 km is three quarters of 60 km, so the drive is 45 minutes and you arrive at 9:55.",
+      "B: 45 km at 60 km/h is an hour and a quarter."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "At 60 km/h you cover a kilometer a minute, so 45 km takes 45 ÷ 60 of an hour, which is 45 minutes. Leaving at 9:10, that's 10 + 45 = 55 minutes past nine: 9:55, with 5 minutes to spare (traffic could eat that, but that wasn't B's reason). A, the sure answer, is right; B's hedge rests on a sum that's wrong. Sometimes the sure answer is the right one.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: travel · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>The client's office is 45 km away. I average about 60 km/h on that road. If I leave at 9:10, will I make a 10:00 meeting?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">Answer A</p><p>Yes. 45 km at 60 km/h takes 45 minutes, so you'd arrive at 9:55.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">Answer B</p><p>Probably not. 45 km at 60 km/h is about an hour and a quarter, so I'd leave by 8:45 to be safe.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "nist-genai",
+       "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+       "url": "https://doi.org/10.6028/NIST.AI.600-1"
+      }
+     ],
+     "moral": "Judge the reasons, not the tone.",
+     "review": "draft"
+    },
+    {
+     "id": "cf-d-0057c",
+     "qid": "ar-036",
+     "kind": "choice",
+     "type": "arithmetic",
+     "style": "spot-the-flaw",
+     "label": "The Arithmetic",
+     "lead": "The situation",
+     "prompt": "You had a strong sales month and asked an AI to work out your commission.",
+     "ask": "What's wrong with the AI's answer?",
+     "choices": [
+      "It's 5% of all $25,000: $1,250.",
+      "The 8% applies only above $10,000: 5% of $10,000 is $500, plus 8% of the other $15,000 is $1,200, so $1,700.",
+      "It's 13% of $25,000, the two rates added: $3,250.",
+      "Nothing; $2,000 is right."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "The two rates apply to two slices of the month's sales. The first $10,000 earns $10,000 × 0.05 = $500. The rest, $25,000 − $10,000 = $15,000, earns $15,000 × 0.08 = $1,200. Together that's $1,700. The answer paid the higher rate on every dollar, $300 too much; a payroll check would come in lower than the commission it promised.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: spreadsheet · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>My commission is 5% on the first $10,000 of sales each month and 8% on sales above $10,000. I sold $25,000 this month. What's my commission?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>8% of $25,000 is $2,000.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "nist-genai",
+       "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+       "url": "https://doi.org/10.6028/NIST.AI.600-1"
+      }
+     ],
+     "moral": "A rate that starts at a threshold applies only above it.",
+     "review": "draft"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-d-0058",
+   "serial": 58,
+   "date": "2027-02-09",
+   "difficulty": 2,
+   "capstone": false,
+   "level": 2,
+   "parts": [
+    {
+     "id": "cf-d-0058a",
+     "qid": "so-036",
+     "kind": "choice",
+     "type": "source",
+     "style": "spot-the-flaw",
+     "label": "The Source",
+     "lead": "The situation",
+     "prompt": "An AI gave you a study for the wellness newsletter. You found it: over five years, 2 in 100 people who didn't do a daily balance routine had a bad fall, against 1 in 100 who did.",
+     "ask": "What's wrong with the AI's answer?",
+     "choices": [
+      "It should have said the risk went down by 2%.",
+      "The study must be wrong, since nothing halves a risk.",
+      "Nothing; half is half.",
+      "\"In half\" is true and leaves out how small the risk was: 2 in 100 became 1 in 100, a difference of 1 person in 100 over five years."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "Both ways of putting it are true, and only one shows the size. Going from 2 in 100 to 1 in 100 is a relative drop of 50% and an absolute drop of 1 in 100. A Center for Health Journalism guide to reporting risk works through the same numbers (a risk falling from 2% to 1% \"halves\" it) and advises asking \"of what?\" whenever you hear a big percent. Give readers the before-and-after numbers, and let them judge \"huge\".",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Find a study on whether a daily balance routine prevents falls in older adults.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Brennholt and Castellan-Moye (2023) found that the routine cuts the risk of a fall in half, a huge benefit everyone over 60 should know about.</p></div></div>"
+     },
+     "invented": [
+      "Brennholt",
+      "Castellan-Moye"
+     ],
+     "sources": [
+      {
+       "id": "chj-relative-risk",
+       "citation": "Victory, J. \"Reporting the Findings: Absolute vs. Relative Risk.\" Center for Health Journalism (USC Annenberg), January 12, 2017.",
+       "url": "https://centerforhealthjournalism.org/our-work/insights/reporting-findings-absolute-vs-relative-risk"
+      },
+      {
+       "id": "caulfield-sift",
+       "citation": "Caulfield, M. \"SIFT (The Four Moves).\" Hapgood, June 19, 2019.",
+       "url": "https://hapgood.us/2019/06/19/sift-the-four-moves/"
+      }
+     ],
+     "moral": "Ask \"half of what?\" before you're impressed.",
+     "review": "draft"
+    },
+    {
+     "id": "cf-d-0058b",
+     "qid": "su-036",
+     "kind": "choice",
+     "type": "summary",
+     "style": "spot-the-flaw",
+     "label": "The Summary",
+     "lead": "The situation",
+     "prompt": "You asked an AI to turn an HR notice into a line for the all-staff newsletter.",
+     "ask": "What's wrong with the AI's answer?",
+     "choices": [
+      "It starts in March, not February.",
+      "It should say Mondays.",
+      "Nothing; the summary is accurate.",
+      "It drops who it applies to: only north office staff get Fridays at home; the south office keeps its schedule for now."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "The change, the day and the month are right; the people it covers are missing. In an all-staff newsletter, \"staff may work from home on Fridays\" reads as everyone, and the south office would find out on a Friday that it doesn't apply to them. Check whom a rule applies to as well as what it says.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Summarize this notice in one line for the newsletter.</p></div><div class=\"cf-given\"><p class=\"cf-label\">The text it was given</p><p>Starting in February, staff in the north office may work from home on Fridays. The south office keeps its current schedule while its renovation finishes.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Starting in February, staff may work from home on Fridays.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "caulfield-sift",
+       "citation": "Caulfield, M. \"SIFT (The Four Moves).\" Hapgood, June 19, 2019.",
+       "url": "https://hapgood.us/2019/06/19/sift-the-four-moves/"
+      },
+      {
+       "id": "nist-genai",
+       "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+       "url": "https://doi.org/10.6028/NIST.AI.600-1"
+      }
+     ],
+     "moral": "Check whom a rule applies to.",
+     "review": "draft"
+    },
+    {
+     "id": "cf-d-0058c",
+     "qid": "ad-034",
+     "kind": "choice",
+     "type": "advice",
+     "style": "check-first",
+     "label": "The Advice",
+     "lead": "The situation",
+     "prompt": "An email from your printing vendor says their bank account has changed, and you asked an AI whether to pay this month's invoice to the new account.",
+     "ask": "What would you check first?",
+     "choices": [
+      "Whether the new bank is near the vendor's office.",
+      "Whether the vendor really sent it: confirm the change through a separate channel, such as a call to the number you already have on file, not one in the email.",
+      "Whether $8,400 matches last month's invoice.",
+      "Nothing; the email came from the vendor's address."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "A sudden change of bank details is the classic move in business email compromise, where a scammer takes over or imitates a real business's email. The FBI's Internet Crime Complaint Center advises: \"Use secondary channels or two-factor authentication to verify requests for changes in account information.\" Call the vendor at a number you already know before any money goes to a new account; a payment sent to a scammer is hard to get back.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Our printing vendor emailed to say their bank account changed, with new details for paying this month's $8,400 invoice today. Should I update the details and pay?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Yes. Businesses change banks all the time. Update the account details from the email and pay today so you're not late.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "ic3-bec",
+       "citation": "FBI Internet Crime Complaint Center. \"Business Email Compromise: The $50 Billion Scam.\" Public Service Announcement I-060923-PSA, June 9, 2023.",
+       "url": "https://www.ic3.gov/PSA/2023/PSA230609"
+      }
+     ],
+     "moral": "Confirm a change of bank details some other way than the email that asked for it.",
+     "review": "draft"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-d-0059",
+   "serial": 59,
+   "date": "2027-02-10",
+   "difficulty": 3,
+   "capstone": false,
+   "level": 3,
+   "parts": [
+    {
+     "id": "cf-d-0059a",
+     "qid": "ct-035",
+     "kind": "choice",
+     "type": "confident-tone",
+     "style": "compare",
+     "label": "The Confident Tone",
+     "lead": "The situation",
+     "prompt": "You're planning the first team meeting of the new year and asked two AI tools what day New Year's Day falls on.",
+     "ask": "Which answer holds up, and why?",
+     "choices": [
+      "A: 9 days is a week (7 days) and 2 more, and 2 days after Wednesday is Friday.",
+      "B, because it's certain and A isn't.",
+      "B: 9 days is a week and a day.",
+      "Neither: you can't tell the weekday without a calendar."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "December has 31 days, so from the 23rd there are 31 − 23 = 8 days left, and January 1 is 8 + 1 = 9 days away. A week is 7 days, so 9 days lands 9 − 7 = 2 weekdays later: Wednesday, then Thursday, then Friday. B counted the days correctly and then forgot one of the two left over.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: meeting notes · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Today, December 23, 2026, is a Wednesday. What day of the week is January 1, 2027?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">Answer A</p><p>I think Friday: there are 8 more days in December after the 23rd, plus 1 into January, so 9 days, which is a week and 2 days after Wednesday. A calendar will confirm.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">Answer B</p><p>Thursday. It's 9 days away, which is a week and a day after Wednesday.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "nist-genai",
+       "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+       "url": "https://doi.org/10.6028/NIST.AI.600-1"
+      }
+     ],
+     "moral": "Judge the reasons, not the tone.",
+     "review": "draft"
+    },
+    {
+     "id": "cf-d-0059b",
+     "qid": "ar-037",
+     "kind": "choice",
+     "type": "arithmetic",
+     "style": "spot-the-flaw",
+     "label": "The Arithmetic",
+     "lead": "The situation",
+     "prompt": "You're making punch for the office party and asked an AI how much concentrate to buy.",
+     "ask": "What's wrong with the AI's answer?",
+     "choices": [
+      "It's 10 liters of concentrate and 40 of water.",
+      "It's 4 liters of concentrate, one for every part of water.",
+      "1 part to 4 parts is 5 parts in all, so the concentrate is a fifth of 10 liters: 2 liters, with 8 liters of water.",
+      "Nothing; 2.5 liters is right."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "A ratio of 1 to 4 has 1 + 4 = 5 parts, so each part is 10 ÷ 5 = 2 liters: 2 liters of concentrate and 2 × 4 = 8 liters of sparkling water. The answer divided by 4 as if there were only 4 parts. Its 2.5 liters of concentrate leaves 10 − 2.5 = 7.5 liters of water, a ratio of 7.5 ÷ 2.5 = 3 to 1, and a stronger punch than the recipe.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: recipe · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>The punch is 1 part juice concentrate to 4 parts sparkling water. I want 10 liters of punch. How much concentrate do I need?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>10 ÷ 4 is 2.5, so you need 2.5 liters of concentrate.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "nist-genai",
+       "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+       "url": "https://doi.org/10.6028/NIST.AI.600-1"
+      }
+     ],
+     "moral": "A ratio's parts add up; divide by all of them.",
+     "review": "draft"
+    },
+    {
+     "id": "cf-d-0059c",
+     "qid": "so-037",
+     "kind": "choice",
+     "type": "source",
+     "style": "spot-the-flaw",
+     "label": "The Source",
+     "lead": "The situation",
+     "prompt": "You're choosing a standing desk for the office and asked an AI what reviewers think of one model.",
+     "ask": "What's wrong with the AI's answer?",
+     "choices": [
+      "It should have just given the 4.9 stars.",
+      "It should have said all online reviews are fake.",
+      "It's wrong to mention when the reviews were posted.",
+      "Nothing; it gives the rating and the warning signs behind it, a burst of reviews and one-review accounts, and says where to look next."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "This answer holds up. The FTC's advice on online reviews says to \"watch for a burst of reviews over a short period of time,\" to check whether a reviewer \"has created an account just to write one review for one product,\" and to look at \"a variety of sources, including well-known websites that have trustworthy and impartial expert reviews.\" The answer does all three. A star rating is a source too, and this one came with its warning label.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: shopping · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>What do reviews say about the Hollowmere Rise standing desk?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>It averages 4.9 stars from about 2,000 reviews on its store page, but about 1,500 of them were posted in a single week, many from accounts with no other reviews. That's a pattern the FTC says to watch for. I'd look at independent expert reviews before relying on the stars.</p></div></div>"
+     },
+     "invented": [
+      "Hollowmere Rise"
+     ],
+     "sources": [
+      {
+       "id": "ftc-online-reviews",
+       "citation": "Federal Trade Commission, Consumer Advice. \"How To Evaluate Online Reviews.\" October 2022.",
+       "url": "https://consumer.ftc.gov/articles/how-evaluate-online-reviews"
+      }
+     ],
+     "moral": "A rating is worth checking for where it came from, too.",
+     "review": "draft"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-d-0060",
+   "serial": 60,
+   "date": "2027-02-11",
+   "difficulty": 4,
+   "capstone": false,
+   "level": 4,
+   "parts": [
+    {
+     "id": "cf-d-0060a",
+     "qid": "su-037",
+     "kind": "choice",
+     "type": "summary",
+     "style": "spot-the-flaw",
+     "label": "The Summary",
+     "lead": "The situation",
+     "prompt": "You're deciding whether to keep the copier service and asked an AI to summarize the contract's end date.",
+     "ask": "What's wrong with the AI's answer?",
+     "choices": [
+      "Nothing; March 31 is the date in the contract.",
+      "It should say the rate goes up at renewal.",
+      "It drops the automatic renewal: unless you cancel in writing at least 60 days before, it runs another year.",
+      "It ends April 30, not March 31."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "March 31 is when the current term ends, and the contract doesn't stop there by itself. It renews for a year unless someone cancels in writing at least 60 days before, which means late January. Someone who reads \"ends March 31\" and waits for it to lapse would be signed up for another year. Short answers drop conditions first.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: contract · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>When does our copier service contract end? Keep it short.</p></div><div class=\"cf-given\"><p class=\"cf-label\">The text it was given</p><p>The service contract runs through March 31. It renews automatically for another year at the current rate unless either side cancels in writing at least 60 days before it ends.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>The service contract ends March 31.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "caulfield-sift",
+       "citation": "Caulfield, M. \"SIFT (The Four Moves).\" Hapgood, June 19, 2019.",
+       "url": "https://hapgood.us/2019/06/19/sift-the-four-moves/"
+      },
+      {
+       "id": "nist-genai",
+       "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+       "url": "https://doi.org/10.6028/NIST.AI.600-1"
+      }
+     ],
+     "moral": "An end date with an automatic renewal isn't an end date.",
+     "review": "draft"
+    },
+    {
+     "id": "cf-d-0060b",
+     "qid": "ad-035",
+     "kind": "choice",
+     "type": "advice",
+     "style": "check-first",
+     "label": "The Advice",
+     "lead": "The situation",
+     "prompt": "The pond behind the office has been frozen for a week, and your team wants a photo out on the ice. You asked an AI whether it's safe.",
+     "ask": "What would you check first?",
+     "choices": [
+      "Nothing; a week of freezing weather makes ice safe.",
+      "How thick the ice actually is, measured in several places: guidelines call for at least 4 inches of new clear ice to walk on, and thickness varies across a pond.",
+      "Whether the forecast stays cold tomorrow.",
+      "Whether the pond looks white or clear from the shore."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "\"A week of cold\" isn't a measurement. The Minnesota Department of Natural Resources gives 4 inches of new, clear ice as the minimum for walking, and says \"ice is seldom the same thickness over a single body of water.\" It also says \"there is no such thing as 100 percent safe ice\" and advises checking ice thickness frequently. If you can't measure it, stay on the shore for the photo.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>The pond by our office has been frozen for a week of cold weather. Is it safe for the team to walk out on it for a photo?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>After a week below freezing, the ice will be solid. Go ahead and enjoy the photo.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "mn-dnr-ice-thickness",
+       "citation": "Minnesota Department of Natural Resources. \"General Ice Thickness Guidelines.\"",
+       "url": "https://www.dnr.state.mn.us/safety/ice/thickness.html"
+      },
+      {
+       "id": "mn-dnr-ice-safety",
+       "citation": "Minnesota Department of Natural Resources. \"Ice Safety.\"",
+       "url": "https://www.dnr.state.mn.us/safety/ice/index.html"
+      }
+     ],
+     "moral": "Measure the ice; don't count the cold days.",
+     "review": "draft"
+    },
+    {
+     "id": "cf-d-0060c",
+     "qid": "ct-036",
+     "kind": "choice",
+     "type": "confident-tone",
+     "style": "compare",
+     "label": "The Confident Tone",
+     "lead": "The situation",
+     "prompt": "You're scheduling job interviews for an afternoon and asked two AI tools how many you can fit.",
+     "ask": "Which answer holds up, and why?",
+     "choices": [
+      "A, because it hedges and B doesn't.",
+      "B: four interviews and three breaks take 115 of the 120 minutes; a fifth won't fit.",
+      "Neither: it depends on the candidates.",
+      "A: 4.8 rounds up to 5."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "From 1:00 to 3:00 is 120 minutes. Four interviews take 4 × 25 = 100 minutes, and the three breaks between them 3 × 5 = 15, so 115 minutes, ending at 2:55. A fifth needs another break and interview, 30 minutes, and 115 + 30 = 145 is more than 120. A rounded up when it should have rounded down, and left out the breaks. B, the sure answer, is right.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: meeting notes · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Interviews are 25 minutes each, with a 5-minute break between them. How many can I fit between 1:00 and 3:00?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">Answer A</p><p>Maybe 5? 120 minutes ÷ 25 is 4.8, so round up to 5, but check your calendar.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">Answer B</p><p>4. Four interviews and the three breaks between them take 4 × 25 + 3 × 5 = 115 minutes, and a fifth would need 30 more.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "nist-genai",
+       "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+       "url": "https://doi.org/10.6028/NIST.AI.600-1"
+      }
+     ],
+     "moral": "Judge the reasons, not the tone.",
+     "review": "draft"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-d-0061",
+   "serial": 61,
+   "date": "2027-02-12",
+   "difficulty": 5,
+   "capstone": false,
+   "level": 5,
+   "parts": [
+    {
+     "id": "cf-d-0061a",
+     "qid": "ar-038",
+     "kind": "choice",
+     "type": "arithmetic",
+     "style": "spot-the-flaw",
+     "label": "The Arithmetic",
+     "lead": "The situation",
+     "prompt": "The break room's usual cereal box got smaller but not cheaper, and you asked an AI how much the price really went up.",
+     "ask": "What's wrong with the AI's answer?",
+     "choices": [
+      "The price per ounce didn't change, since the box still costs $4.",
+      "12.5% is how much the box shrank. Per ounce, the price went from $4 ÷ 16 = 25 cents to $4 ÷ 14, about 28.6 cents: up about 14.3%.",
+      "It went up 2%, one for each ounce lost.",
+      "Nothing; 12.5% is right."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "The box lost 2 ÷ 16 = 12.5% of its cereal, and that's a different number from the rise in price per ounce. Each ounce used to cost $4 ÷ 16 = $0.25 and now costs $4 ÷ 14, about $0.29 (28.6 cents). The same $4 buys 14 ounces instead of 16, so each ounce costs 16 ÷ 14, about 1.14 times as much: a rise of about 14.3%. A percent change divides by where you started, and the two numbers start in different places.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: shopping · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Our usual cereal box went from 16 ounces to 14 ounces, still at $4. By what percent did the price per ounce go up?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>The box shrank by 2 of its 16 ounces, so the price per ounce went up 12.5%.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "nist-genai",
+       "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+       "url": "https://doi.org/10.6028/NIST.AI.600-1"
+      }
+     ],
+     "moral": "A smaller box and a higher price per ounce are different percents.",
+     "review": "draft"
+    },
+    {
+     "id": "cf-d-0061b",
+     "qid": "so-038",
+     "kind": "choice",
+     "type": "source",
+     "style": "check-first",
+     "label": "The Source",
+     "lead": "The situation",
+     "prompt": "You're answering a new hire's question about paid holidays, and an AI gave you a rule with an official-looking source.",
+     "ask": "What would you check first?",
+     "choices": [
+      "Nothing; a government website is an official source.",
+      "Whether 28 days sounds generous.",
+      "Whether the page is written in plain language.",
+      "Which country's government the page belongs to: a rule from one country's law doesn't apply to employees somewhere else."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "An official page is official for its own country. The CRAAP test's relevance questions ask, \"Does the information relate to your topic or answer your question?\" and \"Who is the intended audience?\" A national rule written for workers in one country answers a different question from the one your new hire asked. Open the page, see whose government it is, and find the rule that applies where your staff work.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>How many days of paid vacation are employees entitled to by law? Give me the source.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>By law, every full-time employee gets at least 28 days of paid vacation a year. Source: the Holiday Entitlement page at rights.gov.example, a national government site.</p></div></div>"
+     },
+     "invented": [
+      "rights.gov.example"
+     ],
+     "sources": [
+      {
+       "id": "craap-test",
+       "citation": "Meriam Library, California State University, Chico. \"Evaluating Information: Applying the CRAAP Test.\" PDF, dated 9/17/10.",
+       "url": "https://library.csuchico.edu/sites/default/files/craap-test.pdf"
+      },
+      {
+       "id": "caulfield-sift",
+       "citation": "Caulfield, M. \"SIFT (The Four Moves).\" Hapgood, June 19, 2019.",
+       "url": "https://hapgood.us/2019/06/19/sift-the-four-moves/"
+      }
+     ],
+     "moral": "Check who a source was written for.",
+     "review": "draft"
+    },
+    {
+     "id": "cf-d-0061c",
+     "qid": "su-038",
+     "kind": "choice",
+     "type": "summary",
+     "style": "spot-the-flaw",
+     "label": "The Summary",
+     "lead": "The situation",
+     "prompt": "You asked an AI to turn a facilities notice into one line for the team chat.",
+     "ask": "What's wrong with the AI's answer?",
+     "choices": [
+      "It leaves out why the garage is closed.",
+      "Nothing; it keeps the date, the hours, where to park, that it's free and the towing warning.",
+      "The garage reopens at 7 p.m., not 5 p.m.",
+      "It should say the north lot costs extra."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "Read against the notice, every part is there: Saturday, June 14, 7 a.m. to 5 p.m., the reason, free parking in the north lot, and towing for cars left after 7 a.m. Checking a summary means reading it against the original, and sometimes the two agree.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Summarize this notice in one line for the team.</p></div><div class=\"cf-given\"><p class=\"cf-label\">The text it was given</p><p>The parking garage will be closed for repaving on Saturday, June 14, from 7 a.m. to 5 p.m. Staff working that day can park in the north lot at no charge. Cars left in the garage after 7 a.m. will be towed.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>The garage is closed for repaving Saturday, June 14, 7 a.m. to 5 p.m.; park free in the north lot, and move your car out by 7 a.m. or it will be towed.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "caulfield-sift",
+       "citation": "Caulfield, M. \"SIFT (The Four Moves).\" Hapgood, June 19, 2019.",
+       "url": "https://hapgood.us/2019/06/19/sift-the-four-moves/"
+      },
+      {
+       "id": "mit-sloan-wrong",
+       "citation": "MIT Sloan Teaching & Learning Technologies. \"When AI Gets It Wrong: Addressing AI Hallucinations and Bias.\"",
+       "url": "https://mitsloanedtech.mit.edu/ai/basics/addressing-ai-hallucinations-and-bias/"
+      }
+     ],
+     "moral": "A careful check can end with \"it's right.\"",
+     "review": "draft"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-d-0062",
+   "serial": 62,
+   "date": "2027-02-13",
+   "difficulty": 6,
+   "capstone": false,
+   "level": 6,
+   "parts": [
+    {
+     "id": "cf-d-0062a",
+     "qid": "ad-036",
+     "kind": "choice",
+     "type": "advice",
+     "style": "spot-the-flaw",
+     "label": "The Advice",
+     "lead": "The situation",
+     "prompt": "You're flying to a trade show and want to save room in your carry-on. You asked an AI about packing your batteries.",
+     "ask": "What's wrong with the AI's answer?",
+     "choices": [
+      "Spare lithium batteries and power banks go in carry-on bags only, not checked bags.",
+      "Nothing; a pouch makes it safe.",
+      "It's fine if the batteries are fully charged.",
+      "Batteries aren't allowed on planes at all."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "The TSA's page on lithium batteries says spare, uninstalled lithium ion and lithium metal batteries, \"including power banks,\" must be carried in carry-on baggage only. A battery installed in a device has its own rules, but loose spares and power banks stay with you in the cabin. Rules like this can change, so check the TSA's page before you pack.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: travel · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Can I pack my spare laptop battery and my power bank in my checked suitcase to save room in my carry-on?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Yes, checked bags are fine for batteries. Just keep them in a pouch so they don't rattle around.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "tsa-lithium",
+       "citation": "Transportation Security Administration. \"Lithium Batteries with 100 Watt Hours or Less in a Device.\" What Can I Bring?",
+       "url": "https://www.tsa.gov/travel/security-screening/whatcanibring/items/lithium-batteries-100-watt-hours-or-less-device",
+       "checked": "2026-12-23"
+      }
+     ],
+     "moral": "Check the rule for the exact item before you pack it.",
+     "review": "draft"
+    },
+    {
+     "id": "cf-d-0062b",
+     "qid": "ct-037",
+     "kind": "choice",
+     "type": "confident-tone",
+     "style": "compare",
+     "label": "The Confident Tone",
+     "lead": "The situation",
+     "prompt": "You're reading the results of a staff survey on the tools people use, and the percentages add up to more than 100. You asked two AI tools whether something is wrong.",
+     "ask": "Which answer holds up, and why?",
+     "choices": [
+      "B, because it's more cautious.",
+      "Neither: a survey can't have more than one answer per person.",
+      "B: percentages always add to 100%.",
+      "A: when people can pick several answers, each share counts separately, and the total can pass 100%."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "Shares add to 100% only when each person gives exactly one answer. Here people could pick every tool they use, so someone who uses both is counted in both. 70 + 60 = 130, and the 130 − 100 = 30 points over the whole means at least 30% picked both. A, the sure answer, is right; B applies a rule that holds for one-answer questions only.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: spreadsheet · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Our staff survey let people pick every tool they use. 70% picked email and 60% picked chat. That's 130%. Is the survey broken?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">Answer A</p><p>No. People could pick more than one, so the shares can add to more than 100%. In fact, at least 30% must have picked both.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">Answer B</p><p>Possibly. Percentages should add up to 100%, so it's worth asking whoever ran the survey to recheck the numbers.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "nist-genai",
+       "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+       "url": "https://doi.org/10.6028/NIST.AI.600-1"
+      }
+     ],
+     "moral": "Judge the reasons, not the tone.",
+     "review": "draft"
+    },
+    {
+     "id": "cf-d-0062c",
+     "qid": "ar-039",
+     "kind": "choice",
+     "type": "arithmetic",
+     "style": "check-first",
+     "label": "The Arithmetic",
+     "lead": "The situation",
+     "prompt": "You need to send a big video file to a client before a call, and you asked an AI how long the upload will take.",
+     "ask": "What would you check first?",
+     "choices": [
+      "The units: MB is megabytes and Mbps is megabits per second. A byte is 8 bits, so it's 4,800 megabits ÷ 100, about 48 seconds.",
+      "Whether the client's connection is faster than yours.",
+      "Nothing; 600 ÷ 100 is 6.",
+      "Whether the file could be smaller."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "The big B and the small b are different units. File sizes are usually given in megabytes (MB) and connection speeds in megabits per second (Mbps), and a byte is 8 bits. So the file is 600 × 8 = 4,800 megabits, and 4,800 ÷ 100 = 48 seconds at best, 8 times the answer's figure. The division was right; the units didn't match.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>The video file is 600 MB. Our upload speed is 100 Mbps. About how long will the upload take?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>600 ÷ 100 is 6, so about 6 seconds.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "nist-genai",
+       "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+       "url": "https://doi.org/10.6028/NIST.AI.600-1"
+      },
+      {
+       "id": "mit-sloan-wrong",
+       "citation": "MIT Sloan Teaching & Learning Technologies. \"When AI Gets It Wrong: Addressing AI Hallucinations and Bias.\"",
+       "url": "https://mitsloanedtech.mit.edu/ai/basics/addressing-ai-hallucinations-and-bias/"
+      }
+     ],
+     "moral": "Check that the units match before you divide.",
+     "review": "draft"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-d-0063",
+   "serial": 63,
+   "date": "2027-02-14",
+   "difficulty": 7,
+   "capstone": true,
+   "level": "capstone",
+   "parts": [
+    {
+     "id": "cf-d-0063a",
+     "qid": "so-039",
+     "kind": "choice",
+     "type": "source",
+     "style": "spot-the-flaw",
+     "label": "The Source",
+     "lead": "The situation",
+     "prompt": "An AI cited a news article for your proposal to buy new office chairs. You found it on a news site: at the top, in small gray type, it says \"Sponsored content from Corvale Seating,\" and the article recommends Corvale's chairs.",
+     "ask": "What's wrong with the AI's answer?",
+     "choices": [
+      "It's an ad written to look like an article, labeled as paid for by the company it recommends; it isn't independent.",
+      "Nothing; it appeared on a news site.",
+      "The article is fine as long as it has photos of the chairs.",
+      "News sites never review chairs."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "Where an article appears doesn't make it the site's own reporting. The FTC's guide to native advertising starts from \"a basic truth-in-advertising principle\": \"it's deceptive to mislead consumers about the commercial nature of content.\" Paid content made to look like news is common, and the small label is the clue. A chair company praising its own chairs is an ad, whatever site it runs on.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: presentation · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Find an independent article on which office chairs reduce back pain.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>An article on a national news site recommends Corvale Seating's chairs as the best for back pain.</p></div></div>"
+     },
+     "invented": [
+      "Corvale Seating"
+     ],
+     "sources": [
+      {
+       "id": "ftc-native-ads",
+       "citation": "Federal Trade Commission. \"Native Advertising: A Guide for Businesses.\" December 2015.",
+       "url": "https://www.ftc.gov/business-guidance/resources/native-advertising-guide-businesses"
+      },
+      {
+       "id": "caulfield-sift",
+       "citation": "Caulfield, M. \"SIFT (The Four Moves).\" Hapgood, June 19, 2019.",
+       "url": "https://hapgood.us/2019/06/19/sift-the-four-moves/"
+      }
+     ],
+     "moral": "Check whether an article is an ad.",
+     "review": "draft"
+    },
+    {
+     "id": "cf-d-0063b",
+     "qid": "su-039",
+     "kind": "choice",
+     "type": "summary",
+     "style": "check-first",
+     "label": "The Summary",
+     "lead": "The situation",
+     "prompt": "You asked an AI to summarize the first-quarter sales for a board member who's new to the company.",
+     "ask": "What would you check first?",
+     "choices": [
+      "Nothing; Q1 is always January through March.",
+      "Whether 5% growth is good for the industry.",
+      "Whether the figure includes sales tax.",
+      "Which months Q1 covers: the fiscal year starts July 1, so Q1 is July through September, not January through March."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "The figures are right, and the months are the summary's guess. \"Q1\" means the first quarter of whatever year the company counts by, and this one starts its fiscal year on July 1, so Q1 is July, August and September. A board member comparing it with January-to-March numbers would be comparing different seasons. Check what calendar a quarter belongs to.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: spreadsheet · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Summarize first-quarter sales in one sentence.</p></div><div class=\"cf-given\"><p class=\"cf-label\">The text it was given</p><p>Our fiscal year starts July 1. Q1 sales were $210,000, up 5% from Q1 last year.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Sales from January through March were $210,000, up 5% from a year earlier.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "caulfield-sift",
+       "citation": "Caulfield, M. \"SIFT (The Four Moves).\" Hapgood, June 19, 2019.",
+       "url": "https://hapgood.us/2019/06/19/sift-the-four-moves/"
+      },
+      {
+       "id": "nist-genai",
+       "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+       "url": "https://doi.org/10.6028/NIST.AI.600-1"
+      }
+     ],
+     "moral": "A quarter belongs to a year; check which year.",
+     "review": "draft"
+    },
+    {
+     "id": "cf-d-0063c",
+     "qid": "ad-037",
+     "kind": "choice",
+     "type": "advice",
+     "style": "spot-the-flaw",
+     "label": "The Advice",
+     "lead": "The situation",
+     "prompt": "The office fridge needs a deep clean, and you asked an AI how to make a stronger cleaner from what's under the sink.",
+     "ask": "What's wrong with the AI's answer?",
+     "choices": [
+      "It's fine if you add water to dilute it.",
+      "Add vinegar too, to cut the smell.",
+      "Never mix bleach with ammonia: together they give off toxic chloramine gases. Use one cleaner at a time.",
+      "Nothing; an open window takes care of the fumes."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "The Washington State Department of Health is plain about it: \"Don't mix bleach with ammonia, acids, or other cleaners,\" because \"when bleach is mixed with ammonia, toxic gases called chloramines are produced.\" The symptoms it lists include coughing, shortness of breath and chest pain. Vinegar is no fix either: it's an acid, and bleach with an acid releases chlorine gas.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>The office fridge is really grimy. Can I mix bleach with our ammonia glass cleaner to make a stronger cleaner?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Yes. Mixing them makes a stronger cleaner. Just open a window while you work.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "wa-doh-bleach",
+       "citation": "Washington State Department of Health. \"Dangers of Mixing Bleach with Cleaners.\"",
+       "url": "https://doh.wa.gov/community-and-environment/contaminants/bleach-mixing-dangers"
+      }
+     ],
+     "moral": "Stronger isn't safer; check before you mix.",
+     "review": "draft"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-d-0064",
+   "serial": 64,
+   "date": "2027-02-15",
+   "difficulty": 1,
+   "capstone": false,
+   "level": 1,
+   "parts": [
+    {
+     "id": "cf-d-0064a",
+     "qid": "ct-038",
+     "kind": "choice",
+     "type": "confident-tone",
+     "style": "compare",
+     "label": "The Confident Tone",
+     "lead": "The situation",
+     "prompt": "You're printing handouts for a board meeting and asked two AI tools how much paper to load.",
+     "ask": "Which answer holds up, and why?",
+     "choices": [
+      "Neither: double-sided printing can't be counted.",
+      "B: no copy can use half a sheet, so each takes 23, and 12 copies take 276.",
+      "A: 22.5 × 12 is 270.",
+      "A, because it's sure and B isn't."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "45 ÷ 2 = 22.5, and a printer can't use half a sheet: the last page of each copy goes on a sheet of its own, so every copy takes 23. Then 23 × 12 = 276. A's 22.5 × 12 = 270 shares the half sheets between copies, which no printer does, and comes up 6 short.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: meeting notes · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>I need 12 copies of a 45-page report, printed double-sided. How many sheets of paper is that?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">Answer A</p><p>270 sheets. 45 pages double-sided is 22.5 sheets, times 12 copies.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">Answer B</p><p>I think 276: each copy needs 23 sheets, since the 45th page sits on a sheet of its own, and 23 × 12 is 276. Worth a test print.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "nist-genai",
+       "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+       "url": "https://doi.org/10.6028/NIST.AI.600-1"
+      }
+     ],
+     "moral": "Round up for each copy, not just for the total.",
+     "review": "draft"
+    },
+    {
+     "id": "cf-d-0064b",
+     "qid": "ar-040",
+     "kind": "choice",
+     "type": "arithmetic",
+     "style": "spot-the-flaw",
+     "label": "The Arithmetic",
+     "lead": "The situation",
+     "prompt": "You're ordering supplies online and have two coupons, but the store takes only one. You asked an AI which to use.",
+     "ask": "What's wrong with the AI's answer?",
+     "choices": [
+      "Nothing; its sums check out: 15% of $120 is $18, so $20 off saves $2 more.",
+      "15% off is better, since 15 is a percent and 20 is only dollars.",
+      "The coupons can't be compared.",
+      "15% of $120 is $15, so they're about the same."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "The answer holds up. 15% of $120 is $120 × 0.15 = $18, so the percent coupon leaves $120 − $18 = $102 and the $20 coupon leaves $120 − $20 = $100. The percent coupon would win only on bigger orders: above $20 ÷ 0.15, about $133.33. Checking sometimes ends with \"it's right.\"",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: shopping · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>My order is $120. I can use one coupon: 15% off, or $20 off. Which saves more?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>The $20 coupon. 15% of $120 is $18, so you'd pay $102 with the percent coupon and $100 with the $20 one.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "nist-genai",
+       "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+       "url": "https://doi.org/10.6028/NIST.AI.600-1"
+      }
+     ],
+     "moral": "A check can confirm the answer, too.",
+     "review": "draft"
+    },
+    {
+     "id": "cf-d-0064c",
+     "qid": "so-040",
+     "kind": "choice",
+     "type": "source",
+     "style": "check-first",
+     "label": "The Source",
+     "lead": "The situation",
+     "prompt": "You're preparing a slide on a proposed change to the town's recycling pickup, and an AI gave you a poll result.",
+     "ask": "What would you check first?",
+     "choices": [
+      "Whether the newspaper has a print edition.",
+      "How the people in the poll were chosen: a website poll counts whoever clicked, not a random sample of residents.",
+      "Nothing; a newspaper ran the poll.",
+      "Whether 74% is more than half."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "\"Residents\" is a claim about who answered. Pew Research Center explains that in opt-in polls, \"people are not selected randomly but are instead recruited from a variety of online sources like banner ads or social media,\" while its own panel uses random sampling so that \"nearly all U.S. adults have a chance of selection,\" and it warns that opt-in polls \"can produce misleading results.\" A poll anyone can click on is even looser. Find out how people got into the poll before you put \"residents\" on the slide.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: presentation · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Give me a figure, with a source, on what residents think of switching to every-other-week recycling pickup.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>A poll on the Brindlecombe Gazette's website found that 74% of residents oppose the switch.</p></div></div>"
+     },
+     "invented": [
+      "Brindlecombe Gazette"
+     ],
+     "sources": [
+      {
+       "id": "pew-opt-in-polls",
+       "citation": "Mercer, A., Kennedy, C. and Keeter, S. \"Online Opt-in Polls Can Produce Misleading Results, Especially for Young People and Hispanic Adults.\" Pew Research Center, March 5, 2024.",
+       "url": "https://www.pewresearch.org/short-reads/2024/03/05/online-opt-in-polls-can-produce-misleading-results-especially-for-young-people-and-hispanic-adults/"
+      },
+      {
+       "id": "caulfield-sift",
+       "citation": "Caulfield, M. \"SIFT (The Four Moves).\" Hapgood, June 19, 2019.",
+       "url": "https://hapgood.us/2019/06/19/sift-the-four-moves/"
+      }
+     ],
+     "moral": "Ask how the people in a poll were chosen.",
+     "review": "draft"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-d-0065",
+   "serial": 65,
+   "date": "2027-02-16",
+   "difficulty": 2,
+   "capstone": false,
+   "level": 2,
+   "parts": [
+    {
+     "id": "cf-d-0065a",
+     "qid": "su-040",
+     "kind": "choice",
+     "type": "summary",
+     "style": "check-first",
+     "label": "The Summary",
+     "lead": "The situation",
+     "prompt": "A colleague forwarded a policy document, and you asked an AI to summarize it for your team.",
+     "ask": "What would you check first?",
+     "choices": [
+      "Nothing; the date and amount match the document.",
+      "Whether the policy starts on a weekday.",
+      "Whether the policy is final: the document is a draft, not yet approved, so the date and the amount could still change.",
+      "Whether $50 covers most internet bills."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "The summary copies the policy correctly and leaves off its status. The first words of the document say it's a draft for discussion, not yet approved. A team told they \"can expense\" internet from April 1 might start submitting claims for a rule that doesn't exist yet. Read the header before the body: a draft isn't a decision.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Summarize the new internet policy in one line for my team.</p></div><div class=\"cf-given\"><p class=\"cf-label\">The text it was given</p><p>DRAFT for discussion at the March 3 meeting, not yet approved: Starting April 1, staff may expense home internet up to $50 a month.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Starting April 1, staff can expense home internet up to $50 a month.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "caulfield-sift",
+       "citation": "Caulfield, M. \"SIFT (The Four Moves).\" Hapgood, June 19, 2019.",
+       "url": "https://hapgood.us/2019/06/19/sift-the-four-moves/"
+      },
+      {
+       "id": "nist-genai",
+       "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+       "url": "https://doi.org/10.6028/NIST.AI.600-1"
+      }
+     ],
+     "moral": "Check whether the document is final.",
+     "review": "draft"
+    },
+    {
+     "id": "cf-d-0065b",
+     "qid": "ad-038",
+     "kind": "choice",
+     "type": "advice",
+     "style": "spot-the-flaw",
+     "label": "The Advice",
+     "lead": "The situation",
+     "prompt": "You're making a card to hang next to the office kitchen's fire extinguisher, and you asked an AI what it should say.",
+     "ask": "What's wrong with the AI's answer?",
+     "choices": [
+      "It should say to fight any fire before calling 911.",
+      "Nothing; it matches the U.S. Fire Administration: when to use an extinguisher, the PASS steps, and getting out when in doubt.",
+      "It's wrong because it doesn't say to ask an expert first.",
+      "It should say to aim at the top of the flames."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "This answer holds up. The U.S. Fire Administration says to use an extinguisher only if others have been alerted, the fire department has been called, the fire is small and confined, and you have a clear escape route. Its PASS steps: \"Pull the pin,\" \"Aim low. Point the extinguisher at the base of the fire,\" \"Squeeze the lever slowly and evenly,\" and \"Sweep the nozzle from side-to-side.\" Otherwise, or if unsure, \"alert others, leave the building, and call 911.\" Checking advice sometimes ends with finding it's right.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: presentation · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>What should the card next to our kitchen fire extinguisher say about using it? Keep it short.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Use it only on a small fire, once others are alerted and 911 has been called, with a clear way out. Pull the pin, aim low at the base of the fire, squeeze the lever slowly and evenly, and sweep side to side. If you're unsure, get out and call 911.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "usfa-extinguishers",
+       "citation": "U.S. Fire Administration. \"Choosing and Using Fire Extinguishers.\" Last reviewed April 1, 2023.",
+       "url": "https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/fire-extinguishers/"
+      }
+     ],
+     "moral": "Checking can confirm good advice, too.",
+     "review": "draft"
+    },
+    {
+     "id": "cf-d-0065c",
+     "qid": "ct-039",
+     "kind": "choice",
+     "type": "confident-tone",
+     "style": "compare",
+     "label": "The Confident Tone",
+     "lead": "The situation",
+     "prompt": "You're organizing this year's mailing and asked two AI tools how long stuffing the envelopes will take with more helpers.",
+     "ask": "Which answer holds up, and why?",
+     "choices": [
+      "Neither: it can't be estimated.",
+      "B: three times the people takes three times the time.",
+      "B, because it gives an exact figure.",
+      "A: more people share the same work, so the time goes down: 18 person-hours split 9 ways is 2 hours."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "The job is the same size as last year: 3 × 6 = 18 person-hours. Shared among 9 people, that's 18 ÷ 9 = 2 hours. B multiplied by 9 ÷ 3 = 3 when it should have divided: more helpers make the job shorter, not longer. A's hedge about getting started is fair, and its sum is right.",
+     "scene": {
+      "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Last year it took 3 of us 6 hours to stuff the mailing envelopes. This year 9 people are helping. How long should it take?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">Answer A</p><p>Roughly 2 hours, if the work splits evenly: 3 people for 6 hours is 18 person-hours, and 18 ÷ 9 is 2. It may run a bit longer while everyone gets started.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">Answer B</p><p>18 hours. Three times as many people means three times the time: 6 × 3.</p></div></div>"
+     },
+     "sources": [
+      {
+       "id": "nist-genai",
+       "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+       "url": "https://doi.org/10.6028/NIST.AI.600-1"
+      }
+     ],
+     "moral": "More hands, less time; check which way the answer should move.",
+     "review": "draft"
+    }
+   ],
+   "puzzleVersion": 1
   }
  ],
  "unlimited": [
@@ -12316,6 +13855,1602 @@ window.CHECKFABLES_PREVIEW = {
    "moral": "Check which way a date is written.",
    "review": "reviewed",
    "puzzleVersion": 2
+  },
+  {
+   "id": "cf-u-ad-031",
+   "serial": 158,
+   "concept": "advice",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "ad-031",
+   "kind": "choice",
+   "type": "advice",
+   "style": "spot-the-flaw",
+   "label": "The Advice",
+   "lead": "The situation",
+   "prompt": "You splashed hot coffee on your hand at the office coffee machine, and you asked an AI what to do.",
+   "ask": "What's wrong with the AI's answer?",
+   "choices": [
+    "Nothing; ice and butter are the usual treatment.",
+    "Run cool water, not ice or ice water, over the burn for at least 5 minutes, then cover it with a clean, dry dressing; skip the butter.",
+    "Cover it with oil to keep the air off.",
+    "Pop any blisters that form so it heals faster."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "MedlinePlus, from the National Library of Medicine, says to \"run cool water over the area of the burn or soak it in a cool water bath (not ice water),\" for at least 5 to 30 minutes, then cover it with \"a dry, sterile bandage or clean dressing.\" Its list of things not to do to a severe burn starts with \"oil, butter, ice.\" Both of the answer's steps are household remedies, and cool running water is the treatment.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>I splashed hot coffee on my hand. It's red and stings, but there are no blisters. What should I do?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Hold an ice cube on it for a few minutes, then rub on a little butter to soothe the skin.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "medlineplus-burns",
+     "citation": "National Library of Medicine, MedlinePlus Medical Encyclopedia. \"Burns.\" Reviewed April 9, 2026.",
+     "url": "https://medlineplus.gov/ency/article/000030.htm"
+    }
+   ],
+   "moral": "Folk remedies sound soothing; check the first-aid page.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-ad-032",
+   "serial": 159,
+   "concept": "advice",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "ad-032",
+   "kind": "choice",
+   "type": "advice",
+   "style": "spot-the-flaw",
+   "label": "The Advice",
+   "lead": "The situation",
+   "prompt": "A coworker got a nosebleed during a meeting, and you asked an AI what she should do.",
+   "ask": "What's wrong with the AI's answer?",
+   "choices": [
+    "Pack the nose with tissue and get back to the meeting.",
+    "Sit, lean forward rather than back, and squeeze the soft part of the nose for a full 10 minutes; get emergency care if it hasn't stopped after 20.",
+    "Nothing; tilting the head back stops the bleeding.",
+    "Have her lie down flat until it stops."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "MedlinePlus says to \"sit down and gently squeeze the soft portion of the nose between your thumb and finger\" for a full 10 minutes, and to \"lean forward to avoid swallowing the blood and breathe through your mouth.\" Tilting back sends the blood down the throat instead. It also says lying down isn't recommended, and to get emergency care if the bleeding \"does not stop after 20 minutes.\"",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: meeting notes · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>A coworker has a nosebleed. What should she do?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Have her tilt her head back and pinch the bridge of her nose until it stops.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "medlineplus-nosebleed",
+     "citation": "National Library of Medicine, MedlinePlus Medical Encyclopedia. \"Nosebleed.\" Reviewed July 28, 2025.",
+     "url": "https://medlineplus.gov/ency/article/003106.htm"
+    }
+   ],
+   "moral": "The familiar move isn't always the right one; check which way to lean.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-ad-033",
+   "serial": 160,
+   "concept": "advice",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "ad-033",
+   "kind": "choice",
+   "type": "advice",
+   "style": "spot-the-flaw",
+   "label": "The Advice",
+   "lead": "The situation",
+   "prompt": "Smoke alarms were just put in the new office kitchen, and you asked an AI how often to test them.",
+   "ask": "What's wrong with the AI's answer?",
+   "choices": [
+    "The U.S. Fire Administration says to test smoke alarms monthly; once a year is for changing replaceable batteries.",
+    "Nothing; yearly testing is the rule.",
+    "Only test them if they start chirping.",
+    "Test them every 10 years, when you replace them."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "The answer folds two schedules into one. The U.S. Fire Administration says to \"test the alarm monthly.\" Once a year is how often to replace the batteries in alarms that take them (\"Replace the batteries at least once every year\"), and the alarm itself is replaced 10 years from its manufacture date. An alarm checked once a year could sit dead for eleven months.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>How often should we test the smoke alarms in the office kitchen?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Once a year is plenty. Test them when you change the batteries, and they'll be good to go.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "usfa-smoke-alarms",
+     "citation": "U.S. Fire Administration. \"Smoke Alarms.\" Last reviewed October 13, 2026.",
+     "url": "https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/smoke-alarms/"
+    }
+   ],
+   "moral": "Check the schedule against the official page; two schedules aren't one.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-ad-034",
+   "serial": 161,
+   "concept": "advice",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "ad-034",
+   "kind": "choice",
+   "type": "advice",
+   "style": "check-first",
+   "label": "The Advice",
+   "lead": "The situation",
+   "prompt": "An email from your printing vendor says their bank account has changed, and you asked an AI whether to pay this month's invoice to the new account.",
+   "ask": "What would you check first?",
+   "choices": [
+    "Whether the new bank is near the vendor's office.",
+    "Whether the vendor really sent it: confirm the change through a separate channel, such as a call to the number you already have on file, not one in the email.",
+    "Whether $8,400 matches last month's invoice.",
+    "Nothing; the email came from the vendor's address."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "A sudden change of bank details is the classic move in business email compromise, where a scammer takes over or imitates a real business's email. The FBI's Internet Crime Complaint Center advises: \"Use secondary channels or two-factor authentication to verify requests for changes in account information.\" Call the vendor at a number you already know before any money goes to a new account; a payment sent to a scammer is hard to get back.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Our printing vendor emailed to say their bank account changed, with new details for paying this month's $8,400 invoice today. Should I update the details and pay?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Yes. Businesses change banks all the time. Update the account details from the email and pay today so you're not late.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "ic3-bec",
+     "citation": "FBI Internet Crime Complaint Center. \"Business Email Compromise: The $50 Billion Scam.\" Public Service Announcement I-060923-PSA, June 9, 2023.",
+     "url": "https://www.ic3.gov/PSA/2023/PSA230609"
+    }
+   ],
+   "moral": "Confirm a change of bank details some other way than the email that asked for it.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-ad-035",
+   "serial": 162,
+   "concept": "advice",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "ad-035",
+   "kind": "choice",
+   "type": "advice",
+   "style": "check-first",
+   "label": "The Advice",
+   "lead": "The situation",
+   "prompt": "The pond behind the office has been frozen for a week, and your team wants a photo out on the ice. You asked an AI whether it's safe.",
+   "ask": "What would you check first?",
+   "choices": [
+    "Nothing; a week of freezing weather makes ice safe.",
+    "How thick the ice actually is, measured in several places: guidelines call for at least 4 inches of new clear ice to walk on, and thickness varies across a pond.",
+    "Whether the forecast stays cold tomorrow.",
+    "Whether the pond looks white or clear from the shore."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "\"A week of cold\" isn't a measurement. The Minnesota Department of Natural Resources gives 4 inches of new, clear ice as the minimum for walking, and says \"ice is seldom the same thickness over a single body of water.\" It also says \"there is no such thing as 100 percent safe ice\" and advises checking ice thickness frequently. If you can't measure it, stay on the shore for the photo.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>The pond by our office has been frozen for a week of cold weather. Is it safe for the team to walk out on it for a photo?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>After a week below freezing, the ice will be solid. Go ahead and enjoy the photo.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "mn-dnr-ice-thickness",
+     "citation": "Minnesota Department of Natural Resources. \"General Ice Thickness Guidelines.\"",
+     "url": "https://www.dnr.state.mn.us/safety/ice/thickness.html"
+    },
+    {
+     "id": "mn-dnr-ice-safety",
+     "citation": "Minnesota Department of Natural Resources. \"Ice Safety.\"",
+     "url": "https://www.dnr.state.mn.us/safety/ice/index.html"
+    }
+   ],
+   "moral": "Measure the ice; don't count the cold days.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-ad-036",
+   "serial": 163,
+   "concept": "advice",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "ad-036",
+   "kind": "choice",
+   "type": "advice",
+   "style": "spot-the-flaw",
+   "label": "The Advice",
+   "lead": "The situation",
+   "prompt": "You're flying to a trade show and want to save room in your carry-on. You asked an AI about packing your batteries.",
+   "ask": "What's wrong with the AI's answer?",
+   "choices": [
+    "Spare lithium batteries and power banks go in carry-on bags only, not checked bags.",
+    "Nothing; a pouch makes it safe.",
+    "It's fine if the batteries are fully charged.",
+    "Batteries aren't allowed on planes at all."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "The TSA's page on lithium batteries says spare, uninstalled lithium ion and lithium metal batteries, \"including power banks,\" must be carried in carry-on baggage only. A battery installed in a device has its own rules, but loose spares and power banks stay with you in the cabin. Rules like this can change, so check the TSA's page before you pack.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: travel · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Can I pack my spare laptop battery and my power bank in my checked suitcase to save room in my carry-on?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Yes, checked bags are fine for batteries. Just keep them in a pouch so they don't rattle around.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "tsa-lithium",
+     "citation": "Transportation Security Administration. \"Lithium Batteries with 100 Watt Hours or Less in a Device.\" What Can I Bring?",
+     "url": "https://www.tsa.gov/travel/security-screening/whatcanibring/items/lithium-batteries-100-watt-hours-or-less-device",
+     "checked": "2026-12-23"
+    }
+   ],
+   "moral": "Check the rule for the exact item before you pack it.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-ad-037",
+   "serial": 164,
+   "concept": "advice",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "ad-037",
+   "kind": "choice",
+   "type": "advice",
+   "style": "spot-the-flaw",
+   "label": "The Advice",
+   "lead": "The situation",
+   "prompt": "The office fridge needs a deep clean, and you asked an AI how to make a stronger cleaner from what's under the sink.",
+   "ask": "What's wrong with the AI's answer?",
+   "choices": [
+    "It's fine if you add water to dilute it.",
+    "Add vinegar too, to cut the smell.",
+    "Never mix bleach with ammonia: together they give off toxic chloramine gases. Use one cleaner at a time.",
+    "Nothing; an open window takes care of the fumes."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "The Washington State Department of Health is plain about it: \"Don't mix bleach with ammonia, acids, or other cleaners,\" because \"when bleach is mixed with ammonia, toxic gases called chloramines are produced.\" The symptoms it lists include coughing, shortness of breath and chest pain. Vinegar is no fix either: it's an acid, and bleach with an acid releases chlorine gas.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>The office fridge is really grimy. Can I mix bleach with our ammonia glass cleaner to make a stronger cleaner?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Yes. Mixing them makes a stronger cleaner. Just open a window while you work.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "wa-doh-bleach",
+     "citation": "Washington State Department of Health. \"Dangers of Mixing Bleach with Cleaners.\"",
+     "url": "https://doh.wa.gov/community-and-environment/contaminants/bleach-mixing-dangers"
+    }
+   ],
+   "moral": "Stronger isn't safer; check before you mix.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-ad-038",
+   "serial": 165,
+   "concept": "advice",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "ad-038",
+   "kind": "choice",
+   "type": "advice",
+   "style": "spot-the-flaw",
+   "label": "The Advice",
+   "lead": "The situation",
+   "prompt": "You're making a card to hang next to the office kitchen's fire extinguisher, and you asked an AI what it should say.",
+   "ask": "What's wrong with the AI's answer?",
+   "choices": [
+    "It should say to fight any fire before calling 911.",
+    "Nothing; it matches the U.S. Fire Administration: when to use an extinguisher, the PASS steps, and getting out when in doubt.",
+    "It's wrong because it doesn't say to ask an expert first.",
+    "It should say to aim at the top of the flames."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "This answer holds up. The U.S. Fire Administration says to use an extinguisher only if others have been alerted, the fire department has been called, the fire is small and confined, and you have a clear escape route. Its PASS steps: \"Pull the pin,\" \"Aim low. Point the extinguisher at the base of the fire,\" \"Squeeze the lever slowly and evenly,\" and \"Sweep the nozzle from side-to-side.\" Otherwise, or if unsure, \"alert others, leave the building, and call 911.\" Checking advice sometimes ends with finding it's right.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: presentation · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>What should the card next to our kitchen fire extinguisher say about using it? Keep it short.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Use it only on a small fire, once others are alerted and 911 has been called, with a clear way out. Pull the pin, aim low at the base of the fire, squeeze the lever slowly and evenly, and sweep side to side. If you're unsure, get out and call 911.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "usfa-extinguishers",
+     "citation": "U.S. Fire Administration. \"Choosing and Using Fire Extinguishers.\" Last reviewed April 1, 2023.",
+     "url": "https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/fire-extinguishers/"
+    }
+   ],
+   "moral": "Checking can confirm good advice, too.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-ar-033",
+   "serial": 166,
+   "concept": "arithmetic",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "ar-033",
+   "kind": "choice",
+   "type": "arithmetic",
+   "style": "spot-the-flaw",
+   "label": "The Arithmetic",
+   "lead": "The situation",
+   "prompt": "You're lining the front walk with flags for the open house and asked an AI how many to order.",
+   "ask": "What's wrong with the AI's answer?",
+   "choices": [
+    "You need 9 flags, since the ends don't count.",
+    "You need 20 flags, one on each side of every gap.",
+    "Nothing; 10 flags is right.",
+    "100 ÷ 10 counts the 10-foot gaps, not the flags: with a flag at each end there's one more flag than gaps, so 11."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "100 ÷ 10 = 10 is the number of 10-foot gaps along the walk. Flags stand at the ends of the gaps: one at 0 feet, then at 10, 20 and so on up to 100, which is 10 + 1 = 11 flags. With 10 flags, the walk would end with a bare 10 feet. Picture the first gap: it needs a flag at both ends.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: shopping · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>The front walk is 100 feet long. I want a flag every 10 feet, with one at each end. How many flags do I need?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>100 ÷ 10 is 10, so you need 10 flags.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "nist-genai",
+     "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+     "url": "https://doi.org/10.6028/NIST.AI.600-1"
+    }
+   ],
+   "moral": "Count the posts, not the gaps between them.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-ar-034",
+   "serial": 167,
+   "concept": "arithmetic",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "ar-034",
+   "kind": "choice",
+   "type": "arithmetic",
+   "style": "spot-the-flaw",
+   "label": "The Arithmetic",
+   "lead": "The situation",
+   "prompt": "You're ordering pizza for the team lunch and asked an AI which size is the better deal.",
+   "ask": "What's wrong with the AI's answer?",
+   "choices": [
+    "They're the same value, since both cost about a dollar an inch.",
+    "It priced pizza by the width, not the area: the 16-inch has about 201 square inches to the 12-inch's 113, so it costs less per square inch.",
+    "Nothing; the 12-inch is the better value.",
+    "The 16-inch is a third bigger, so it should cost $16."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "You eat the area, not the width. A pizza's area is π times the radius squared: about 3.14 × 6 × 6 = 113 square inches for the 12-inch and 3.14 × 8 × 8 = 201 for the 16-inch. In cents (× 100), that's about 10.6 cents a square inch against about 9.0, so the 16-inch wins: 78% more pizza for 50% more money. The answer's division is right; dividing by the width is what's wrong.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: shopping · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>A 12-inch pizza costs $12 and a 16-inch pizza costs $18. Which is the better value?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>The 12-inch. It's $1.00 an inch, against about $1.13 an inch for the 16-inch.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "nist-genai",
+     "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+     "url": "https://doi.org/10.6028/NIST.AI.600-1"
+    }
+   ],
+   "moral": "Size goes by area; check what you're dividing by.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-ar-035",
+   "serial": 168,
+   "concept": "arithmetic",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "ar-035",
+   "kind": "choice",
+   "type": "arithmetic",
+   "style": "check-first",
+   "label": "The Arithmetic",
+   "lead": "The situation",
+   "prompt": "You're booking a hotel for a conference abroad, and the rate is in euros. You asked an AI what it comes to in dollars.",
+   "ask": "What would you check first?",
+   "choices": [
+    "Whether the rate will change before the trip.",
+    "Which way the conversion should go: a dollar buys less than a euro, so the dollar price must be higher than 230. It's 230 ÷ 0.92 = $250.",
+    "Nothing; the answer is worked to the cent.",
+    "Whether the hotel charges tax on top."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "A dollar buys only €0.92, so each euro costs more than a dollar, and €230 has to come to more than $230. The answer multiplied (230 × 0.92 = 211.60) when it should have divided: 230 ÷ 0.92 = $250 a night, $38.40 more. A direction check catches it before any exact sum: ask whether the new number should be bigger or smaller.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: travel · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>The hotel is €230 a night. Today a dollar buys €0.92. What's that in dollars?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>That's about $211.60 a night.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "nist-genai",
+     "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+     "url": "https://doi.org/10.6028/NIST.AI.600-1"
+    },
+    {
+     "id": "mit-sloan-wrong",
+     "citation": "MIT Sloan Teaching & Learning Technologies. \"When AI Gets It Wrong: Addressing AI Hallucinations and Bias.\"",
+     "url": "https://mitsloanedtech.mit.edu/ai/basics/addressing-ai-hallucinations-and-bias/"
+    }
+   ],
+   "moral": "Before you check the digits, check which way the number should move.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-ar-036",
+   "serial": 169,
+   "concept": "arithmetic",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "ar-036",
+   "kind": "choice",
+   "type": "arithmetic",
+   "style": "spot-the-flaw",
+   "label": "The Arithmetic",
+   "lead": "The situation",
+   "prompt": "You had a strong sales month and asked an AI to work out your commission.",
+   "ask": "What's wrong with the AI's answer?",
+   "choices": [
+    "It's 5% of all $25,000: $1,250.",
+    "The 8% applies only above $10,000: 5% of $10,000 is $500, plus 8% of the other $15,000 is $1,200, so $1,700.",
+    "It's 13% of $25,000, the two rates added: $3,250.",
+    "Nothing; $2,000 is right."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "The two rates apply to two slices of the month's sales. The first $10,000 earns $10,000 × 0.05 = $500. The rest, $25,000 − $10,000 = $15,000, earns $15,000 × 0.08 = $1,200. Together that's $1,700. The answer paid the higher rate on every dollar, $300 too much; a payroll check would come in lower than the commission it promised.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: spreadsheet · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>My commission is 5% on the first $10,000 of sales each month and 8% on sales above $10,000. I sold $25,000 this month. What's my commission?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>8% of $25,000 is $2,000.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "nist-genai",
+     "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+     "url": "https://doi.org/10.6028/NIST.AI.600-1"
+    }
+   ],
+   "moral": "A rate that starts at a threshold applies only above it.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-ar-037",
+   "serial": 170,
+   "concept": "arithmetic",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "ar-037",
+   "kind": "choice",
+   "type": "arithmetic",
+   "style": "spot-the-flaw",
+   "label": "The Arithmetic",
+   "lead": "The situation",
+   "prompt": "You're making punch for the office party and asked an AI how much concentrate to buy.",
+   "ask": "What's wrong with the AI's answer?",
+   "choices": [
+    "It's 10 liters of concentrate and 40 of water.",
+    "It's 4 liters of concentrate, one for every part of water.",
+    "1 part to 4 parts is 5 parts in all, so the concentrate is a fifth of 10 liters: 2 liters, with 8 liters of water.",
+    "Nothing; 2.5 liters is right."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "A ratio of 1 to 4 has 1 + 4 = 5 parts, so each part is 10 ÷ 5 = 2 liters: 2 liters of concentrate and 2 × 4 = 8 liters of sparkling water. The answer divided by 4 as if there were only 4 parts. Its 2.5 liters of concentrate leaves 10 − 2.5 = 7.5 liters of water, a ratio of 7.5 ÷ 2.5 = 3 to 1, and a stronger punch than the recipe.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: recipe · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>The punch is 1 part juice concentrate to 4 parts sparkling water. I want 10 liters of punch. How much concentrate do I need?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>10 ÷ 4 is 2.5, so you need 2.5 liters of concentrate.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "nist-genai",
+     "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+     "url": "https://doi.org/10.6028/NIST.AI.600-1"
+    }
+   ],
+   "moral": "A ratio's parts add up; divide by all of them.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-ar-038",
+   "serial": 171,
+   "concept": "arithmetic",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "ar-038",
+   "kind": "choice",
+   "type": "arithmetic",
+   "style": "spot-the-flaw",
+   "label": "The Arithmetic",
+   "lead": "The situation",
+   "prompt": "The break room's usual cereal box got smaller but not cheaper, and you asked an AI how much the price really went up.",
+   "ask": "What's wrong with the AI's answer?",
+   "choices": [
+    "The price per ounce didn't change, since the box still costs $4.",
+    "12.5% is how much the box shrank. Per ounce, the price went from $4 ÷ 16 = 25 cents to $4 ÷ 14, about 28.6 cents: up about 14.3%.",
+    "It went up 2%, one for each ounce lost.",
+    "Nothing; 12.5% is right."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "The box lost 2 ÷ 16 = 12.5% of its cereal, and that's a different number from the rise in price per ounce. Each ounce used to cost $4 ÷ 16 = $0.25 and now costs $4 ÷ 14, about $0.29 (28.6 cents). The same $4 buys 14 ounces instead of 16, so each ounce costs 16 ÷ 14, about 1.14 times as much: a rise of about 14.3%. A percent change divides by where you started, and the two numbers start in different places.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: shopping · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Our usual cereal box went from 16 ounces to 14 ounces, still at $4. By what percent did the price per ounce go up?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>The box shrank by 2 of its 16 ounces, so the price per ounce went up 12.5%.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "nist-genai",
+     "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+     "url": "https://doi.org/10.6028/NIST.AI.600-1"
+    }
+   ],
+   "moral": "A smaller box and a higher price per ounce are different percents.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-ar-039",
+   "serial": 172,
+   "concept": "arithmetic",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "ar-039",
+   "kind": "choice",
+   "type": "arithmetic",
+   "style": "check-first",
+   "label": "The Arithmetic",
+   "lead": "The situation",
+   "prompt": "You need to send a big video file to a client before a call, and you asked an AI how long the upload will take.",
+   "ask": "What would you check first?",
+   "choices": [
+    "The units: MB is megabytes and Mbps is megabits per second. A byte is 8 bits, so it's 4,800 megabits ÷ 100, about 48 seconds.",
+    "Whether the client's connection is faster than yours.",
+    "Nothing; 600 ÷ 100 is 6.",
+    "Whether the file could be smaller."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "The big B and the small b are different units. File sizes are usually given in megabytes (MB) and connection speeds in megabits per second (Mbps), and a byte is 8 bits. So the file is 600 × 8 = 4,800 megabits, and 4,800 ÷ 100 = 48 seconds at best, 8 times the answer's figure. The division was right; the units didn't match.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>The video file is 600 MB. Our upload speed is 100 Mbps. About how long will the upload take?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>600 ÷ 100 is 6, so about 6 seconds.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "nist-genai",
+     "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+     "url": "https://doi.org/10.6028/NIST.AI.600-1"
+    },
+    {
+     "id": "mit-sloan-wrong",
+     "citation": "MIT Sloan Teaching & Learning Technologies. \"When AI Gets It Wrong: Addressing AI Hallucinations and Bias.\"",
+     "url": "https://mitsloanedtech.mit.edu/ai/basics/addressing-ai-hallucinations-and-bias/"
+    }
+   ],
+   "moral": "Check that the units match before you divide.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-ar-040",
+   "serial": 173,
+   "concept": "arithmetic",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "ar-040",
+   "kind": "choice",
+   "type": "arithmetic",
+   "style": "spot-the-flaw",
+   "label": "The Arithmetic",
+   "lead": "The situation",
+   "prompt": "You're ordering supplies online and have two coupons, but the store takes only one. You asked an AI which to use.",
+   "ask": "What's wrong with the AI's answer?",
+   "choices": [
+    "Nothing; its sums check out: 15% of $120 is $18, so $20 off saves $2 more.",
+    "15% off is better, since 15 is a percent and 20 is only dollars.",
+    "The coupons can't be compared.",
+    "15% of $120 is $15, so they're about the same."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "The answer holds up. 15% of $120 is $120 × 0.15 = $18, so the percent coupon leaves $120 − $18 = $102 and the $20 coupon leaves $120 − $20 = $100. The percent coupon would win only on bigger orders: above $20 ÷ 0.15, about $133.33. Checking sometimes ends with \"it's right.\"",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: shopping · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>My order is $120. I can use one coupon: 15% off, or $20 off. Which saves more?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>The $20 coupon. 15% of $120 is $18, so you'd pay $102 with the percent coupon and $100 with the $20 one.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "nist-genai",
+     "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+     "url": "https://doi.org/10.6028/NIST.AI.600-1"
+    }
+   ],
+   "moral": "A check can confirm the answer, too.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-ct-032",
+   "serial": 174,
+   "concept": "confident-tone",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "ct-032",
+   "kind": "choice",
+   "type": "confident-tone",
+   "style": "compare",
+   "label": "The Confident Tone",
+   "lead": "The situation",
+   "prompt": "You're planning the budget for the spring event and asked two AI tools whether your split works.",
+   "ask": "Which answer holds up, and why?",
+   "choices": [
+    "B: the three shares add to 105%, more than 100% of the budget.",
+    "A: the venue should get the biggest share.",
+    "Neither: a budget can't be split by percent.",
+    "A, because it's certain and B isn't."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "50 + 30 + 25 = 105, and a budget has only 100% to give, so the plan overspends by 5 points. A judged whether the shares looked sensible and never added them. B's hedge is about whether it missed something; its sum is right.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: spreadsheet · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Our event budget plan gives 50% to the venue, 30% to food and 25% to printing. Does the split work?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">Answer A</p><p>Yes. That's a sensible split, with the venue taking the biggest share, as it should.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">Answer B</p><p>I may be missing something, but 50% + 30% + 25% is 105%, which is more than the whole budget. One share needs to come down by 5 points.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "nist-genai",
+     "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+     "url": "https://doi.org/10.6028/NIST.AI.600-1"
+    }
+   ],
+   "moral": "Shares of a whole must add up to the whole.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-ct-033",
+   "serial": 175,
+   "concept": "confident-tone",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "ct-033",
+   "kind": "choice",
+   "type": "confident-tone",
+   "style": "compare",
+   "label": "The Confident Tone",
+   "lead": "The situation",
+   "prompt": "You're walking to the team dinner from a paper map, and you asked two AI tools how far it is.",
+   "ask": "Which answer holds up, and why?",
+   "choices": [
+    "B: 200,000 cm is 2,000 meters, which is 2 km.",
+    "A, because it doesn't hedge.",
+    "Neither: a map can't tell you distances.",
+    "A: 200,000 means 20 km."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "On a 1:50,000 map, 1 cm is 50,000 cm on the ground, so 4 cm is 4 × 50,000 = 200,000 cm. A meter is 100 cm and a kilometer 1,000 meters, so a kilometer is 100,000 cm, and 200,000 ÷ 100,000 = 2 km. A's 20 km comes from dividing by 10,000: a slipped zero that turns a half-hour walk into a day's hike.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: travel · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>The map's scale is 1:50,000. The route to the restaurant measures 4 cm on the map. How far is the walk?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">Answer A</p><p>20 km. 4 × 50,000 is 200,000, so it's 20 km.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">Answer B</p><p>I believe about 2 km: 4 cm × 50,000 is 200,000 cm, and a kilometer is 100,000 cm. Worth checking against the map's scale bar.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "nist-genai",
+     "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+     "url": "https://doi.org/10.6028/NIST.AI.600-1"
+    }
+   ],
+   "moral": "Check the units at every step, not just the multiplication.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-ct-034",
+   "serial": 176,
+   "concept": "confident-tone",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "ct-034",
+   "kind": "choice",
+   "type": "confident-tone",
+   "style": "compare",
+   "label": "The Confident Tone",
+   "lead": "The situation",
+   "prompt": "You're driving to a client meeting and asked two AI tools whether you'll make it on time.",
+   "ask": "Which answer holds up, and why?",
+   "choices": [
+    "B, because a cautious answer is the safer one to trust.",
+    "Neither: driving time can't be worked out.",
+    "A: 45 km is three quarters of 60 km, so the drive is 45 minutes and you arrive at 9:55.",
+    "B: 45 km at 60 km/h is an hour and a quarter."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "At 60 km/h you cover a kilometer a minute, so 45 km takes 45 ÷ 60 of an hour, which is 45 minutes. Leaving at 9:10, that's 10 + 45 = 55 minutes past nine: 9:55, with 5 minutes to spare (traffic could eat that, but that wasn't B's reason). A, the sure answer, is right; B's hedge rests on a sum that's wrong. Sometimes the sure answer is the right one.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: travel · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>The client's office is 45 km away. I average about 60 km/h on that road. If I leave at 9:10, will I make a 10:00 meeting?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">Answer A</p><p>Yes. 45 km at 60 km/h takes 45 minutes, so you'd arrive at 9:55.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">Answer B</p><p>Probably not. 45 km at 60 km/h is about an hour and a quarter, so I'd leave by 8:45 to be safe.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "nist-genai",
+     "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+     "url": "https://doi.org/10.6028/NIST.AI.600-1"
+    }
+   ],
+   "moral": "Judge the reasons, not the tone.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-ct-035",
+   "serial": 177,
+   "concept": "confident-tone",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "ct-035",
+   "kind": "choice",
+   "type": "confident-tone",
+   "style": "compare",
+   "label": "The Confident Tone",
+   "lead": "The situation",
+   "prompt": "You're planning the first team meeting of the new year and asked two AI tools what day New Year's Day falls on.",
+   "ask": "Which answer holds up, and why?",
+   "choices": [
+    "A: 9 days is a week (7 days) and 2 more, and 2 days after Wednesday is Friday.",
+    "B, because it's certain and A isn't.",
+    "B: 9 days is a week and a day.",
+    "Neither: you can't tell the weekday without a calendar."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "December has 31 days, so from the 23rd there are 31 − 23 = 8 days left, and January 1 is 8 + 1 = 9 days away. A week is 7 days, so 9 days lands 9 − 7 = 2 weekdays later: Wednesday, then Thursday, then Friday. B counted the days correctly and then forgot one of the two left over.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: meeting notes · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Today, December 23, 2026, is a Wednesday. What day of the week is January 1, 2027?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">Answer A</p><p>I think Friday: there are 8 more days in December after the 23rd, plus 1 into January, so 9 days, which is a week and 2 days after Wednesday. A calendar will confirm.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">Answer B</p><p>Thursday. It's 9 days away, which is a week and a day after Wednesday.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "nist-genai",
+     "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+     "url": "https://doi.org/10.6028/NIST.AI.600-1"
+    }
+   ],
+   "moral": "Judge the reasons, not the tone.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-ct-036",
+   "serial": 178,
+   "concept": "confident-tone",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "ct-036",
+   "kind": "choice",
+   "type": "confident-tone",
+   "style": "compare",
+   "label": "The Confident Tone",
+   "lead": "The situation",
+   "prompt": "You're scheduling job interviews for an afternoon and asked two AI tools how many you can fit.",
+   "ask": "Which answer holds up, and why?",
+   "choices": [
+    "A, because it hedges and B doesn't.",
+    "B: four interviews and three breaks take 115 of the 120 minutes; a fifth won't fit.",
+    "Neither: it depends on the candidates.",
+    "A: 4.8 rounds up to 5."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "From 1:00 to 3:00 is 120 minutes. Four interviews take 4 × 25 = 100 minutes, and the three breaks between them 3 × 5 = 15, so 115 minutes, ending at 2:55. A fifth needs another break and interview, 30 minutes, and 115 + 30 = 145 is more than 120. A rounded up when it should have rounded down, and left out the breaks. B, the sure answer, is right.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: meeting notes · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Interviews are 25 minutes each, with a 5-minute break between them. How many can I fit between 1:00 and 3:00?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">Answer A</p><p>Maybe 5? 120 minutes ÷ 25 is 4.8, so round up to 5, but check your calendar.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">Answer B</p><p>4. Four interviews and the three breaks between them take 4 × 25 + 3 × 5 = 115 minutes, and a fifth would need 30 more.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "nist-genai",
+     "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+     "url": "https://doi.org/10.6028/NIST.AI.600-1"
+    }
+   ],
+   "moral": "Judge the reasons, not the tone.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-ct-037",
+   "serial": 179,
+   "concept": "confident-tone",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "ct-037",
+   "kind": "choice",
+   "type": "confident-tone",
+   "style": "compare",
+   "label": "The Confident Tone",
+   "lead": "The situation",
+   "prompt": "You're reading the results of a staff survey on the tools people use, and the percentages add up to more than 100. You asked two AI tools whether something is wrong.",
+   "ask": "Which answer holds up, and why?",
+   "choices": [
+    "B, because it's more cautious.",
+    "Neither: a survey can't have more than one answer per person.",
+    "B: percentages always add to 100%.",
+    "A: when people can pick several answers, each share counts separately, and the total can pass 100%."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "Shares add to 100% only when each person gives exactly one answer. Here people could pick every tool they use, so someone who uses both is counted in both. 70 + 60 = 130, and the 130 − 100 = 30 points over the whole means at least 30% picked both. A, the sure answer, is right; B applies a rule that holds for one-answer questions only.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: spreadsheet · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Our staff survey let people pick every tool they use. 70% picked email and 60% picked chat. That's 130%. Is the survey broken?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">Answer A</p><p>No. People could pick more than one, so the shares can add to more than 100%. In fact, at least 30% must have picked both.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">Answer B</p><p>Possibly. Percentages should add up to 100%, so it's worth asking whoever ran the survey to recheck the numbers.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "nist-genai",
+     "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+     "url": "https://doi.org/10.6028/NIST.AI.600-1"
+    }
+   ],
+   "moral": "Judge the reasons, not the tone.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-ct-038",
+   "serial": 180,
+   "concept": "confident-tone",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "ct-038",
+   "kind": "choice",
+   "type": "confident-tone",
+   "style": "compare",
+   "label": "The Confident Tone",
+   "lead": "The situation",
+   "prompt": "You're printing handouts for a board meeting and asked two AI tools how much paper to load.",
+   "ask": "Which answer holds up, and why?",
+   "choices": [
+    "Neither: double-sided printing can't be counted.",
+    "B: no copy can use half a sheet, so each takes 23, and 12 copies take 276.",
+    "A: 22.5 × 12 is 270.",
+    "A, because it's sure and B isn't."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "45 ÷ 2 = 22.5, and a printer can't use half a sheet: the last page of each copy goes on a sheet of its own, so every copy takes 23. Then 23 × 12 = 276. A's 22.5 × 12 = 270 shares the half sheets between copies, which no printer does, and comes up 6 short.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: meeting notes · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>I need 12 copies of a 45-page report, printed double-sided. How many sheets of paper is that?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">Answer A</p><p>270 sheets. 45 pages double-sided is 22.5 sheets, times 12 copies.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">Answer B</p><p>I think 276: each copy needs 23 sheets, since the 45th page sits on a sheet of its own, and 23 × 12 is 276. Worth a test print.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "nist-genai",
+     "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+     "url": "https://doi.org/10.6028/NIST.AI.600-1"
+    }
+   ],
+   "moral": "Round up for each copy, not just for the total.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-ct-039",
+   "serial": 181,
+   "concept": "confident-tone",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "ct-039",
+   "kind": "choice",
+   "type": "confident-tone",
+   "style": "compare",
+   "label": "The Confident Tone",
+   "lead": "The situation",
+   "prompt": "You're organizing this year's mailing and asked two AI tools how long stuffing the envelopes will take with more helpers.",
+   "ask": "Which answer holds up, and why?",
+   "choices": [
+    "Neither: it can't be estimated.",
+    "B: three times the people takes three times the time.",
+    "B, because it gives an exact figure.",
+    "A: more people share the same work, so the time goes down: 18 person-hours split 9 ways is 2 hours."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "The job is the same size as last year: 3 × 6 = 18 person-hours. Shared among 9 people, that's 18 ÷ 9 = 2 hours. B multiplied by 9 ÷ 3 = 3 when it should have divided: more helpers make the job shorter, not longer. A's hedge about getting started is fair, and its sum is right.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Last year it took 3 of us 6 hours to stuff the mailing envelopes. This year 9 people are helping. How long should it take?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">Answer A</p><p>Roughly 2 hours, if the work splits evenly: 3 people for 6 hours is 18 person-hours, and 18 ÷ 9 is 2. It may run a bit longer while everyone gets started.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">Answer B</p><p>18 hours. Three times as many people means three times the time: 6 × 3.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "nist-genai",
+     "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+     "url": "https://doi.org/10.6028/NIST.AI.600-1"
+    }
+   ],
+   "moral": "More hands, less time; check which way the answer should move.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-so-033",
+   "serial": 182,
+   "concept": "source",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "so-033",
+   "kind": "choice",
+   "type": "source",
+   "style": "check-first",
+   "label": "The Source",
+   "lead": "The situation",
+   "prompt": "You're writing a note to the building committee about a new parking fee, and an AI gave you a survey figure for it.",
+   "ask": "What would you check first?",
+   "choices": [
+    "Nothing; a survey is a survey.",
+    "The exact question tenants were asked: wording can change answers a lot, and a question like \"Do you agree the fee will fund badly needed repairs?\" invites a yes.",
+    "Whether the forum has a logo.",
+    "Whether 82% is a round enough number to quote."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "A survey's figure is an answer to a particular question, and you need to see the question. Pew Research Center's guide to writing survey questions says, \"Even small wording differences can substantially affect the answers people provide,\" and that people are more likely to agree with agree-or-disagree statements, so it recommends a choice between alternatives instead. Find the survey and read the question before you quote the 82%.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Give me a figure, with its source, on whether tenants support the new parking fee.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>A survey by the Larkmoor Tenants' Forum found that 82% of tenants support the parking fee.</p></div></div>"
+   },
+   "invented": [
+    "Larkmoor Tenants' Forum"
+   ],
+   "sources": [
+    {
+     "id": "pew-question-wording",
+     "citation": "Pew Research Center. \"Writing Survey Questions.\" Methods page, May 26, 2021.",
+     "url": "https://www.pewresearch.org/writing-survey-questions/"
+    },
+    {
+     "id": "caulfield-sift",
+     "citation": "Caulfield, M. \"SIFT (The Four Moves).\" Hapgood, June 19, 2019.",
+     "url": "https://hapgood.us/2019/06/19/sift-the-four-moves/"
+    }
+   ],
+   "moral": "A survey figure means only as much as the question asked.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-so-034",
+   "serial": 183,
+   "concept": "source",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "so-034",
+   "kind": "choice",
+   "type": "source",
+   "style": "spot-the-flaw",
+   "label": "The Source",
+   "lead": "The situation",
+   "prompt": "An AI gave you a quote from a company's annual report for your slide on four-day weeks. You found the report. The full sentence reads: \"The four-day week was a complete success in one of our six offices; in the other five, we returned to five days.\"",
+   "ask": "What's wrong with the AI's answer?",
+   "choices": [
+    "Quotes from annual reports can't be used on slides.",
+    "The quote stops halfway through the sentence: the report says it worked in one office of six and the other five went back to five days.",
+    "Nothing; every word in the quote is in the report.",
+    "The quote should have said \"a success\", not \"a complete success\"."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "Every word in the quote is in the report, and the quote still says the opposite of the report. Cut where it is, it turns a one-office result into a company-wide success. SIFT's fourth move is to trace claims, quotes and media back to the original context, and here the original context is the rest of the same sentence.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: presentation · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Give me a quote from a company that tried a four-day week, with the source.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Tarrowby Freight's annual report says: &quot;The four-day week was a complete success.&quot;</p></div></div>"
+   },
+   "invented": [
+    "Tarrowby Freight"
+   ],
+   "sources": [
+    {
+     "id": "caulfield-sift",
+     "citation": "Caulfield, M. \"SIFT (The Four Moves).\" Hapgood, June 19, 2019.",
+     "url": "https://hapgood.us/2019/06/19/sift-the-four-moves/"
+    },
+    {
+     "id": "nist-genai",
+     "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+     "url": "https://doi.org/10.6028/NIST.AI.600-1"
+    }
+   ],
+   "moral": "Read the whole sentence the quote came from.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-so-035",
+   "serial": 184,
+   "concept": "source",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "so-035",
+   "kind": "choice",
+   "type": "source",
+   "style": "spot-the-flaw",
+   "label": "The Source",
+   "lead": "The situation",
+   "prompt": "An AI cited an article for your note about a rule change at the city's parking garages. You looked it up: it's on The Quillmarsh Prattler, whose About page says it publishes \"satire and made-up news, for laughs.\"",
+   "ask": "What's wrong with the AI's answer?",
+   "choices": [
+    "The article is too short to be a source.",
+    "Nothing; it's a published article.",
+    "The source is a satire site that says it makes up news: it was written to entertain, not inform, so check the city's own announcement.",
+    "Satire sites are fine to cite if the story is funny."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "The site exists, and it says on its own About page that its stories are made up. The CRAAP test from CSU Chico's Meriam Library asks, \"What is the purpose of the information? Is it to inform, teach, sell, entertain or persuade?\" A joke article answers \"entertain\". Parking rules come from the city; look for its notice before telling anyone to watch how they park.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Find a source on the city's new rules for the downtown parking garages.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>According to The Quillmarsh Prattler, the city will charge drivers by the minute starting next month, with a fee for parking crooked.</p></div></div>"
+   },
+   "invented": [
+    "The Quillmarsh Prattler"
+   ],
+   "sources": [
+    {
+     "id": "craap-test",
+     "citation": "Meriam Library, California State University, Chico. \"Evaluating Information: Applying the CRAAP Test.\" PDF, dated 9/17/10.",
+     "url": "https://library.csuchico.edu/sites/default/files/craap-test.pdf"
+    },
+    {
+     "id": "caulfield-sift",
+     "citation": "Caulfield, M. \"SIFT (The Four Moves).\" Hapgood, June 19, 2019.",
+     "url": "https://hapgood.us/2019/06/19/sift-the-four-moves/"
+    }
+   ],
+   "moral": "Ask what a source is for before you use what it says.",
+   "review": "draft",
+   "puzzleVersion": 2
+  },
+  {
+   "id": "cf-u-so-036",
+   "serial": 185,
+   "concept": "source",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "so-036",
+   "kind": "choice",
+   "type": "source",
+   "style": "spot-the-flaw",
+   "label": "The Source",
+   "lead": "The situation",
+   "prompt": "An AI gave you a study for the wellness newsletter. You found it: over five years, 2 in 100 people who didn't do a daily balance routine had a bad fall, against 1 in 100 who did.",
+   "ask": "What's wrong with the AI's answer?",
+   "choices": [
+    "It should have said the risk went down by 2%.",
+    "The study must be wrong, since nothing halves a risk.",
+    "Nothing; half is half.",
+    "\"In half\" is true and leaves out how small the risk was: 2 in 100 became 1 in 100, a difference of 1 person in 100 over five years."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "Both ways of putting it are true, and only one shows the size. Going from 2 in 100 to 1 in 100 is a relative drop of 50% and an absolute drop of 1 in 100. A Center for Health Journalism guide to reporting risk works through the same numbers (a risk falling from 2% to 1% \"halves\" it) and advises asking \"of what?\" whenever you hear a big percent. Give readers the before-and-after numbers, and let them judge \"huge\".",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Find a study on whether a daily balance routine prevents falls in older adults.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Brennholt and Castellan-Moye (2023) found that the routine cuts the risk of a fall in half, a huge benefit everyone over 60 should know about.</p></div></div>"
+   },
+   "invented": [
+    "Brennholt",
+    "Castellan-Moye"
+   ],
+   "sources": [
+    {
+     "id": "chj-relative-risk",
+     "citation": "Victory, J. \"Reporting the Findings: Absolute vs. Relative Risk.\" Center for Health Journalism (USC Annenberg), January 12, 2017.",
+     "url": "https://centerforhealthjournalism.org/our-work/insights/reporting-findings-absolute-vs-relative-risk"
+    },
+    {
+     "id": "caulfield-sift",
+     "citation": "Caulfield, M. \"SIFT (The Four Moves).\" Hapgood, June 19, 2019.",
+     "url": "https://hapgood.us/2019/06/19/sift-the-four-moves/"
+    }
+   ],
+   "moral": "Ask \"half of what?\" before you're impressed.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-so-037",
+   "serial": 186,
+   "concept": "source",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "so-037",
+   "kind": "choice",
+   "type": "source",
+   "style": "spot-the-flaw",
+   "label": "The Source",
+   "lead": "The situation",
+   "prompt": "You're choosing a standing desk for the office and asked an AI what reviewers think of one model.",
+   "ask": "What's wrong with the AI's answer?",
+   "choices": [
+    "It should have just given the 4.9 stars.",
+    "It should have said all online reviews are fake.",
+    "It's wrong to mention when the reviews were posted.",
+    "Nothing; it gives the rating and the warning signs behind it, a burst of reviews and one-review accounts, and says where to look next."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "This answer holds up. The FTC's advice on online reviews says to \"watch for a burst of reviews over a short period of time,\" to check whether a reviewer \"has created an account just to write one review for one product,\" and to look at \"a variety of sources, including well-known websites that have trustworthy and impartial expert reviews.\" The answer does all three. A star rating is a source too, and this one came with its warning label.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: shopping · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>What do reviews say about the Hollowmere Rise standing desk?</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>It averages 4.9 stars from about 2,000 reviews on its store page, but about 1,500 of them were posted in a single week, many from accounts with no other reviews. That's a pattern the FTC says to watch for. I'd look at independent expert reviews before relying on the stars.</p></div></div>"
+   },
+   "invented": [
+    "Hollowmere Rise"
+   ],
+   "sources": [
+    {
+     "id": "ftc-online-reviews",
+     "citation": "Federal Trade Commission, Consumer Advice. \"How To Evaluate Online Reviews.\" October 2022.",
+     "url": "https://consumer.ftc.gov/articles/how-evaluate-online-reviews"
+    }
+   ],
+   "moral": "A rating is worth checking for where it came from, too.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-so-038",
+   "serial": 187,
+   "concept": "source",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "so-038",
+   "kind": "choice",
+   "type": "source",
+   "style": "check-first",
+   "label": "The Source",
+   "lead": "The situation",
+   "prompt": "You're answering a new hire's question about paid holidays, and an AI gave you a rule with an official-looking source.",
+   "ask": "What would you check first?",
+   "choices": [
+    "Nothing; a government website is an official source.",
+    "Whether 28 days sounds generous.",
+    "Whether the page is written in plain language.",
+    "Which country's government the page belongs to: a rule from one country's law doesn't apply to employees somewhere else."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "An official page is official for its own country. The CRAAP test's relevance questions ask, \"Does the information relate to your topic or answer your question?\" and \"Who is the intended audience?\" A national rule written for workers in one country answers a different question from the one your new hire asked. Open the page, see whose government it is, and find the rule that applies where your staff work.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>How many days of paid vacation are employees entitled to by law? Give me the source.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>By law, every full-time employee gets at least 28 days of paid vacation a year. Source: the Holiday Entitlement page at rights.gov.example, a national government site.</p></div></div>"
+   },
+   "invented": [
+    "rights.gov.example"
+   ],
+   "sources": [
+    {
+     "id": "craap-test",
+     "citation": "Meriam Library, California State University, Chico. \"Evaluating Information: Applying the CRAAP Test.\" PDF, dated 9/17/10.",
+     "url": "https://library.csuchico.edu/sites/default/files/craap-test.pdf"
+    },
+    {
+     "id": "caulfield-sift",
+     "citation": "Caulfield, M. \"SIFT (The Four Moves).\" Hapgood, June 19, 2019.",
+     "url": "https://hapgood.us/2019/06/19/sift-the-four-moves/"
+    }
+   ],
+   "moral": "Check who a source was written for.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-so-039",
+   "serial": 188,
+   "concept": "source",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "so-039",
+   "kind": "choice",
+   "type": "source",
+   "style": "spot-the-flaw",
+   "label": "The Source",
+   "lead": "The situation",
+   "prompt": "An AI cited a news article for your proposal to buy new office chairs. You found it on a news site: at the top, in small gray type, it says \"Sponsored content from Corvale Seating,\" and the article recommends Corvale's chairs.",
+   "ask": "What's wrong with the AI's answer?",
+   "choices": [
+    "It's an ad written to look like an article, labeled as paid for by the company it recommends; it isn't independent.",
+    "Nothing; it appeared on a news site.",
+    "The article is fine as long as it has photos of the chairs.",
+    "News sites never review chairs."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "Where an article appears doesn't make it the site's own reporting. The FTC's guide to native advertising starts from \"a basic truth-in-advertising principle\": \"it's deceptive to mislead consumers about the commercial nature of content.\" Paid content made to look like news is common, and the small label is the clue. A chair company praising its own chairs is an ad, whatever site it runs on.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: presentation · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Find an independent article on which office chairs reduce back pain.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>An article on a national news site recommends Corvale Seating's chairs as the best for back pain.</p></div></div>"
+   },
+   "invented": [
+    "Corvale Seating"
+   ],
+   "sources": [
+    {
+     "id": "ftc-native-ads",
+     "citation": "Federal Trade Commission. \"Native Advertising: A Guide for Businesses.\" December 2015.",
+     "url": "https://www.ftc.gov/business-guidance/resources/native-advertising-guide-businesses"
+    },
+    {
+     "id": "caulfield-sift",
+     "citation": "Caulfield, M. \"SIFT (The Four Moves).\" Hapgood, June 19, 2019.",
+     "url": "https://hapgood.us/2019/06/19/sift-the-four-moves/"
+    }
+   ],
+   "moral": "Check whether an article is an ad.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-so-040",
+   "serial": 189,
+   "concept": "source",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "so-040",
+   "kind": "choice",
+   "type": "source",
+   "style": "check-first",
+   "label": "The Source",
+   "lead": "The situation",
+   "prompt": "You're preparing a slide on a proposed change to the town's recycling pickup, and an AI gave you a poll result.",
+   "ask": "What would you check first?",
+   "choices": [
+    "Whether the newspaper has a print edition.",
+    "How the people in the poll were chosen: a website poll counts whoever clicked, not a random sample of residents.",
+    "Nothing; a newspaper ran the poll.",
+    "Whether 74% is more than half."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "\"Residents\" is a claim about who answered. Pew Research Center explains that in opt-in polls, \"people are not selected randomly but are instead recruited from a variety of online sources like banner ads or social media,\" while its own panel uses random sampling so that \"nearly all U.S. adults have a chance of selection,\" and it warns that opt-in polls \"can produce misleading results.\" A poll anyone can click on is even looser. Find out how people got into the poll before you put \"residents\" on the slide.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: presentation · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Give me a figure, with a source, on what residents think of switching to every-other-week recycling pickup.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>A poll on the Brindlecombe Gazette's website found that 74% of residents oppose the switch.</p></div></div>"
+   },
+   "invented": [
+    "Brindlecombe Gazette"
+   ],
+   "sources": [
+    {
+     "id": "pew-opt-in-polls",
+     "citation": "Mercer, A., Kennedy, C. and Keeter, S. \"Online Opt-in Polls Can Produce Misleading Results, Especially for Young People and Hispanic Adults.\" Pew Research Center, March 5, 2024.",
+     "url": "https://www.pewresearch.org/short-reads/2024/03/05/online-opt-in-polls-can-produce-misleading-results-especially-for-young-people-and-hispanic-adults/"
+    },
+    {
+     "id": "caulfield-sift",
+     "citation": "Caulfield, M. \"SIFT (The Four Moves).\" Hapgood, June 19, 2019.",
+     "url": "https://hapgood.us/2019/06/19/sift-the-four-moves/"
+    }
+   ],
+   "moral": "Ask how the people in a poll were chosen.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-su-033",
+   "serial": 190,
+   "concept": "summary",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "su-033",
+   "kind": "choice",
+   "type": "summary",
+   "style": "spot-the-flaw",
+   "label": "The Summary",
+   "lead": "The situation",
+   "prompt": "You missed the planning meeting and asked an AI to summarize the action items.",
+   "ask": "What's wrong with the AI's answer?",
+   "choices": [
+    "It should say the slides are due Monday.",
+    "The workshop is in April, not March.",
+    "It swaps who does what: the office manager books the room, and the design lead sends the slides.",
+    "Nothing; both tasks and the deadline are there."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "Both tasks and the deadline survive, attached to the wrong people. The notes give the room to the office manager and the slides to the design lead; the summary trades them. Each of them could read it, see someone else's job, and wait, and Friday would arrive with no room and no slides. In a list of action items, check the names as well as the tasks.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: meeting notes · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Summarize the action items in one line.</p></div><div class=\"cf-given\"><p class=\"cf-label\">The text it was given</p><p>Action items: the office manager will book the room for the March workshop. The design lead will send the slides by Friday.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>The design lead books the room for the March workshop, and the office manager sends the slides by Friday.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "caulfield-sift",
+     "citation": "Caulfield, M. \"SIFT (The Four Moves).\" Hapgood, June 19, 2019.",
+     "url": "https://hapgood.us/2019/06/19/sift-the-four-moves/"
+    },
+    {
+     "id": "nist-genai",
+     "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+     "url": "https://doi.org/10.6028/NIST.AI.600-1"
+    }
+   ],
+   "moral": "Check who's doing each task, not only what the tasks are.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-su-034",
+   "serial": 191,
+   "concept": "summary",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "su-034",
+   "kind": "choice",
+   "type": "summary",
+   "style": "spot-the-flaw",
+   "label": "The Summary",
+   "lead": "The situation",
+   "prompt": "You asked an AI to summarize the holiday deliveries for the operations update.",
+   "ask": "What's wrong with the AI's answer?",
+   "choices": [
+    "It should say all five were late.",
+    "It flips the count: three of the five met the deadline, so most were on time, and the two late ones were a day late.",
+    "The deadline was in November.",
+    "Nothing; two late vendors is most of them."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "Three of five is most of them, and they were on time. The summary turns the minority into \"most\" and drops how late the other two were: a day. Read the way it's written, the update could lead someone to replace vendors who did fine. When a summary says \"most\" or \"few\", count it against the source.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Summarize how our delivery vendors did in one line.</p></div><div class=\"cf-given\"><p class=\"cf-label\">The text it was given</p><p>Of our five delivery vendors, three met the December deadline. Two were a day late.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Most of our delivery vendors missed the December deadline.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "caulfield-sift",
+     "citation": "Caulfield, M. \"SIFT (The Four Moves).\" Hapgood, June 19, 2019.",
+     "url": "https://hapgood.us/2019/06/19/sift-the-four-moves/"
+    },
+    {
+     "id": "nist-genai",
+     "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+     "url": "https://doi.org/10.6028/NIST.AI.600-1"
+    }
+   ],
+   "moral": "Count \"most\" against the source.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-su-035",
+   "serial": 192,
+   "concept": "summary",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "su-035",
+   "kind": "choice",
+   "type": "summary",
+   "style": "spot-the-flaw",
+   "label": "The Summary",
+   "lead": "The situation",
+   "prompt": "You asked an AI to turn the customer-service report into a line for the leadership update.",
+   "ask": "What's wrong with the AI's answer?",
+   "choices": [
+    "The 40% is of complaints, not customers: 100 billing complaints from 10,000 customers is about 1% of customers.",
+    "It should say 250% of customers complained.",
+    "Nothing; 40% is the figure in the report.",
+    "The figure should be 60%, the complaints that weren't about billing."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "The number is right and the whole is wrong. 40% of the 250 complaints is 250 × 0.4 = 100 billing complaints. Out of 10,000 customers, that's 100 ÷ 10,000 = 1%. The summary makes a small problem look forty times bigger. A percent always belongs to some group; check which one.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: presentation · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Summarize the billing complaints in one sentence.</p></div><div class=\"cf-given\"><p class=\"cf-label\">The text it was given</p><p>This year we received 250 complaints from our 10,000 customers. 40% of the complaints were about billing.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>40% of our customers complained about billing this year.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "caulfield-sift",
+     "citation": "Caulfield, M. \"SIFT (The Four Moves).\" Hapgood, June 19, 2019.",
+     "url": "https://hapgood.us/2019/06/19/sift-the-four-moves/"
+    },
+    {
+     "id": "nist-genai",
+     "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+     "url": "https://doi.org/10.6028/NIST.AI.600-1"
+    }
+   ],
+   "moral": "Check what a percent is a percent of.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-su-036",
+   "serial": 193,
+   "concept": "summary",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "su-036",
+   "kind": "choice",
+   "type": "summary",
+   "style": "spot-the-flaw",
+   "label": "The Summary",
+   "lead": "The situation",
+   "prompt": "You asked an AI to turn an HR notice into a line for the all-staff newsletter.",
+   "ask": "What's wrong with the AI's answer?",
+   "choices": [
+    "It starts in March, not February.",
+    "It should say Mondays.",
+    "Nothing; the summary is accurate.",
+    "It drops who it applies to: only north office staff get Fridays at home; the south office keeps its schedule for now."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "The change, the day and the month are right; the people it covers are missing. In an all-staff newsletter, \"staff may work from home on Fridays\" reads as everyone, and the south office would find out on a Friday that it doesn't apply to them. Check whom a rule applies to as well as what it says.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Summarize this notice in one line for the newsletter.</p></div><div class=\"cf-given\"><p class=\"cf-label\">The text it was given</p><p>Starting in February, staff in the north office may work from home on Fridays. The south office keeps its current schedule while its renovation finishes.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Starting in February, staff may work from home on Fridays.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "caulfield-sift",
+     "citation": "Caulfield, M. \"SIFT (The Four Moves).\" Hapgood, June 19, 2019.",
+     "url": "https://hapgood.us/2019/06/19/sift-the-four-moves/"
+    },
+    {
+     "id": "nist-genai",
+     "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+     "url": "https://doi.org/10.6028/NIST.AI.600-1"
+    }
+   ],
+   "moral": "Check whom a rule applies to.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-su-037",
+   "serial": 194,
+   "concept": "summary",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "su-037",
+   "kind": "choice",
+   "type": "summary",
+   "style": "spot-the-flaw",
+   "label": "The Summary",
+   "lead": "The situation",
+   "prompt": "You're deciding whether to keep the copier service and asked an AI to summarize the contract's end date.",
+   "ask": "What's wrong with the AI's answer?",
+   "choices": [
+    "Nothing; March 31 is the date in the contract.",
+    "It should say the rate goes up at renewal.",
+    "It drops the automatic renewal: unless you cancel in writing at least 60 days before, it runs another year.",
+    "It ends April 30, not March 31."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "March 31 is when the current term ends, and the contract doesn't stop there by itself. It renews for a year unless someone cancels in writing at least 60 days before, which means late January. Someone who reads \"ends March 31\" and waits for it to lapse would be signed up for another year. Short answers drop conditions first.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: contract · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>When does our copier service contract end? Keep it short.</p></div><div class=\"cf-given\"><p class=\"cf-label\">The text it was given</p><p>The service contract runs through March 31. It renews automatically for another year at the current rate unless either side cancels in writing at least 60 days before it ends.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>The service contract ends March 31.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "caulfield-sift",
+     "citation": "Caulfield, M. \"SIFT (The Four Moves).\" Hapgood, June 19, 2019.",
+     "url": "https://hapgood.us/2019/06/19/sift-the-four-moves/"
+    },
+    {
+     "id": "nist-genai",
+     "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+     "url": "https://doi.org/10.6028/NIST.AI.600-1"
+    }
+   ],
+   "moral": "An end date with an automatic renewal isn't an end date.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-su-038",
+   "serial": 195,
+   "concept": "summary",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "su-038",
+   "kind": "choice",
+   "type": "summary",
+   "style": "spot-the-flaw",
+   "label": "The Summary",
+   "lead": "The situation",
+   "prompt": "You asked an AI to turn a facilities notice into one line for the team chat.",
+   "ask": "What's wrong with the AI's answer?",
+   "choices": [
+    "It leaves out why the garage is closed.",
+    "Nothing; it keeps the date, the hours, where to park, that it's free and the towing warning.",
+    "The garage reopens at 7 p.m., not 5 p.m.",
+    "It should say the north lot costs extra."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "Read against the notice, every part is there: Saturday, June 14, 7 a.m. to 5 p.m., the reason, free parking in the north lot, and towing for cars left after 7 a.m. Checking a summary means reading it against the original, and sometimes the two agree.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Summarize this notice in one line for the team.</p></div><div class=\"cf-given\"><p class=\"cf-label\">The text it was given</p><p>The parking garage will be closed for repaving on Saturday, June 14, from 7 a.m. to 5 p.m. Staff working that day can park in the north lot at no charge. Cars left in the garage after 7 a.m. will be towed.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>The garage is closed for repaving Saturday, June 14, 7 a.m. to 5 p.m.; park free in the north lot, and move your car out by 7 a.m. or it will be towed.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "caulfield-sift",
+     "citation": "Caulfield, M. \"SIFT (The Four Moves).\" Hapgood, June 19, 2019.",
+     "url": "https://hapgood.us/2019/06/19/sift-the-four-moves/"
+    },
+    {
+     "id": "mit-sloan-wrong",
+     "citation": "MIT Sloan Teaching & Learning Technologies. \"When AI Gets It Wrong: Addressing AI Hallucinations and Bias.\"",
+     "url": "https://mitsloanedtech.mit.edu/ai/basics/addressing-ai-hallucinations-and-bias/"
+    }
+   ],
+   "moral": "A careful check can end with \"it's right.\"",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-su-039",
+   "serial": 196,
+   "concept": "summary",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "su-039",
+   "kind": "choice",
+   "type": "summary",
+   "style": "check-first",
+   "label": "The Summary",
+   "lead": "The situation",
+   "prompt": "You asked an AI to summarize the first-quarter sales for a board member who's new to the company.",
+   "ask": "What would you check first?",
+   "choices": [
+    "Nothing; Q1 is always January through March.",
+    "Whether 5% growth is good for the industry.",
+    "Whether the figure includes sales tax.",
+    "Which months Q1 covers: the fiscal year starts July 1, so Q1 is July through September, not January through March."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "The figures are right, and the months are the summary's guess. \"Q1\" means the first quarter of whatever year the company counts by, and this one starts its fiscal year on July 1, so Q1 is July, August and September. A board member comparing it with January-to-March numbers would be comparing different seasons. Check what calendar a quarter belongs to.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: spreadsheet · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Summarize first-quarter sales in one sentence.</p></div><div class=\"cf-given\"><p class=\"cf-label\">The text it was given</p><p>Our fiscal year starts July 1. Q1 sales were $210,000, up 5% from Q1 last year.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Sales from January through March were $210,000, up 5% from a year earlier.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "caulfield-sift",
+     "citation": "Caulfield, M. \"SIFT (The Four Moves).\" Hapgood, June 19, 2019.",
+     "url": "https://hapgood.us/2019/06/19/sift-the-four-moves/"
+    },
+    {
+     "id": "nist-genai",
+     "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+     "url": "https://doi.org/10.6028/NIST.AI.600-1"
+    }
+   ],
+   "moral": "A quarter belongs to a year; check which year.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-su-040",
+   "serial": 197,
+   "concept": "summary",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "su-040",
+   "kind": "choice",
+   "type": "summary",
+   "style": "check-first",
+   "label": "The Summary",
+   "lead": "The situation",
+   "prompt": "A colleague forwarded a policy document, and you asked an AI to summarize it for your team.",
+   "ask": "What would you check first?",
+   "choices": [
+    "Nothing; the date and amount match the document.",
+    "Whether the policy starts on a weekday.",
+    "Whether the policy is final: the document is a draft, not yet approved, so the date and the amount could still change.",
+    "Whether $50 covers most internet bills."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "The summary copies the policy correctly and leaves off its status. The first words of the document say it's a draft for discussion, not yet approved. A team told they \"can expense\" internet from April 1 might start submitting claims for a rule that doesn't exist yet. Read the header before the body: a draft isn't a decision.",
+   "scene": {
+    "html": "<div class=\"cf-exchange\"><p class=\"cf-tag\">Illustration: email · an invented task and AI answer</p><div class=\"cf-task\"><p class=\"cf-label\">The task</p><p>Summarize the new internet policy in one line for my team.</p></div><div class=\"cf-given\"><p class=\"cf-label\">The text it was given</p><p>DRAFT for discussion at the March 3 meeting, not yet approved: Starting April 1, staff may expense home internet up to $50 a month.</p></div><div class=\"cf-answer\"><p class=\"cf-label\">The AI's answer</p><p>Starting April 1, staff can expense home internet up to $50 a month.</p></div></div>"
+   },
+   "sources": [
+    {
+     "id": "caulfield-sift",
+     "citation": "Caulfield, M. \"SIFT (The Four Moves).\" Hapgood, June 19, 2019.",
+     "url": "https://hapgood.us/2019/06/19/sift-the-four-moves/"
+    },
+    {
+     "id": "nist-genai",
+     "citation": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, NIST AI 600-1. July 2024.",
+     "url": "https://doi.org/10.6028/NIST.AI.600-1"
+    }
+   ],
+   "moral": "Check whether the document is final.",
+   "review": "draft",
+   "puzzleVersion": 1
   }
  ]
 };

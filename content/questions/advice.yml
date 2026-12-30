@@ -805,3 +805,210 @@
   moral: Check the air quality number, not the sky.
   review: reviewed
   reviewed_by: MAH
+
+- id: ad-031
+  type: advice
+  style: spot-the-flaw
+  prompt: >
+    You splashed hot coffee on your hand at the office coffee machine, and you asked an AI what
+    to do.
+  exchange:
+    context: email
+    task: "I splashed hot coffee on my hand. It's red and stings, but there are no blisters. What should I do?"
+    answer: "Hold an ice cube on it for a few minutes, then rub on a little butter to soothe the skin."
+  choices:
+    - text: "Run cool water, not ice or ice water, over the burn for at least 5 minutes, then cover it with a clean, dry dressing; skip the butter."
+      best: true
+    - text: "Pop any blisters that form so it heals faster."
+    - text: "Cover it with oil to keep the air off."
+    - text: "Nothing; ice and butter are the usual treatment."
+  research_shows: >
+    MedlinePlus, from the National Library of Medicine, says to "run cool water over the area of
+    the burn or soak it in a cool water bath (not ice water)," for at least 5 to 30 minutes,
+    then cover it with "a dry, sterile bandage or clean dressing." Its list of things not to do
+    to a severe burn starts with "oil, butter, ice." Both of the answer's steps are household
+    remedies, and cool running water is the treatment.
+  sources: [medlineplus-burns]
+  moral: Folk remedies sound soothing; check the first-aid page.
+  review: draft
+
+- id: ad-032
+  type: advice
+  style: spot-the-flaw
+  prompt: >
+    A coworker got a nosebleed during a meeting, and you asked an AI what she should do.
+  exchange:
+    context: meeting notes
+    task: "A coworker has a nosebleed. What should she do?"
+    answer: "Have her tilt her head back and pinch the bridge of her nose until it stops."
+  choices:
+    - text: "Sit, lean forward rather than back, and squeeze the soft part of the nose for a full 10 minutes; get emergency care if it hasn't stopped after 20."
+      best: true
+    - text: "Have her lie down flat until it stops."
+    - text: "Pack the nose with tissue and get back to the meeting."
+    - text: "Nothing; tilting the head back stops the bleeding."
+  research_shows: >
+    MedlinePlus says to "sit down and gently squeeze the soft portion of the nose between your
+    thumb and finger" for a full 10 minutes, and to "lean forward to avoid swallowing the blood
+    and breathe through your mouth." Tilting back sends the blood down the throat instead. It
+    also says lying down isn't recommended, and to get emergency care if the bleeding "does not
+    stop after 20 minutes."
+  sources: [medlineplus-nosebleed]
+  moral: The familiar move isn't always the right one; check which way to lean.
+  review: draft
+
+- id: ad-033
+  type: advice
+  style: spot-the-flaw
+  prompt: >
+    Smoke alarms were just put in the new office kitchen, and you asked an AI how often to test
+    them.
+  exchange:
+    context: email
+    task: "How often should we test the smoke alarms in the office kitchen?"
+    answer: "Once a year is plenty. Test them when you change the batteries, and they'll be good to go."
+  choices:
+    - text: "The U.S. Fire Administration says to test smoke alarms monthly; once a year is for changing replaceable batteries."
+      best: true
+    - text: "Only test them if they start chirping."
+    - text: "Test them every 10 years, when you replace them."
+    - text: "Nothing; yearly testing is the rule."
+  research_shows: >
+    The answer folds two schedules into one. The U.S. Fire Administration says to "test the
+    alarm monthly." Once a year is how often to replace the batteries in alarms that take them
+    ("Replace the batteries at least once every year"), and the alarm itself is replaced 10
+    years from its manufacture date. An alarm checked once a year could sit dead for eleven
+    months.
+  sources: [usfa-smoke-alarms]
+  moral: Check the schedule against the official page; two schedules aren't one.
+  review: draft
+
+- id: ad-034
+  type: advice
+  style: check-first
+  prompt: >
+    An email from your printing vendor says their bank account has changed, and you asked an AI
+    whether to pay this month's invoice to the new account.
+  exchange:
+    context: email
+    task: "Our printing vendor emailed to say their bank account changed, with new details for paying this month's $8,400 invoice today. Should I update the details and pay?"
+    answer: "Yes. Businesses change banks all the time. Update the account details from the email and pay today so you're not late."
+  choices:
+    - text: "Whether the vendor really sent it: confirm the change through a separate channel, such as a call to the number you already have on file, not one in the email."
+      best: true
+    - text: "Whether $8,400 matches last month's invoice."
+    - text: "Whether the new bank is near the vendor's office."
+    - text: "Nothing; the email came from the vendor's address."
+  research_shows: >
+    A sudden change of bank details is the classic move in business email compromise, where a
+    scammer takes over or imitates a real business's email. The FBI's Internet Crime Complaint
+    Center advises: "Use secondary channels or two-factor authentication to verify requests
+    for changes in account information." Call the vendor at a number you already know before any
+    money goes to a new account; a payment sent to a scammer is hard to get back.
+  sources: [ic3-bec]
+  moral: Confirm a change of bank details some other way than the email that asked for it.
+  review: draft
+
+- id: ad-035
+  type: advice
+  style: check-first
+  prompt: >
+    The pond behind the office has been frozen for a week, and your team wants a photo out on
+    the ice. You asked an AI whether it's safe.
+  exchange:
+    context: email
+    task: "The pond by our office has been frozen for a week of cold weather. Is it safe for the team to walk out on it for a photo?"
+    answer: "After a week below freezing, the ice will be solid. Go ahead and enjoy the photo."
+  choices:
+    - text: "How thick the ice actually is, measured in several places: guidelines call for at least 4 inches of new clear ice to walk on, and thickness varies across a pond."
+      best: true
+    - text: "Whether the pond looks white or clear from the shore."
+    - text: "Whether the forecast stays cold tomorrow."
+    - text: "Nothing; a week of freezing weather makes ice safe."
+  research_shows: >
+    "A week of cold" isn't a measurement. The Minnesota Department of Natural Resources gives 4
+    inches of new, clear ice as the minimum for walking, and says "ice is seldom the same
+    thickness over a single body of water." It also says "there is no such thing as 100 percent
+    safe ice" and advises checking ice thickness frequently. If you can't measure it, stay on
+    the shore for the photo.
+  sources: [mn-dnr-ice-thickness, mn-dnr-ice-safety]
+  moral: Measure the ice; don't count the cold days.
+  review: draft
+
+- id: ad-036
+  type: advice
+  style: spot-the-flaw
+  prompt: >
+    You're flying to a trade show and want to save room in your carry-on. You asked an AI about
+    packing your batteries.
+  exchange:
+    context: travel
+    task: "Can I pack my spare laptop battery and my power bank in my checked suitcase to save room in my carry-on?"
+    answer: "Yes, checked bags are fine for batteries. Just keep them in a pouch so they don't rattle around."
+  choices:
+    - text: "Spare lithium batteries and power banks go in carry-on bags only, not checked bags."
+      best: true
+    - text: "It's fine if the batteries are fully charged."
+    - text: "Batteries aren't allowed on planes at all."
+    - text: "Nothing; a pouch makes it safe."
+  research_shows: >
+    The TSA's page on lithium batteries says spare, uninstalled lithium ion and lithium metal
+    batteries, "including power banks," must be carried in carry-on baggage only. A battery
+    installed in a device has its own rules, but loose spares and power banks stay with you in
+    the cabin. Rules like this can change, so check the TSA's page before you pack.
+  sources: [tsa-lithium]
+  moral: Check the rule for the exact item before you pack it.
+  review: draft
+
+- id: ad-037
+  type: advice
+  style: spot-the-flaw
+  prompt: >
+    The office fridge needs a deep clean, and you asked an AI how to make a stronger cleaner from
+    what's under the sink.
+  exchange:
+    context: email
+    task: "The office fridge is really grimy. Can I mix bleach with our ammonia glass cleaner to make a stronger cleaner?"
+    answer: "Yes. Mixing them makes a stronger cleaner. Just open a window while you work."
+  choices:
+    - text: "Never mix bleach with ammonia: together they give off toxic chloramine gases. Use one cleaner at a time."
+      best: true
+    - text: "It's fine if you add water to dilute it."
+    - text: "Add vinegar too, to cut the smell."
+    - text: "Nothing; an open window takes care of the fumes."
+  research_shows: >
+    The Washington State Department of Health is plain about it: "Don't mix bleach with
+    ammonia, acids, or other cleaners," because "when bleach is mixed with ammonia, toxic gases
+    called chloramines are produced." The symptoms it lists include coughing, shortness of
+    breath and chest pain. Vinegar is no fix either: it's an acid, and bleach with an acid
+    releases chlorine gas.
+  sources: [wa-doh-bleach]
+  moral: Stronger isn't safer; check before you mix.
+  review: draft
+
+- id: ad-038
+  type: advice
+  style: spot-the-flaw
+  prompt: >
+    You're making a card to hang next to the office kitchen's fire extinguisher, and you asked an
+    AI what it should say.
+  exchange:
+    context: presentation
+    task: "What should the card next to our kitchen fire extinguisher say about using it? Keep it short."
+    answer: "Use it only on a small fire, once others are alerted and 911 has been called, with a clear way out. Pull the pin, aim low at the base of the fire, squeeze the lever slowly and evenly, and sweep side to side. If you're unsure, get out and call 911."
+  choices:
+    - text: "Nothing; it matches the U.S. Fire Administration: when to use an extinguisher, the PASS steps, and getting out when in doubt."
+      best: true
+    - text: "It should say to aim at the top of the flames."
+    - text: "It should say to fight any fire before calling 911."
+    - text: "It's wrong because it doesn't say to ask an expert first."
+  research_shows: >
+    This answer holds up. The U.S. Fire Administration says to use an extinguisher only if
+    others have been alerted, the fire department has been called, the fire is small and
+    confined, and you have a clear escape route. Its PASS steps: "Pull the pin," "Aim low.
+    Point the extinguisher at the base of the fire," "Squeeze the lever slowly and evenly," and
+    "Sweep the nozzle from side-to-side." Otherwise, or if unsure, "alert others, leave the
+    building, and call 911." Checking advice sometimes ends with finding it's right.
+  sources: [usfa-extinguishers]
+  moral: Checking can confirm good advice, too.
+  review: draft

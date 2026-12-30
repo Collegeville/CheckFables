@@ -443,7 +443,10 @@
     topic require current information, or will older sources work as well?" Authority: "Who is
     the author/publisher/source/sponsor?" "What are the author's credentials or organizational
     affiliations?" "Is the author qualified to write on the topic?" Purpose: "Is it to inform,
-    teach, sell, entertain or persuade?" (so-027, so-030)
+    teach, sell, entertain or persuade?" (so-027, so-030) Re-read on 2026-12-23 for batch 6:
+    Relevance: "Does the information relate to your topic or answer your question?" "Who is the
+    intended audience?" Purpose: "Do the authors/sponsors make their intentions or purpose
+    clear?" "Is the information fact, opinion or propaganda?" (so-035, so-038)
 
 - id: princeton-reverse-image
   kind: guideline
@@ -639,3 +642,193 @@
     where smoke levels are lower." "People with asthma, COPD and/or other lung conditions should
     take precautions in areas with poor air quality." Use an N95 mask to protect yourself from
     smoke. (ad-030)
+
+# Added for batch 6 (2026-12-23).
+
+- id: pew-question-wording
+  kind: guideline
+  citation: Pew Research Center. "Writing Survey Questions." Methods page, May 26, 2021.
+  url: https://www.pewresearch.org/writing-survey-questions/
+  checked: 2026-12-23
+  verified: yes
+  notes: >
+    Read on the page: "Even small wording differences can substantially affect the answers
+    people provide." On agree-disagree questions, respondents tend to agree ("acquiescence
+    bias"), and "a better practice is to offer respondents a choice between alternative
+    statements." Consider "whether certain words may be viewed as biased." (The page doesn't use
+    the phrase "leading question"; the question's example wording is mine.) (so-033)
+
+- id: pew-opt-in-polls
+  kind: study
+  citation: >
+    Mercer, A., Kennedy, C. and Keeter, S. "Online Opt-in Polls Can Produce Misleading Results,
+    Especially for Young People and Hispanic Adults." Pew Research Center, March 5, 2024.
+  url: https://www.pewresearch.org/short-reads/2024/03/05/online-opt-in-polls-can-produce-misleading-results-especially-for-young-people-and-hispanic-adults/
+  checked: 2026-12-23
+  verified: yes
+  notes: >
+    Read on the page: in opt-in sampling "people are not selected randomly but are instead
+    recruited from a variety of online sources like banner ads or social media." Pew's own
+    panel is "recruited through national, random sampling of residential addresses," so "nearly
+    all U.S. adults have a chance of selection." Opt-in polls can overestimate rare attitudes
+    because of bogus respondents. (The page is about online opt-in panels; it doesn't discuss
+    click-to-vote polls on news sites, so the question calls those "even looser" in its own
+    words.) (so-040)
+
+- id: chj-relative-risk
+  kind: guideline
+  citation: >
+    Victory, J. "Reporting the Findings: Absolute vs. Relative Risk." Center for Health
+    Journalism (USC Annenberg), January 12, 2017.
+  url: https://centerforhealthjournalism.org/our-work/insights/reporting-findings-absolute-vs-relative-risk
+  checked: 2026-12-23
+  verified: yes
+  notes: >
+    Read on the page: "the absolute difference is derived by simply subtracting the two risks";
+    "the relative difference is the ratio of the two risks." Worked example: a risk falling from
+    2% to 1% is an absolute drop of 1 point and a relative drop of 50%, so a drug "halves" the
+    risk. Advises asking "of what?" whenever you hear an effect size of 20-30-40-50% or more.
+    (so-036)
+
+- id: ftc-online-reviews
+  kind: guideline
+  citation: Federal Trade Commission, Consumer Advice. "How To Evaluate Online Reviews." October 2022.
+  url: https://consumer.ftc.gov/articles/how-evaluate-online-reviews
+  checked: 2026-12-23
+  verified: yes
+  notes: >
+    Read on the page: "consider the source of the information"; look at "a variety of sources,
+    including well-known websites that have trustworthy and impartial expert reviews"; "Check
+    how recent the reviews are, and watch for a burst of reviews over a short period of time";
+    a reviewer who "has created an account just to write one review for one product" may be
+    fake; "Don't assume that, just by looking, you can spot the difference." (so-037)
+
+- id: ftc-native-ads
+  kind: guideline
+  citation: Federal Trade Commission. "Native Advertising: A Guide for Businesses." December 2015.
+  url: https://www.ftc.gov/business-guidance/resources/native-advertising-guide-businesses
+  checked: 2026-12-23
+  verified: yes
+  notes: >
+    Read on the page: "A basic truth-in-advertising principle is that it's deceptive to mislead
+    consumers about the commercial nature of content." Labels people are likely to understand
+    include "Ad," "Advertisement," "Paid Advertisement" and "Sponsored Advertising Content";
+    "Presented by [X]" or "Sponsored by [X]" may not clearly signal an ad. (Written for
+    businesses; the consumer page on the topic didn't turn up.) (so-039)
+
+- id: medlineplus-burns
+  kind: guideline
+  citation: National Library of Medicine, MedlinePlus Medical Encyclopedia. "Burns." Reviewed April 9, 2026.
+  url: https://medlineplus.gov/ency/article/000030.htm
+  checked: 2026-12-23
+  verified: yes
+  notes: >
+    Read on the page. Minor burns: "Run cool water over the area of the burn or soak it in a cool
+    water bath (not ice water). Keep the area under water for at least 5 to 30 minutes." Then
+    "cover it with a dry, sterile bandage or clean dressing." Do not: "apply oil, butter, ice,
+    medicines, cream, oil spray, or any household remedy to a severe burn." (The do-not line is
+    written for severe burns; for a minor one the page says cool water, not ice water, and
+    the question says so.) (ad-031)
+
+- id: medlineplus-nosebleed
+  kind: guideline
+  citation: National Library of Medicine, MedlinePlus Medical Encyclopedia. "Nosebleed." Reviewed July 28, 2025.
+  url: https://medlineplus.gov/ency/article/003106.htm
+  checked: 2026-12-23
+  verified: yes
+  notes: >
+    Read on the page: "Sit down and gently squeeze the soft portion of the nose between your
+    thumb and finger" for a full 10 minutes; "Lean forward to avoid swallowing the blood and
+    breathe through your mouth." "Lying down with a nosebleed is not recommended." Get
+    emergency care if "Bleeding does not stop after 20 minutes." (The page doesn't mention
+    tilting the head back by name.) (ad-032)
+
+- id: usfa-smoke-alarms
+  kind: guideline
+  citation: U.S. Fire Administration. "Smoke Alarms." Last reviewed October 13, 2026.
+  url: https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/smoke-alarms/
+  checked: 2026-12-23
+  verified: yes
+  notes: >
+    Read on the page: "Test the alarm monthly" (for each alarm type). 9-volt alarms: "Replace
+    the batteries at least once every year." Alarms "need to be replaced 10 years from the
+    manufacture date." (ad-033)
+
+- id: ic3-bec
+  kind: guideline
+  citation: >
+    FBI Internet Crime Complaint Center. "Business Email Compromise: The $50 Billion Scam."
+    Public Service Announcement I-060923-PSA, June 9, 2023.
+  url: https://www.ic3.gov/PSA/2023/PSA230609
+  checked: 2026-12-23
+  verified: yes
+  notes: >
+    Read on the page: BEC "is a sophisticated scam that targets both businesses and
+    individuals," often by compromising real email accounts to make unauthorized transfers.
+    Tip: "Use secondary channels or two-factor authentication to verify requests for changes in
+    account information." (The page doesn't say "phone"; calling the number already on file is
+    the question's example of a secondary channel. The FBI's own BEC page refused the fetch,
+    HTTP 403.) (ad-034)
+
+- id: mn-dnr-ice-thickness
+  kind: guideline
+  citation: Minnesota Department of Natural Resources. "General Ice Thickness Guidelines."
+  url: https://www.dnr.state.mn.us/safety/ice/thickness.html
+  checked: 2026-12-23
+  verified: yes
+  notes: >
+    Read on the page (no date shown): for new, clear ice, 4 inches for "Ice fishing or other
+    activities on foot"; 5-7 inches for a snowmobile; 9-10 for a small car. "Ice is seldom the
+    same thickness over a single body of water." "The DNR does not measure ice thickness on
+    Minnesota lakes. Your safety is your responsibility." (ad-035)
+
+- id: mn-dnr-ice-safety
+  kind: guideline
+  citation: Minnesota Department of Natural Resources. "Ice Safety."
+  url: https://www.dnr.state.mn.us/safety/ice/index.html
+  checked: 2026-12-23
+  verified: yes
+  notes: >
+    Read on the page (no date shown): "There is no such thing as 100 percent safe ice." "Check
+    ice thickness frequently." (ad-035)
+
+- id: tsa-lithium
+  kind: policy
+  citation: >
+    Transportation Security Administration. "Lithium Batteries with 100 Watt Hours or Less in a
+    Device." What Can I Bring?
+  url: https://www.tsa.gov/travel/security-screening/whatcanibring/items/lithium-batteries-100-watt-hours-or-less-device
+  checked: 2026-12-23
+  verified: yes
+  notes: >
+    Read on the page: carry-on yes; checked "Yes (Special Instructions)" for batteries in a
+    device. Spare (uninstalled) lithium ion and lithium metal batteries, "including power
+    banks," must be carried in carry-on baggage only. Policy: recheck before relying on it.
+    (The FAA's PackSafe page refused the fetch, HTTP 403.) (ad-036)
+
+- id: wa-doh-bleach
+  kind: guideline
+  citation: Washington State Department of Health. "Dangers of Mixing Bleach with Cleaners."
+  url: https://doh.wa.gov/community-and-environment/contaminants/bleach-mixing-dangers
+  checked: 2026-12-23
+  verified: yes
+  notes: >
+    Read on the page (no date shown): "Don't mix bleach with ammonia, acids, or other
+    cleaners." "When bleach is mixed with ammonia, toxic gases called chloramines are
+    produced." Symptoms include coughing, shortness of breath and chest pain. Vinegar is listed
+    among products containing acids; bleach with an acid releases chlorine gas. If exposed with
+    symptoms, contact a health care provider or 911. (ad-037)
+
+- id: usfa-extinguishers
+  kind: guideline
+  citation: U.S. Fire Administration. "Choosing and Using Fire Extinguishers." Last reviewed April 1, 2023.
+  url: https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/fire-extinguishers/
+  checked: 2026-12-23
+  verified: yes
+  notes: >
+    Read on the page. Use an extinguisher only if others have been alerted, the fire department
+    has been called, you're physically able, the fire is small and confined, you're safe from
+    smoke, and you have a clear escape route; otherwise "alert others, leave the building, and
+    call 911." PASS: "Pull the pin," "Aim low. Point the extinguisher at the base of the fire,"
+    "Squeeze the lever slowly and evenly," "Sweep the nozzle from side-to-side." (OSHA's eTool
+    page returned 404.) (ad-038)
