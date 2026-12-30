@@ -8,7 +8,7 @@ AI answers arrive fluent and sure of themselves, and most of the time they're cl
 
 ## Status: live
 
-CheckFables went live on 2026-12-09 with 27 questions Mike reviewed: nine days of daily puzzles, after which FablesCore replays the collection until new reviewed questions add days. Mike chose to launch below the family standard (13 weeks and 100 Unlimited), so the weekly Family check will list CheckFables until the bank grows.
+CheckFables went live on 2026-12-09 with 27 questions Mike had reviewed. As of 2026-12-30 it has **157 reviewed questions**: 52 days of daily puzzles, through 2027-01-29, and 157 Unlimited puzzles. When the daily puzzles run out, FablesCore replays the collection until new reviewed questions add days. Unlimited meets the family standard of 100; the daily puzzles are still short of 13 weeks ahead, so the weekly Family check will list CheckFables until more are added.
 
 ## How it plays
 
